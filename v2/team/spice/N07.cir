@@ -1,0 +1,14 @@
+* N07 baseline: run with  ngspice -b N07.cir
+V1 IN 0 PULSE(0 6 0 1n 1n 100m 1)
+R1 IN X 2k
+R2 X 0 2k
+R3 IN OUT 2k
+R4 OUT 0 2k
+C1 X 0 1u IC=0
+C2 OUT 0 1u IC=0
+EDIFF DIFF 0 X OUT 1
+.tran 1u 10m 0 1u uic
+.meas tran y0 find v(diff) at=10n
+.meas tran y1 find v(diff) at=1m
+.meas tran y2 find v(diff) at=5m
+.end
