@@ -1,0 +1,60 @@
+# Local VLM evaluation
+
+The hosted frontier models scored 100% on P01–P12, so this folder evaluates smaller open-weight vision-language models that run on one GPU. So far: Qwen3-VL-8B in its Instruct and Thinking variants.
+
+All scores are automatic proposals. Q2 checks only the stated direction and still needs two human graders, as `docs/protocol.md` requires.
+
+## Results so far
+
+Q2–Q4 combined, 12 circuits × 5 seeds (180 answers per cell):
+
+| Model | Netlist | Image | Small-dot image | No input |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3-VL-8B-Instruct, 8-bit | 79/180 (44%) | 48/180 (27%) | 45/180 (25%) | 29/180 (16%) |
+| Qwen3-VL-8B-Thinking, 8-bit | 128/180 (71%) | 98/180 (54%) | 92/180 (51%) | 29/180 (16%) |
+
+Full tables, matched pairs, ablation flips, transcription results, settings and caveats:
+
+- [`results/qwen3vl8b.md`](results/qwen3vl8b.md): Instruct
+- [`results/qwen3vl8b-thinking.md`](results/qwen3vl8b-thinking.md): Thinking
+
+## Conditions
+
+| Condition | Input | Requests per model |
+| --- | --- | ---: |
+| `netlist` | Team prompt verbatim, netlist pasted | 240 |
+| `image` | Same text without the netlist block, `schematic.png` attached | 240 |
+| `ablation` | Same, with `ablations/Pxx/small-junctions.png` | 240 |
+| `noinput` | Question only, no circuit (guessing baseline) | 240 |
+| `transcribe` | Image → "write the SPICE netlist" (perception probe) | 60 |
+
+## Files
+
+- `run_local.py`: sends requests to any OpenAI-compatible server (llama.cpp `llama-server` was used) and appends every response to a JSONL file; reruns retry only failed requests.
+- `score.py`: scores against `team/keys.json` with the protocol tolerances; `python score.py selftest` checks it against the key.
+- `prompts/netlist_prompts_48_1.jsonl`: the 48 baseline prompts.
+- `prompts/netlist_prompts_48_procedure.jsonl`: the same prompts with a solving procedure prepended (improvement experiment; no results yet).
+- `results/*.jsonl`: raw responses with settings, token counts and timings. Thinking records keep the hidden reasoning in `reasoning`.
+- `results/*-scores.csv`: one score per response with a flag (`fallback`, `review`, `human`, `invalid`, `manual`).
+- `results/*-overrides.csv`: manual corrections applied on top of the automatic score.
+- `results/*-seedN.csv`: `tools/pilot.py` layout, one file per seed.
+- `results/qwen3vl8b-q4-*`: a 4-bit netlist-only pilot on a laptop RTX 4060, one seed.
+
+## Reproduce
+
+Start a server, for example:
+
+```sh
+llama-server -m Qwen3VL-8B-Instruct-Q8_0.gguf --mmproj mmproj-Qwen3VL-8B-Instruct-F16.gguf \
+  -ngl 99 -c 65536 -np 4 --image-min-tokens 1024 --image-max-tokens 4096 --port 8080
+```
+
+Then, from this folder:
+
+```sh
+python run_local.py run --prompt-file prompts/netlist_prompts_48_1.jsonl --workers 4 \
+  --max-tokens 12000 --out results/my-run.jsonl
+python score.py score --jsonl results/my-run.jsonl --scores results/my-run-scores.csv
+```
+
+Both scripts use only the Python standard library.
