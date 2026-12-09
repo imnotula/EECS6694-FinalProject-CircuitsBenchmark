@@ -1,6 +1,6 @@
 # Local VLM evaluation
 
-The hosted frontier models scored 100% on P01–P12, so this folder evaluates smaller open-weight vision-language models that run on one GPU. So far: Qwen3-VL-8B in its Instruct and Thinking variants.
+The hosted frontier models scored 100% on P01–P12, so this folder evaluates smaller open-weight vision-language models that run on one GPU. So far: Qwen3-VL-8B in its Instruct and Thinking variants, each with the baseline prompts and with a solving procedure prepended.
 
 All scores are automatic proposals. Q2 checks only the stated direction and still needs two human graders, as `docs/protocol.md` requires.
 
@@ -8,15 +8,21 @@ All scores are automatic proposals. Q2 checks only the stated direction and stil
 
 Q2–Q4 combined, 12 circuits × 5 seeds (180 answers per cell):
 
-| Model | Netlist | Image | Small-dot image | No input |
+| Run | Netlist | Image | Small-dot image | No input |
 | --- | ---: | ---: | ---: | ---: |
-| Qwen3-VL-8B-Instruct, 8-bit | 79/180 (44%) | 48/180 (27%) | 45/180 (25%) | 29/180 (16%) |
-| Qwen3-VL-8B-Thinking, 8-bit | 128/180 (71%) | 98/180 (54%) | 92/180 (51%) | 29/180 (16%) |
+| Qwen3-VL-8B-Instruct, baseline | 79/180 (44%) | 48/180 (27%) | 45/180 (25%) | 29/180 (16%) |
+| Qwen3-VL-8B-Instruct + procedure | 95/180 (53%) | 66/180 (37%) | 65/180 (36%) | 28/180 (16%) |
+| Qwen3-VL-8B-Thinking, baseline | 128/180 (71%) | 98/180 (54%) | 92/180 (51%) | 29/180 (16%) |
+| Qwen3-VL-8B-Thinking + procedure | 142/180 (79%) | 116/180 (64%) | 104/180 (58%) | 33/180 (18%) |
+
+All runs use 8-bit weights. "+ procedure" prepends a five-step solving procedure to every prompt; it gives the method away, so it is an improvement experiment and not a baseline.
 
 Full tables, matched pairs, ablation flips, transcription results, settings and caveats:
 
-- [`results/qwen3vl8b.md`](results/qwen3vl8b.md): Instruct
-- [`results/qwen3vl8b-thinking.md`](results/qwen3vl8b-thinking.md): Thinking
+- [`results/qwen3vl8b.md`](results/qwen3vl8b.md): Instruct baseline
+- [`results/qwen3vl8b-thinking.md`](results/qwen3vl8b-thinking.md): Thinking baseline
+- [`results/qwen3vl8b-procedure.md`](results/qwen3vl8b-procedure.md): Instruct + procedure
+- [`results/qwen3vl8b-thinking-procedure.md`](results/qwen3vl8b-thinking-procedure.md): Thinking + procedure
 
 ## Conditions
 
@@ -33,7 +39,7 @@ Full tables, matched pairs, ablation flips, transcription results, settings and 
 - `run_local.py`: sends requests to any OpenAI-compatible server (llama.cpp `llama-server` was used) and appends every response to a JSONL file; reruns retry only failed requests.
 - `score.py`: scores against `team/keys.json` with the protocol tolerances; `python score.py selftest` checks it against the key.
 - `prompts/netlist_prompts_48_1.jsonl`: the 48 baseline prompts.
-- `prompts/netlist_prompts_48_procedure.jsonl`: the same prompts with a solving procedure prepended (improvement experiment; no results yet).
+- `prompts/netlist_prompts_48_procedure.jsonl`: the same prompts with a solving procedure prepended (improvement experiment).
 - `results/*.jsonl`: raw responses with settings, token counts and timings. Thinking records keep the hidden reasoning in `reasoning`.
 - `results/*-scores.csv`: one score per response with a flag (`fallback`, `review`, `human`, `invalid`, `manual`).
 - `results/*-overrides.csv`: manual corrections applied on top of the automatic score.

@@ -29,6 +29,7 @@ def clean(text):
     t = t.replace("\\mu", "µ").replace("μ", "µ").replace("\\Omega", "Ω")
     t = re.sub(r"\\[,;:! ]", " ", t)
     t = re.sub(r"[$*`]", "", t)
+    t = t.replace("~", " ")  # LaTeX non-breaking space between a number and its unit
     t = t.replace("\\approx", "≈").replace("\\,", " ")
     return t
 

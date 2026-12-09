@@ -7,10 +7,13 @@ import argparse
 import base64
 import csv
 import datetime
+import http.client
 import json
 import random
 import re
 import threading
+import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -153,7 +156,14 @@ def run(args):
                    started=datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
                    error=None)
         try:
-            resp = call(args.base_url, messages, seed, args.timeout)
+            for attempt in range(60):  # ride out short link drops instead of logging a failure
+                try:
+                    resp = call(args.base_url, messages, seed, args.timeout)
+                    break
+                except (urllib.error.URLError, ConnectionError, http.client.RemoteDisconnected):
+                    if attempt == 59:
+                        raise
+                    time.sleep(10)
             choice = resp["choices"][0]
             rec.update(response=choice["message"].get("content") or "",
                        reasoning=choice["message"].get("reasoning_content") or "",
