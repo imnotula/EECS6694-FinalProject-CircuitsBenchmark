@@ -105,11 +105,11 @@ def build_messages(case, question, condition):
     return [{"role": "user", "content": content}], text
 
 
-def plan(cases, conditions, seeds):
+def plan(cases, conditions, seeds, questions=None):
     rows = []
     for case in cases:
         for cond in conditions:
-            qs = ["T"] if cond == "transcribe" else QUESTIONS
+            qs = ["T"] if cond == "transcribe" else (questions or QUESTIONS)
             for q in qs:
                 for seed in seeds:
                     rows.append((case, q, cond, seed))
@@ -135,7 +135,7 @@ def run(args):
             r = json.loads(line)
             if r.get("error") is None:
                 done.add((r["case"], r["question"], r["condition"], r["seed"]))
-    rows = [r for r in plan(args.cases, args.conditions, args.seeds) if r not in done]
+    rows = [r for r in plan(args.cases, args.conditions, args.seeds, args.questions) if r not in done]
     if args.truncated_from:  # rerun only requests that hit the token cap in an earlier file
         cut = set()
         for line in Path(args.truncated_from).read_text(encoding="utf-8").splitlines():
@@ -225,6 +225,7 @@ if __name__ == "__main__":
     ap.add_argument("--scores", default=str(HERE / "results" / "qwen3vl8b-scores.csv"))
     ap.add_argument("--csv-dir", default=str(HERE / "results"))
     ap.add_argument("--workers", type=int, default=1, help="parallel requests (match server slots)")
+    ap.add_argument("--questions", nargs="+", choices=QUESTIONS, help="subset of questions")
     ap.add_argument("--sampling", help="JSON object replacing the default sampling settings")
     ap.add_argument("--max-tokens", type=int, help="override the output-token cap")
     ap.add_argument("--truncated-from", help="only rerun requests cut off at the cap in this JSONL")

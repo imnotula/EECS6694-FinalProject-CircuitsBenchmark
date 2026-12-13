@@ -38,6 +38,17 @@ A separate probe that asks only for the wiring: the model sees one schematic and
 
 Reports with per-circuit errors: [`results/connectivity-qwen3vl8b-instruct.md`](results/connectivity-qwen3vl8b-instruct.md), [`results/connectivity-qwen3vl8b-thinking.md`](results/connectivity-qwen3vl8b-thinking.md). Runner and scorer: `connectivity.py`.
 
+## Connectivity hint
+
+For circuits that Q0 showed to be misread, the image prompts for Q3 and Q4 were rerun with one sentence stating the correct connection. Correct answers over five circuits × 5 seeds:
+
+| | Q3 image | Q3 image + hint | Q3 netlist | Q4 image | Q4 image + hint | Q4 netlist |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Instruct | 4/25 | 10/25 | 17/25 | 1/25 | 3/25 | 3/25 |
+| Thinking | 9/25 | 14/25 | 24/25 | 9/25 | 12/25 | 18/25 |
+
+The hint helps but does not bring the image answers up to the netlist level. Report: [`results/connectivity-hint.md`](results/connectivity-hint.md). Prompts: `prompts/prompts_connectivity_hint.jsonl`.
+
 ## Conditions
 
 | Condition | Input | Requests per model |
