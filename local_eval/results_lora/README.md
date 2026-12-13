@@ -46,7 +46,7 @@ Every exam circuit is correct on every seed. The small-junction drawings were no
 - Q1 from images does not improve, although the same model reads every connection correctly under the Q0 prompt. The reading skill does not fully carry over to a differently worded prompt.
 - Q2 falls in every format, including from the netlist (32 → 17). The netlist has no picture, so this is a side effect of the adapter on the language model. Q2 was near the guessing rate before.
 - Q4 stays near the floor.
-- Answers are about three times longer than the baseline's (median 4,200 tokens against 1,300) and 54 hit the token cap, against 14 in the baseline. Those count as wrong.
+- Answers are about one and a half times as long as the baseline's on the same 720 items (median 4,220 tokens against 2,760), and 54 hit the token cap, against 14 in the baseline. Those count as wrong. The growth is largest on Q2 (median 6,600 against 3,900).
 
 Matched pairs and ablation flips are in `q1q4-instruct-lora-summary.md`.
 
