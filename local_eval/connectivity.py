@@ -44,8 +44,22 @@ Return only a JSON object in the following format:
   "R2": {"nodes": ["X", "0"], "value": "4k"}
 }"""
 
-IMAGES = {"schematic": lambda c: BENCH / "inputs" / c / "schematic.png",
+DATASET = {}  # id -> (image path, reference) when --dataset points at a Q0-format JSONL
+
+IMAGES = {"schematic": lambda c: DATASET[c][0] if c in DATASET else BENCH / "inputs" / c / "schematic.png",
           "small-junctions": lambda c: BENCH / "ablations" / c / "small-junctions.png"}
+
+
+def load_dataset(path):
+    """Use a Q0-format JSONL (id, image, messages) as the set of circuits instead of P01-P12."""
+    root = Path(path).parent
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            row = json.loads(line)
+            obj = json.loads(row["messages"][1]["content"][0]["text"])
+            ref = {k: (frozenset(node(n) for n in v["nodes"]), value_of(v["value"])) for k, v in obj.items()}
+            DATASET[row["id"]] = (root / row["image"], ref)
+    return list(DATASET)
 
 
 # ---------------------------------------------------------------- run
@@ -123,6 +137,8 @@ def node(name):
 
 
 def reference(case):
+    if case in DATASET:
+        return DATASET[case][1]
     ref = {}
     for line in (BENCH / "inputs" / case / "circuit.cir").read_text(encoding="utf-8").splitlines():
         m = re.match(r"([RC]\d+)\s+(\S+)\s+(\S+)\s+(\S+)", line)
@@ -200,7 +216,7 @@ def score(args):
         out.append(f"- Component values correct: {sum(r['values_correct'] for r in sub)}/{tot}\n")
         out.append("| Case | whole circuit correct / seeds | connections correct | wrong connections (model's nodes × count) |")
         out.append("| --- | ---: | ---: | --- |")
-        for case in rl.CASES:
+        for case in (rl.CASES if not DATASET else []):
             cs = [r for r in sub if r["case"] == case]
             if not cs:
                 continue
@@ -234,5 +250,10 @@ if __name__ == "__main__":
     ap.add_argument("--max-tokens", type=int, default=20000)
     ap.add_argument("--timeout", type=float, default=7200)
     ap.add_argument("--sampling", default='{"temperature":1.0,"top_p":0.95,"top_k":20,"repeat_penalty":1.0,"presence_penalty":0.0}')
+    ap.add_argument("--dataset", help="Q0-format JSONL to use instead of the 12 benchmark circuits")
     a = ap.parse_args()
+    if a.dataset:
+        ids = load_dataset(a.dataset)
+        if a.cases == rl.CASES:
+            a.cases = ids
     run(a) if a.command == "run" else score(a)

@@ -49,6 +49,20 @@ For circuits that Q0 showed to be misread, the image prompts for Q3 and Q4 were 
 
 The hint helps but does not bring the image answers up to the netlist level. Report: [`results/connectivity-hint.md`](results/connectivity-hint.md). Prompts: `prompts/prompts_connectivity_hint.jsonl`.
 
+## LoRA fine-tuning on Q0
+
+A LoRA adapter trained on 600 generated schematics in the Q0 format (exam circuits held out), evaluated on the same 8-bit base model. Qwen3-VL-8B-Instruct, 5 seeds:
+
+| | Baseline | With LoRA |
+| --- | ---: | ---: |
+| Q0 whole circuit correct, standard schematics | 32/60 | 60/60 |
+| Q0 whole circuit correct, small-junction versions | 29/60 | 60/60 |
+| Q3 from image (settled voltage) | 13/60 | 29/60 |
+| Q2–Q4 from image | 48/180 | 59/180 |
+| Q2–Q4 from netlist | 79/180 | 67/180 |
+
+The exam drawings share their wire geometry with training drawings (only labels and values differ), so this shows the misreadings are fixed on this benchmark, not general wire tracing. Details, caveats and the Thinking variant: [`results_lora/README.md`](results_lora/README.md). Training script: `train_lora.py`.
+
 ## Conditions
 
 | Condition | Input | Requests per model |

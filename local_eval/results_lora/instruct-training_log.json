@@ -1,0 +1,84 @@
+{
+ "args": {
+  "model_dir": "models/hf/Qwen3-VL-8B-Instruct",
+  "data_root": "trainset/circuit_netlist_trainset",
+  "out": "lora/qwen3vl8b-instruct-q0",
+  "epochs": 3,
+  "lr": 0.0001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "grad_accum": 8,
+  "max_image_tokens": 4096,
+  "min_image_tokens": 1024,
+  "empty_think": false,
+  "limit": null,
+  "seed": 6694
+ },
+ "trainable_params": 43646976,
+ "epochs": [
+  {
+   "epoch": 0,
+   "val_loss": 0.13412479130396,
+   "seconds": 0
+  },
+  {
+   "epoch": 1,
+   "val_loss": 4.9266442469312706e-06,
+   "seconds": 659
+  },
+  {
+   "epoch": 2,
+   "val_loss": 2.153879150531187e-06,
+   "seconds": 1319
+  },
+  {
+   "epoch": 3,
+   "val_loss": 1.9662471051636506e-06,
+   "seconds": 1979
+  }
+ ],
+ "val_exact_match_before": [
+  0,
+  60
+ ],
+ "val_exact_match": [
+  60,
+  60
+ ],
+ "samples_before": [
+  {
+   "id": "T0601",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"IN\", \"0\"], \"value\": \"1uF\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0602",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"IN\", \"0\"], \"value\": \"1uF\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0603",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"IN\", \"0\"], \"value\": \"2.2uF\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}"
+  }
+ ],
+ "image_tokens": 2170,
+ "samples": [
+  {
+   "id": "T0601",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0602",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0603",
+   "generated": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}"
+  }
+ ]
+}
