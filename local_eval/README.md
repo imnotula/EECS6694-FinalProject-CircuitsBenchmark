@@ -24,17 +24,19 @@ Full tables, matched pairs, ablation flips, transcription results, settings and 
 - [`results/qwen3vl8b-procedure.md`](results/qwen3vl8b-procedure.md): Instruct + procedure
 - [`results/qwen3vl8b-thinking-procedure.md`](results/qwen3vl8b-thinking-procedure.md): Thinking + procedure
 
-## Connectivity reconstruction
+## Connectivity reconstruction (Q0)
 
-A separate probe that asks only for the wiring: the model sees one schematic and returns JSON with each resistor's and capacitor's value and two endpoint nodes. Qwen3-VL-8B-Thinking, 8-bit, 5 seeds per image:
+A separate probe that asks only for the wiring: the model sees one schematic and returns JSON with each resistor's and capacitor's value and two endpoint nodes. Qwen3-VL-8B, 8-bit, 5 seeds per image:
 
-| | Standard schematics | Small-junction versions |
+| | Instruct | Thinking |
 | --- | ---: | ---: |
-| Whole circuit correct | 22/60 | 13/60 |
-| Single connections correct | 242/300 | 220/300 |
-| Component values correct | 295/300 | 295/300 |
+| Whole circuit correct, standard schematics | 32/60 | 22/60 |
+| Whole circuit correct, small-junction versions | 29/60 | 13/60 |
+| Single connections correct, standard | 261/300 | 242/300 |
+| Single connections correct, small junctions | 259/300 | 220/300 |
+| Component values correct, standard | 299/300 | 295/300 |
 
-Report with per-circuit errors: [`results/connectivity-qwen3vl8b-thinking.md`](results/connectivity-qwen3vl8b-thinking.md). Runner and scorer: `connectivity.py`.
+Reports with per-circuit errors: [`results/connectivity-qwen3vl8b-instruct.md`](results/connectivity-qwen3vl8b-instruct.md), [`results/connectivity-qwen3vl8b-thinking.md`](results/connectivity-qwen3vl8b-thinking.md). Runner and scorer: `connectivity.py`.
 
 ## Conditions
 
