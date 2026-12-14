@@ -53,15 +53,15 @@ The hint helps but does not bring the image answers up to the netlist level. Rep
 
 A LoRA adapter trained on 600 generated schematics in the Q0 format (exam circuits held out), evaluated on the same 8-bit base model. Qwen3-VL-8B-Instruct, 5 seeds:
 
-| | Baseline | With LoRA |
-| --- | ---: | ---: |
-| Q0 whole circuit correct, standard schematics | 32/60 | 60/60 |
-| Q0 whole circuit correct, small-junction versions | 29/60 | 60/60 |
-| Q3 from image (settled voltage) | 13/60 | 29/60 |
-| Q2–Q4 from image | 48/180 | 59/180 |
-| Q2–Q4 from netlist | 79/180 | 67/180 |
+| | No adapter | Adapter, scale 1.0 | Adapter, scale 0.5 |
+| --- | ---: | ---: | ---: |
+| Q0 whole circuit correct, standard schematics | 32/60 | 60/60 | 60/60 |
+| Q0 whole circuit correct, small-junction versions | 29/60 | 60/60 | 60/60 |
+| Q3 from image (settled voltage) | 13/60 | 29/60 | 43/60 |
+| Q2–Q4 from image | 48/180 (27%) | 59/180 (33%) | 82/180 (46%) |
+| Q2–Q4 from netlist | 79/180 (44%) | 67/180 (37%) | 86/180 (48%) |
 
-The exam drawings share their wire geometry with training drawings (only labels and values differ), so this shows the misreadings are fixed on this benchmark, not general wire tracing. Details, caveats and the Thinking variant: [`results_lora/README.md`](results_lora/README.md). Training script: `train_lora.py`.
+At scale 0.5, chosen on a separate probe of validation circuits, the image-versus-netlist gap nearly closes and the side effects seen at full strength disappear. The exam drawings share their wire geometry with training drawings (only labels and values differ), so this shows the misreadings are fixed on this benchmark, not general wire tracing. Details, caveats and the Thinking variant: [`results_lora/README.md`](results_lora/README.md). Training script: `train_lora.py`.
 
 ## Conditions
 

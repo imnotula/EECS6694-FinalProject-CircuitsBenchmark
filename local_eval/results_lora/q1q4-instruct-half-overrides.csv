@@ -1,0 +1,2 @@
+case,question,condition,seed,score,note
+P12,Q3,ablation,1,1,"derives V_OUT = 2.8617 V; no final-answer heading (manual read)"

@@ -50,10 +50,59 @@ Every exam circuit is correct on every seed. The small-junction drawings were no
 
 Matched pairs and ablation flips are in `q1q4-instruct-lora-summary.md`.
 
+## Adapter strength: half strength on P01–P12
+
+llama-server can apply an adapter at any scale (`--lora-scaled file:0.5`). The scale was chosen on a separate probe, not on the test circuits, and the chosen setting was then run once on P01–P12.
+
+### Choosing the scale (probe on validation circuits)
+
+120 prompts on the 60 validation circuits (T0601–T0660, none of them P01–P12): Q1–Q4 in the exam wording, half image and half netlist, one seed, keys from `tools/physics.py`. "Q0" is the wiring test on the same 60 circuits.
+
+| Setting | Q0 whole circuit | Probe total | Image | Netlist | Median answer tokens | Cut off |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| No adapter | 22/60 | 55/120 | 25/60 | 30/60 | 3,820 | 5 |
+| Scale 1.0 | 60/60 | 68/120 | 31/60 | 37/60 | 4,650 | 6 |
+| Scale 0.5 | 60/60 | 68/120 | 32/60 | 36/60 | 3,700 | 3 |
+| Scale 0.25 | 60/60 | 62/120 | 28/60 | 34/60 | 4,050 | 5 |
+
+Scale 0.5 tied with 1.0 on score and had shorter answers and fewer cut-offs, so it was the one taken to the test circuits. A difference of six answers in 120 is within noise.
+
+### Result on P01–P12 at scale 0.5
+
+Q0: 60/60 whole circuits correct on the standard schematics and 60/60 on the small-junction versions.
+
+Q1–Q4, correct answers out of 60 (180 for the combined row), 5 seeds:
+
+| | No adapter | Scale 1.0 | Scale 0.5 |
+| --- | ---: | ---: | ---: |
+| Image · Q1 | 49 | 47 | 55 |
+| Image · Q2 | 33 | 23 | 28 |
+| Image · Q3 | 13 | 29 | 43 |
+| Image · Q4 | 2 | 7 | 11 |
+| Image · Q2–Q4 | 48 (27%) | 59 (33%) | 82 (46%) |
+| Small-junction image · Q1 | 43 | 46 | 55 |
+| Small-junction image · Q3 | 17 | 35 | 42 |
+| Small-junction image · Q2–Q4 | 45 (25%) | 59 (33%) | 80 (44%) |
+| Netlist · Q1 | 57 | 59 | 60 |
+| Netlist · Q2 | 32 | 17 | 31 |
+| Netlist · Q3 | 38 | 40 | 44 |
+| Netlist · Q4 | 9 | 10 | 11 |
+| Netlist · Q2–Q4 | 79 (44%) | 67 (37%) | 86 (48%) |
+
+- The image-versus-netlist gap on Q2–Q4 goes from 27% vs 44% to 46% vs 48%.
+- Q3 from images goes from 13 to 43 of 60 and matches the netlist (44). By circuit, 10 of 12 are right in both formats.
+- Q1 from images improves (49 → 55), which it did not at scale 1.0.
+- The side effects seen at scale 1.0 are absent: the netlist score is above the no-adapter baseline, netlist Q2 is back to 31, and 21 answers hit the token cap against 54.
+- Q4 stays near 18% and Q2 near the guessing rate in every format. With the reading fixed, what remains is the analysis.
+
+The advantage of 0.5 over 1.0 on P01–P12 was not predicted by the probe, where the two tied; it rests on one run. Q2 still needs human grading, and the limit on "unseen" above applies. One answer was corrected by hand (see `q1q4-instruct-half-overrides.csv`).
+
 ## Files
 
 - `connectivity-qwen3vl8b-instruct-lora.jsonl`, `-scores.csv`, `connectivity-instruct-lora-summary.md`: Q0 on P01–P12.
 - `lora-val-instruct-base.*`, `lora-val-instruct-lora.*`: Q0 on the validation set, before and after.
 - `q1q4-qwen3vl8b-instruct-lora.jsonl`, `-scores.csv`, `q1q4-instruct-lora-summary.md`: Q1–Q4.
 - `qwen3vl8b-q8-lora-q0-seed1..5.csv`: Q1–Q4 in `tools/pilot.py` layout; `pilot.py summary` agrees with `score.py`.
+- `*-half*`: the same files for scale 0.5 (`connectivity-qwen3vl8b-instruct-lora-half.*`, `q1q4-qwen3vl8b-instruct-lora-half.*`, `qwen3vl8b-q8-lora-q0-half-seed1..5.csv`).
+- `strength_probe/`: the probe prompts with keys, and the answers for each scale (`probe-*.jsonl`, `val-*.jsonl`). Built with `../make_aux_prompts.py`, run and scored with `../aux_run.py`.
 - Adapter weights are not in the repository.

@@ -47,7 +47,8 @@ Return only a JSON object in the following format:
 DATASET = {}  # id -> (image path, reference) when --dataset points at a Q0-format JSONL
 
 IMAGES = {"schematic": lambda c: DATASET[c][0] if c in DATASET else BENCH / "inputs" / c / "schematic.png",
-          "small-junctions": lambda c: BENCH / "ablations" / c / "small-junctions.png"}
+          "small-junctions": lambda c: BENCH / "ablations" / c / "small-junctions.png",
+          "net-labels": lambda c: BENCH / "ablations" / c / "net-labels.png"}
 
 
 def load_dataset(path):
@@ -216,7 +217,7 @@ def score(args):
         out.append(f"- Component values correct: {sum(r['values_correct'] for r in sub)}/{tot}\n")
         out.append("| Case | whole circuit correct / seeds | connections correct | wrong connections (model's nodes × count) |")
         out.append("| --- | ---: | ---: | --- |")
-        for case in (rl.CASES if not DATASET else []):
+        for case in (sorted({r["case"] for r in sub}) if not DATASET else []):
             cs = [r for r in sub if r["case"] == case]
             if not cs:
                 continue
@@ -250,8 +251,11 @@ if __name__ == "__main__":
     ap.add_argument("--max-tokens", type=int, default=20000)
     ap.add_argument("--timeout", type=float, default=7200)
     ap.add_argument("--sampling", default='{"temperature":1.0,"top_p":0.95,"top_k":20,"repeat_penalty":1.0,"presence_penalty":0.0}')
+    ap.add_argument("--bench", help="folder holding inputs/ and ablations/ (default: the P-series repo root)")
     ap.add_argument("--dataset", help="Q0-format JSONL to use instead of the 12 benchmark circuits")
     a = ap.parse_args()
+    if a.bench:
+        BENCH = Path(a.bench)
     if a.dataset:
         ids = load_dataset(a.dataset)
         if a.cases == rl.CASES:
