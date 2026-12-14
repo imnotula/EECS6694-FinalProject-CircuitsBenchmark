@@ -49,7 +49,10 @@ def encode_replay(processor, row, root, device):
         images = [Image.open(Path(root) / row["image"]).convert("RGB")]
     prompt = processor.apply_chat_template([{"role": "user", "content": content}],
                                            add_generation_prompt=True, tokenize=False)
-    target = row["reasoning"].rsplit(" ", 1)[0]          # drop a possibly cut-off last word
+    if row.get("target"):                                # a written target, e.g. a connection list
+        target = row["target"]
+    else:                                                # the base model's own opening, last word may be cut
+        target = (row.get("reasoning") or row.get("response") or "").rsplit(" ", 1)[0]
     enc = processor(text=[prompt + target], images=images, return_tensors="pt")
     n_prompt = processor(text=[prompt], images=images, return_tensors="pt")["input_ids"].shape[1]
     labels = enc["input_ids"].clone()
@@ -119,7 +122,7 @@ def main():
     print("target head:", repr(processor.tokenizer.decode(enc["input_ids"][0, n_prompt:n_prompt + 14])), flush=True)
 
     replay = load_rows(args.replay) if args.replay else []
-    replay = [r for r in replay if r.get("reasoning", "").strip()]
+    replay = [r for r in replay if (r.get("target") or r.get("reasoning") or r.get("response") or "").strip()]
     if replay:
         e, lab = encode_replay(processor, replay[0], args.data_root, dev)
         print(f"replay examples: {len(replay)}; first has {e['input_ids'].shape[1]} tokens, "

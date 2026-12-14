@@ -1,6 +1,6 @@
 # LoRA fine-tuning on connectivity reconstruction (Q0)
 
-Adapters trained on the image → connectivity JSON task and then evaluated on Q0 and on the original Q1–Q4 questions. This page covers Qwen3-VL-8B-Instruct; the Thinking variant will be added when its runs finish.
+Adapters trained on the image → connectivity JSON task and then evaluated on Q0 and on the original Q1–Q4 questions. Most of this page covers Qwen3-VL-8B-Instruct; the Thinking variant is in its own section near the end.
 
 All scores are automatic proposals. Q2 checks only the stated direction and still needs two human graders.
 
@@ -97,6 +97,60 @@ Q1–Q4, correct answers out of 60 (180 for the combined row), 5 seeds:
 
 The advantage of 0.5 over 1.0 on P01–P12 was not predicted by the probe, where the two tied; it rests on one run. Q2 still needs human grading, and the limit on "unseen" above applies. One answer was corrected by hand (see `q1q4-instruct-half-overrides.csv`).
 
+## Thinking variant
+
+Same data and LoRA settings, on Qwen3-VL-8B-Thinking, with an empty reasoning block in the training target. Server and sampling as in the Thinking baseline (temperature 1.0, top-p 0.95, top-k 20, 20,000-token cap, seeds 1–5).
+
+### First adapter: collapsed
+
+The first adapter used the full schedule (225 steps). The training loss was near zero after about 20 steps. It read wiring perfectly (Q0 60/60 on both drawing sets) but no longer reasoned: on Q1–Q4 it closed the reasoning block at once and then repeated one symbol until the cap. The run was stopped after 311 answers, about 1% of them correct. They are kept in `q1q4-qwen3vl8b-thinking-lora-v1-collapsed.jsonl` as a record.
+
+### Second adapter: shorter training with anchors
+
+45 steps instead of 225, and every third step is an anchor example: an exam-style question about a training circuit, with the untouched model's own opening reasoning as the target. On 40 exam-style questions about validation circuits the model with this adapter reasoned on all 40 and got 26 right, against 25 for the untouched model.
+
+Q0, whole circuit correct out of 60:
+
+| Drawing | No adapter | Second adapter |
+| --- | ---: | ---: |
+| Standard | 22 | 60 |
+| Small junction dots | 13 | 58 |
+
+Q1–Q4 on P01–P12, correct out of 60 (no adapter → second adapter):
+
+| Question | Image | Small dots | Netlist |
+| --- | ---: | ---: | ---: |
+| Q1 | 51 → 55 | 48 → 49 | 44 → 43 |
+| Q2 | 34 → 43 | 34 → 39 | 28 → 41 |
+| Q3 | 35 → 43 | 35 → 38 | 57 → 57 |
+| Q4 | 29 → 30 | 23 → 23 | 43 → 41 |
+| Q2–Q4 | 98 → 116 | 92 → 100 | 128 → 139 |
+
+- Reasoning survives: all 720 answers have a reasoning block, and length and cut-offs match the baseline (median 9,820 tokens against 10,170; 43 answers at the cap in both runs).
+- The gain that can be attributed to reading is image Q3, 35 → 43, with netlist Q3 unchanged at 57. Image Q4 does not move (29 → 30).
+- Q2 rises in every format, netlists included (28 → 41). The adapter does not target netlist reading, so this is not a reading effect. Q2 is scored on the stated direction only and needs human grading; treat the Q2 change, and the Q2–Q4 totals that include it, as unconfirmed.
+- Unlike Instruct at half strength, the image scores do not reach the netlist scores: Q3 43 against 57, Q4 30 against 41. Perfect Q0 reading did not carry over to the worked questions as fully.
+- The adapter makes the model drop the unit from its boxed answer more often. Ten answers with the right number (five netlist, three image, two small dots; nine of them Q4) were scored zero for that, as the protocol requires; the baseline has none. Counting them would give image Q4 33 and netlist Q4 45.
+- One run each, automatic scores, no manual overrides. The limit on "unseen" above applies here too.
+
+### Second adapter at scale 0.5
+
+The same adapter loaded with `--lora-scaled …:0.5`, one run. Correct out of 60 (no adapter / scale 0.5 / scale 1.0):
+
+| Question | Image | Small dots | Netlist |
+| --- | ---: | ---: | ---: |
+| Q1 | 51 / 54 / 55 | 48 / 54 / 49 | 44 / 43 / 43 |
+| Q2 | 34 / 44 / 43 | 34 / 34 / 39 | 28 / 34 / 41 |
+| Q3 | 35 / 40 / 43 | 35 / 39 / 38 | 57 / 57 / 57 |
+| Q4 | 29 / 33 / 30 | 23 / 35 / 23 | 43 / 42 / 41 |
+| Q2–Q4 | 98 / 117 / 116 | 92 / 108 / 100 | 128 / 133 / 139 |
+
+- Q0 at scale 0.5: 58/60 on standard drawings and 54/60 on small dots, against 60 and 58 at scale 1.0.
+- On standard drawings the two scales are level (117 against 116 on Q2–Q4; 171 of 240 on Q1–Q4 at both). On small dots scale 0.5 is ahead, almost entirely on Q4 (35 against 23).
+- The missing-unit side effect is absent at scale 0.5: no answer with the right number lost the mark for it, against ten at scale 1.0.
+- 52 answers hit the token cap at scale 0.5, against 43 at scale 1.0 and 43 without the adapter.
+- Unlike Instruct, Thinking shows no clear overall winner between the two scales. Differences of this size are within what one run can show.
+
 ## Files
 
 - `connectivity-qwen3vl8b-instruct-lora.jsonl`, `-scores.csv`, `connectivity-instruct-lora-summary.md`: Q0 on P01–P12.
@@ -105,4 +159,8 @@ The advantage of 0.5 over 1.0 on P01–P12 was not predicted by the probe, where
 - `qwen3vl8b-q8-lora-q0-seed1..5.csv`: Q1–Q4 in `tools/pilot.py` layout; `pilot.py summary` agrees with `score.py`.
 - `*-half*`: the same files for scale 0.5 (`connectivity-qwen3vl8b-instruct-lora-half.*`, `q1q4-qwen3vl8b-instruct-lora-half.*`, `qwen3vl8b-q8-lora-q0-half-seed1..5.csv`).
 - `strength_probe/`: the probe prompts with keys, and the answers for each scale (`probe-*.jsonl`, `val-*.jsonl`). Built with `../make_aux_prompts.py`, run and scored with `../aux_run.py`.
+- `connectivity-qwen3vl8b-thinking-lora.*` (first adapter) and `connectivity-qwen3vl8b-thinking-lora-v2.*` (second adapter): Thinking Q0 on P01–P12; `lora-val-thinking-*`: Q0 on the validation set.
+- `q1q4-qwen3vl8b-thinking-lora-v2.jsonl`, `-scores.csv`, `q1q4-thinking-lora-v2-summary.md`: Thinking Q1–Q4 with the second adapter. `q1q4-qwen3vl8b-thinking-lora-v1-collapsed.jsonl`: the stopped run with the first adapter.
+- `connectivity-qwen3vl8b-thinking-lora-v2-half.*`, `q1q4-qwen3vl8b-thinking-lora-v2-half.*`, `q1q4-thinking-lora-v2-half-summary.md`: the second adapter at scale 0.5.
+- `thinking-v1-*`, `thinking-v2-*`: adapter configuration and training log of the two Thinking adapters. `thinking_probe/`: the 40 exam-style questions on validation circuits with the answers of the untouched model and of the second adapter, and the anchor examples used in its training (`replay_base.jsonl`).
 - Adapter weights are not in the repository.

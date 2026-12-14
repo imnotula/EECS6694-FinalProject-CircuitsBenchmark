@@ -1,0 +1,84 @@
+{
+ "args": {
+  "model_dir": "models/hf/Qwen3-VL-8B-Thinking",
+  "data_root": "trainset/circuit_netlist_trainset",
+  "out": "lora/qwen3vl8b-thinking-q0",
+  "epochs": 3,
+  "lr": 0.0001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "grad_accum": 8,
+  "max_image_tokens": 4096,
+  "min_image_tokens": 1024,
+  "empty_think": true,
+  "limit": null,
+  "seed": 6694
+ },
+ "trainable_params": 43646976,
+ "epochs": [
+  {
+   "epoch": 0,
+   "val_loss": 0.26659709389011066,
+   "seconds": 0
+  },
+  {
+   "epoch": 1,
+   "val_loss": 4.549869322545419e-06,
+   "seconds": 665
+  },
+  {
+   "epoch": 2,
+   "val_loss": 2.7556034846535718e-06,
+   "seconds": 1333
+  },
+  {
+   "epoch": 3,
+   "val_loss": 2.592621054494278e-06,
+   "seconds": 1999
+  }
+ ],
+ "val_exact_match_before": [
+  0,
+  60
+ ],
+ "val_exact_match": [
+  60,
+  60
+ ],
+ "samples_before": [
+  {
+   "id": "T0601",
+   "generated": "Got it, let's look at the circuit diagram. First, I need to identify each component: resistors R1, R2, R3, R4 and capacitor C1. For each, find their two endpoints (nodes) and value.\n\nStarting with R1: The diagram shows R1 connected between IN and X. So nodes are IN and X. Value is 2.5 kΩ, which should be written as \"2.5k\".\n\nR2: R2 is connected between X and OUT. Wait, no, let's check. The right side: R2 is from X? Wait, no. Wait, the top right: R2 is connected to OUT. Let's see the connections. The top horizontal wire goes from IN to R1 (top of R1), then R1 goes down to X. Then from X, there's a wire to R3 (left end of R3), and R3 goes to OUT. Then R2 is connected from the top horizontal wire (after R1) to OUT? Wait, no. Wait, the diagram: IN is the top left. The top wire goes from IN to the top of R1, then R1 goes down to X. Then from X, there's a wire going to the left (to C1's top? No, C1 is connected between IN and 0? Wait, no. Wait, C1 is connected between the node that's IN? Wait, no. Let's list all nodes.\n\nNodes: IN (top left), X (the node where R1, R3, and the top wire meet?), 0 (ground), OUT (right side).\n\nWait, let's trace each component:\n\nR1: The resistor labeled R1 (2.5kΩ) is connected between IN and X. So first endpoint IN, second X.\n\nR2: R2 is 8kΩ. Looking at the diagram, R2 is connected",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0602",
+   "generated": "Got it, let's look at the circuit diagram. First, I need to identify each component: resistors R1, R2, R3, R4 and capacitor C1. For each, find their two endpoints (nodes) and value.\n\nStarting with R1: The diagram shows R1 is connected from OUT to... Wait, looking at the right side. R1 is labeled 6 kΩ. The top of R1 is connected to the node that's part of the top horizontal wire. Wait, the top horizontal wire connects IN to R2's top, R1's top, and R3's top? Wait, no. Let's trace each component.\n\nFirst, R1: The label says R1 6 kΩ. The two ends: one end is OUT (since OUT is the output terminal), and the other end is connected to R3. Wait, R3 is 2 kΩ, and R1 is 6 kΩ. Let's see the connections. The top horizontal line: IN is on the left, then R2 (3 kΩ) is connected from that top line down to node X. Then R1 (6 kΩ) is connected from the top line to OUT. Wait, no, the diagram shows R1 as 6 kΩ, with one end at the top horizontal wire (which is connected to IN and R2's top) and the other end at OUT. Wait, no, the OUT is the bottom of R1? Wait, the OUT label is on the right side, connected to R1's bottom. So R1's top node is the same as the top horizontal wire (which is connected to IN and R2's top), and R1's bottom is OUT. Wait, but the top horizontal wire: IN is connected to that wire, and R2 is connected from that wire to node X. Then R1 is connected from that same top wire to OUT. Wait,",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0603",
+   "generated": "Got it, let's look at the circuit diagram. First, I need to identify each component: resistors R1, R2, R3, R4 and capacitor C1. For each, find their two endpoints (nodes) and value.\n\nStarting with R1: The diagram shows R1 as 1.5 kΩ. Its endpoints are IN (top left) and OUT (right side). Wait, no, let's check. The top wire is IN, then R1 is connected from the right end of the top horizontal wire to OUT. Wait, the top horizontal wire connects IN to R3 and R1. Wait, no, the nodes: the top node is IN, then R3 is connected from IN to node X? Wait, no, let's trace the connections.\n\nWait, the circuit has:\n\n- V1 is a voltage source from IN to ground (0). So IN is the positive terminal, ground is 0.\n\n- C1 is connected between IN and node X? Wait, no. Let's list all nodes:\n\nNodes are IN, X, OUT, 0 (ground).\n\nLooking at R1: R1 is labeled 1.5 kΩ. It's connected from the right end of the top horizontal wire to OUT. Wait, the top horizontal wire goes from IN to the right, then splits? Wait, no. Let's see:\n\nThe top wire is IN. Then, from IN, there's a branch down to R3 (2.5 kΩ) which goes to node X. Also, from IN, there's a branch to R1 (1.5 kΩ) which goes to OUT. Wait, no, the diagram shows R1 as 1.5 kΩ, connected from the right end of the top horizontal line to OUT. Wait, the top horizontal line is IN to the right, then R1 is connected from that right end to OUT. Wait, no, the diagram",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}"
+  }
+ ],
+ "image_tokens": 2170,
+ "samples": [
+  {
+   "id": "T0601",
+   "generated": "</think>\n\n{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"8k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"OUT\", \"0\"], \"value\": \"8k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0602",
+   "generated": "</think>\n\n{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"6k\"},\n  \"R2\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"2k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1.5k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"1u\"}\n}"
+  },
+  {
+   "id": "T0603",
+   "generated": "</think>\n\n{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}",
+   "reference": "{\n  \"R1\": {\"nodes\": [\"IN\", \"OUT\"], \"value\": \"1.5k\"},\n  \"R2\": {\"nodes\": [\"X\", \"OUT\"], \"value\": \"3k\"},\n  \"R3\": {\"nodes\": [\"IN\", \"X\"], \"value\": \"2.5k\"},\n  \"R4\": {\"nodes\": [\"X\", \"0\"], \"value\": \"3k\"},\n  \"C1\": {\"nodes\": [\"X\", \"0\"], \"value\": \"2.2u\"}\n}"
+  }
+ ]
+}
