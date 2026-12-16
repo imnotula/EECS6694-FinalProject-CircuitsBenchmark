@@ -1,0 +1,818 @@
+{
+  "N01": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 6,
+    "note": "Anchor; previous T01. Floating C1 between X and OUT.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "OUT"
+          ],
+          "uF": 2
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/500000*s)*VX + (-1/2000 - 1/500000*s)*VO - (1/3000)*U = 0",
+        "KCL at OUT: (-1/2000 - 1/500000*s)*VX + (3/4000 + 1/500000*s)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "-1/2000"
+        ],
+        [
+          "-1/2000",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/500000",
+          "-1/500000"
+        ],
+        [
+          "-1/500000",
+          "1/500000"
+        ]
+      ],
+      "b_siemens": [
+        "1/3000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -333.333333333
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "1000/9",
+        "4/9"
+      ],
+      "denominator_low_to_high_monic": [
+        "1000/3",
+        "1"
+      ],
+      "text": "(0.4444444444*s + 111.1111111) / (s + 333.3333333)"
+    },
+    "Q2": {
+      "V_X_0plus": 2.66666666667,
+      "V_OUT_0plus": 2.66666666667,
+      "V_X_infinity": 3.0,
+      "V_OUT_infinity": 2.0,
+      "continuity": [
+        "V(X,0+) - V(OUT,0+) = 0 V"
+      ],
+      "measured_0plus": 2.66666666667,
+      "measured_infinity": 2.0,
+      "jump_at_0": 2.66666666667,
+      "direction_after_jump": "downward",
+      "direction_note": ""
+    },
+    "Q3": {
+      "response": "2 + 0.6666666667*exp(-333.3333333*t)",
+      "value_1ms": 2.47768754038,
+      "modes": [
+        [
+          -333.333333333,
+          0.666666666667
+        ]
+      ],
+      "poles_in_measured_response": [
+        -333.333333333
+      ]
+    },
+    "Q4": {
+      "shortcut_valid": false,
+      "shortcut_tau_ms": [
+        30.0
+      ],
+      "actual_time_constants_ms": [
+        3.0
+      ],
+      "value_5ms": 2.12591706856,
+      "resistance_seen_by_C1_kohm": 1.5
+    }
+  },
+  "N02": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 6,
+    "note": "N01 with C1 moved from X-OUT to X-ground.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "0"
+          ],
+          "uF": 2
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/500000*s)*VX + (-1/2000)*VO - (1/3000)*U = 0",
+        "KCL at OUT: (-1/2000)*VX + (3/4000)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "-1/2000"
+        ],
+        [
+          "-1/2000",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/500000",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "b_siemens": [
+        "1/3000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -333.333333333
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "1000/9"
+      ],
+      "denominator_low_to_high_monic": [
+        "1000/3",
+        "1"
+      ],
+      "text": "(111.1111111) / (s + 333.3333333)"
+    },
+    "Q2": {
+      "V_X_0plus": 0.0,
+      "V_OUT_0plus": 0.0,
+      "V_X_infinity": 3.0,
+      "V_OUT_infinity": 2.0,
+      "continuity": [
+        "V(X,0+) - V(0,0+) = 0 V"
+      ],
+      "measured_0plus": 0.0,
+      "measured_infinity": 2.0,
+      "jump_at_0": 0.0,
+      "direction_after_jump": "upward",
+      "direction_note": ""
+    },
+    "Q3": {
+      "response": "2 - 2*exp(-333.3333333*t)",
+      "value_1ms": 0.566937378852,
+      "modes": [
+        [
+          -333.333333333,
+          -2.0
+        ]
+      ],
+      "poles_in_measured_response": [
+        -333.333333333
+      ]
+    },
+    "Q4": {
+      "shortcut_valid": false,
+      "shortcut_tau_ms": [
+        30.0
+      ],
+      "actual_time_constants_ms": [
+        3.0
+      ],
+      "value_5ms": 1.62224879432,
+      "resistance_seen_by_C1_kohm": 1.5
+    }
+  },
+  "N03": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 6,
+    "note": "N01 with C1 precharged to +3 V.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "OUT"
+          ],
+          "uF": 2
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/500000*s)*VX + (-1/2000 - 1/500000*s)*VO - (1/3000)*U = 0",
+        "KCL at OUT: (-1/2000 - 1/500000*s)*VX + (3/4000 + 1/500000*s)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "-1/2000"
+        ],
+        [
+          "-1/2000",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/500000",
+          "-1/500000"
+        ],
+        [
+          "-1/500000",
+          "1/500000"
+        ]
+      ],
+      "b_siemens": [
+        "1/3000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -333.333333333
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "1000/9",
+        "4/9"
+      ],
+      "denominator_low_to_high_monic": [
+        "1000/3",
+        "1"
+      ],
+      "text": "(0.4444444444*s + 111.1111111) / (s + 333.3333333)"
+    },
+    "Q2": {
+      "V_X_0plus": 3.66666666667,
+      "V_OUT_0plus": 0.666666666667,
+      "V_X_infinity": 3.0,
+      "V_OUT_infinity": 2.0,
+      "continuity": [
+        "V(X,0+) - V(OUT,0+) = 3 V"
+      ],
+      "measured_0plus": 0.666666666667,
+      "measured_infinity": 2.0,
+      "jump_at_0": 2.66666666667,
+      "direction_after_jump": "upward",
+      "direction_note": ""
+    },
+    "Q3": {
+      "response": "2 - 1.333333333*exp(-333.3333333*t)",
+      "value_1ms": 1.04462491923,
+      "modes": [
+        [
+          -333.333333333,
+          -1.33333333333
+        ]
+      ],
+      "poles_in_measured_response": [
+        -333.333333333
+      ]
+    },
+    "Q4": {
+      "required_precharge_V": 1.0,
+      "constant_OUT_V": 2.0,
+      "check": "X = 3.0 V, OUT = 2.0 V at DC, so V_C = 1.0 V"
+    }
+  },
+  "N04": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 6,
+    "note": "N01 driven by a 1 ms pulse; falls before settling.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "OUT"
+          ],
+          "uF": 2
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/500000*s)*VX + (-1/2000 - 1/500000*s)*VO - (1/3000)*U = 0",
+        "KCL at OUT: (-1/2000 - 1/500000*s)*VX + (3/4000 + 1/500000*s)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "-1/2000"
+        ],
+        [
+          "-1/2000",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/500000",
+          "-1/500000"
+        ],
+        [
+          "-1/500000",
+          "1/500000"
+        ]
+      ],
+      "b_siemens": [
+        "1/3000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -333.333333333
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "1000/9",
+        "4/9"
+      ],
+      "denominator_low_to_high_monic": [
+        "1000/3",
+        "1"
+      ],
+      "text": "(0.4444444444*s + 111.1111111) / (s + 333.3333333)"
+    },
+    "Q2": {
+      "V_X_0plus": 2.66666666667,
+      "V_OUT_0plus": 2.66666666667,
+      "V_X_1ms_minus": 2.76115622981,
+      "V_OUT_1ms_minus": 2.47768754038,
+      "V_X_1ms_plus": 0.0944895631421,
+      "V_OUT_1ms_plus": -0.188979126284,
+      "continuous_at_falling_edge": "V_X - V_OUT = 0.283468689426 V on both sides"
+    },
+    "Q3": {
+      "response_before_1ms": "2 + 0.6666666667*exp(-333.3333333*t)",
+      "response_after_1ms": "-0.1889791263*exp(-333.3333333*delta)",
+      "value_2ms": -0.135409461027
+    },
+    "Q4": {
+      "direction_after_falling_edge": "upward",
+      "start_V": -0.188979126284,
+      "final_V": 0.0,
+      "pole_per_s": -333.333333333,
+      "value_5ms": -0.0498143568521,
+      "C1_voltage_across_edge": 0.283468689426
+    }
+  },
+  "N05": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 6,
+    "note": "Two grounded capacitors (RC ladder); previous T04.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "0"
+          ],
+          "uF": 2
+        },
+        {
+          "ref": "C2",
+          "nodes": [
+            "OUT",
+            "0"
+          ],
+          "uF": 1
+        }
+      ],
+      "kcl": [
+        "KCL at X: (13/12000 + 1/500000*s)*VX + (-1/3000)*VO - (1/2000)*U = 0",
+        "KCL at OUT: (-1/3000)*VX + (1/2000 + 1/1000000*s)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "13/12000",
+          "-1/3000"
+        ],
+        [
+          "-1/3000",
+          "1/2000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/500000",
+          "0"
+        ],
+        [
+          "0",
+          "1/1000000"
+        ]
+      ],
+      "b_siemens": [
+        "1/2000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -284.212152258,
+      -757.454514408
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "250000/3"
+      ],
+      "denominator_low_to_high_monic": [
+        "1937500/9",
+        "3125/3",
+        "1"
+      ],
+      "text": "(83333.33333) / (s^2 + 1041.666667*s + 215277.7778)"
+    },
+    "Q2": {
+      "V_X_0plus": 0.0,
+      "V_OUT_0plus": 0.0,
+      "V_X_infinity": 3.48387096774,
+      "V_OUT_infinity": 2.32258064516,
+      "continuity": [
+        "V(X,0+) - V(0,0+) = 0 V",
+        "V(OUT,0+) - V(0,0+) = 0 V"
+      ],
+      "measured_0plus": 0.0,
+      "measured_infinity": 2.32258064516,
+      "jump_at_0": 0.0,
+      "direction_after_jump": "upward",
+      "direction_note": "first derivative at 0+ is zero; the sign comes from derivative order 2"
+    },
+    "Q3": {
+      "response": "2.322580645 - 3.717438115*exp(-284.2121523*t) + 1.39485747*exp(-757.4545144*t)",
+      "value_1ms": 0.178801460367,
+      "modes": [
+        [
+          -284.212152258,
+          -3.71743811514
+        ],
+        [
+          -757.454514408,
+          1.39485746998
+        ]
+      ],
+      "poles_in_measured_response": [
+        -284.212152258,
+        -757.454514408
+      ]
+    },
+    "Q4": {
+      "shortcut_valid": false,
+      "shortcut_tau_ms": [
+        30.0,
+        15.0
+      ],
+      "actual_time_constants_ms": [
+        3.51849838951,
+        1.32021128791
+      ],
+      "value_5ms": 1.45658011827,
+      "characteristic_polynomial_monic": "s^2 + 1041.666667*s + 215277.7778"
+    }
+  },
+  "N06": {
+    "wiring": "A",
+    "measured_output": "V_OUT",
+    "input_high_V": 8,
+    "note": "Floating C1 plus grounded C2; previous T05.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "OUT"
+          ],
+          "uF": 1
+        },
+        {
+          "ref": "C2",
+          "nodes": [
+            "OUT",
+            "0"
+          ],
+          "uF": 2
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/1000000*s)*VX + (-1/2000 - 1/1000000*s)*VO - (1/3000)*U = 0",
+        "KCL at OUT: (-1/2000 - 1/1000000*s)*VX + (3/4000 + 3/1000000*s)*VO = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "-1/2000"
+        ],
+        [
+          "-1/2000",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/1000000",
+          "-1/1000000"
+        ],
+        [
+          "-1/1000000",
+          "3/1000000"
+        ]
+      ],
+      "b_siemens": [
+        "1/3000",
+        "0"
+      ]
+    },
+    "internal_poles_per_s": [
+      -215.635347796,
+      -1159.3646522
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "250000/3",
+        "500/3"
+      ],
+      "denominator_low_to_high_monic": [
+        "250000",
+        "1375",
+        "1"
+      ],
+      "text": "(166.6666667*s + 83333.33333) / (s^2 + 1375*s + 250000)"
+    },
+    "Q2": {
+      "V_X_0plus": 0.0,
+      "V_OUT_0plus": 0.0,
+      "V_X_infinity": 4.0,
+      "V_OUT_infinity": 2.66666666667,
+      "continuity": [
+        "V(X,0+) - V(OUT,0+) = 0 V",
+        "V(OUT,0+) - V(0,0+) = 0 V"
+      ],
+      "measured_0plus": 0.0,
+      "measured_infinity": 2.66666666667,
+      "jump_at_0": 0.0,
+      "direction_after_jump": "upward",
+      "direction_note": ""
+    },
+    "Q3": {
+      "response": "2.666666667 - 1.863146276*exp(-215.6353478*t) - 0.8035203905*exp(-1159.364652*t)",
+      "value_1ms": 0.912863794005,
+      "modes": [
+        [
+          -215.635347796,
+          -1.86314627616
+        ],
+        [
+          -1159.3646522,
+          -0.803520390507
+        ]
+      ],
+      "poles_in_measured_response": [
+        -215.635347796,
+        -1159.3646522
+      ]
+    },
+    "Q4": {
+      "shortcut_valid": false,
+      "shortcut_tau_ms": [
+        15.0,
+        30.0
+      ],
+      "actual_time_constants_ms": [
+        4.63745860882,
+        0.862541391182
+      ],
+      "value_5ms": 2.03035542637,
+      "characteristic_polynomial_monic": "s^2 + 1375*s + 250000"
+    }
+  },
+  "N07": {
+    "wiring": "E",
+    "measured_output": "D",
+    "input_high_V": 6,
+    "note": "Symmetric twin dividers; differential output cancels.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "0"
+          ],
+          "uF": 1
+        },
+        {
+          "ref": "C2",
+          "nodes": [
+            "OUT",
+            "0"
+          ],
+          "uF": 1
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/1000000*s)*VX - (1/2000)*U = 0",
+        "KCL at OUT: (1/1000 + 1/1000000*s)*VO - (1/2000)*U = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "0"
+        ],
+        [
+          "0",
+          "1/1000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/1000000",
+          "0"
+        ],
+        [
+          "0",
+          "1/1000000"
+        ]
+      ],
+      "b_siemens": [
+        "1/2000",
+        "1/2000"
+      ]
+    },
+    "internal_poles_per_s": [
+      -1000.0,
+      -1000.0
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "0"
+      ],
+      "denominator_low_to_high_monic": [
+        "1000000",
+        "2000",
+        "1"
+      ],
+      "text": "0"
+    },
+    "Q2": {
+      "V_X_0plus": 0.0,
+      "V_OUT_0plus": 0.0,
+      "V_X_infinity": 3.0,
+      "V_OUT_infinity": 3.0,
+      "continuity": [
+        "V(X,0+) - V(0,0+) = 0 V",
+        "V(OUT,0+) - V(0,0+) = 0 V"
+      ],
+      "measured_0plus": 0.0,
+      "measured_infinity": 0.0,
+      "jump_at_0": 0.0,
+      "D_0plus": 0.0,
+      "D_infinity": 0.0
+    },
+    "Q3": {
+      "response": "0",
+      "value_1ms": 0.0,
+      "modes": [
+        [
+          -1000.0,
+          0.0
+        ]
+      ],
+      "poles_in_measured_response": [],
+      "cancellation": "Both internal modes cancel in D for this symmetric zero-state step."
+    },
+    "Q4": {
+      "initial_cap_voltages": {
+        "C1": 1.0,
+        "C2": 0.0
+      },
+      "response": "1*exp(-1000*t)",
+      "value_1ms": 0.367879441171,
+      "zero_state_H_alone_sufficient": false
+    }
+  },
+  "N08": {
+    "wiring": "E",
+    "measured_output": "D",
+    "input_high_V": 6,
+    "note": "N07 with only R4 changed; symmetry broken.",
+    "Q1": {
+      "capacitors": [
+        {
+          "ref": "C1",
+          "nodes": [
+            "X",
+            "0"
+          ],
+          "uF": 1
+        },
+        {
+          "ref": "C2",
+          "nodes": [
+            "OUT",
+            "0"
+          ],
+          "uF": 1
+        }
+      ],
+      "kcl": [
+        "KCL at X: (1/1000 + 1/1000000*s)*VX - (1/2000)*U = 0",
+        "KCL at OUT: (3/4000 + 1/1000000*s)*VO - (1/2000)*U = 0"
+      ],
+      "G_siemens": [
+        [
+          "1/1000",
+          "0"
+        ],
+        [
+          "0",
+          "3/4000"
+        ]
+      ],
+      "C_farad": [
+        [
+          "1/1000000",
+          "0"
+        ],
+        [
+          "0",
+          "1/1000000"
+        ]
+      ],
+      "b_siemens": [
+        "1/2000",
+        "1/2000"
+      ]
+    },
+    "internal_poles_per_s": [
+      -750.0,
+      -1000.0
+    ],
+    "transfer_function": {
+      "numerator_low_to_high": [
+        "-125000"
+      ],
+      "denominator_low_to_high_monic": [
+        "750000",
+        "1750",
+        "1"
+      ],
+      "text": "(-125000) / (s^2 + 1750*s + 750000)"
+    },
+    "Q2": {
+      "V_X_0plus": 0.0,
+      "V_OUT_0plus": 0.0,
+      "V_X_infinity": 3.0,
+      "V_OUT_infinity": 4.0,
+      "continuity": [
+        "V(X,0+) - V(0,0+) = 0 V",
+        "V(OUT,0+) - V(0,0+) = 0 V"
+      ],
+      "measured_0plus": 0.0,
+      "measured_infinity": -1.0,
+      "jump_at_0": 0.0,
+      "D_0plus": 0.0,
+      "D_infinity": -1.0
+    },
+    "Q3": {
+      "response": "-1 + 4*exp(-750*t) - 3*exp(-1000*t)",
+      "value_1ms": -0.21417211255,
+      "modes": [
+        [
+          -750.0,
+          4.0
+        ],
+        [
+          -1000.0,
+          -3.0
+        ]
+      ],
+      "poles_in_measured_response": [
+        -750.0,
+        -1000.0
+      ]
+    },
+    "Q4": {
+      "initial_cap_voltages": {
+        "C1": 1.0,
+        "C2": 0.0
+      },
+      "response": "-1 + 4*exp(-750*t) - 2*exp(-1000*t)",
+      "value_1ms": 0.153707328621,
+      "zero_state_H_alone_sufficient": false
+    }
+  }
+}

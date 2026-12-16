@@ -34,6 +34,7 @@ Every case tests the same four skills. Q1 identifies which parts touch OUT. Q2 a
 - [Original proposal](docs/source/proposal.pdf) · [course requirements](docs/source/course-project-requirements.png)
 - [Earlier DC voltage-divider warm-up](warmup/START_HERE.md), outside the 12 matched cases
 - [Smaller-junction schematics](ablations), one optional visual control per base circuit
+- [V2 diagnostic set N01–N08](v2/README.md): harder follow-up after the P-series ceiling. It adds two-capacitor, precharged, pulsed and differential-cancellation cases, in the same per-case layout
 
 ## Reproduce
 

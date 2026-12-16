@@ -1,0 +1,13 @@
+* N03 q4: run with  ngspice -b N03-q4.cir
+V1 IN 0 PULSE(0 6 0 1n 1n 100m 1)
+R1 IN X 3k
+R2 X 0 6k
+R3 X OUT 2k
+R4 OUT 0 4k
+C1 X OUT 2u IC=1
+EDIFF DIFF 0 X OUT 1
+.tran 1u 10m 0 1u uic
+.meas tran y0 find v(out) at=10n
+.meas tran y1 find v(out) at=1m
+.meas tran y2 find v(out) at=5m
+.end
