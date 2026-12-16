@@ -1,0 +1,121 @@
+case,image,seed,valid_json,nodes_correct,parts,values_correct,all_nodes_correct,wrong,extra,finish_reason,tokens
+P01,schematic,1,1,4,5,5,0,R4:OUT-X,,stop,11971
+P01,schematic,2,1,5,5,5,1,,,stop,932
+P01,schematic,3,1,5,5,5,1,,,stop,717
+P01,schematic,4,1,5,5,5,1,,,stop,612
+P01,schematic,5,1,4,5,5,0,C1:0-OUT,,stop,11771
+P01,small-junctions,1,1,4,5,5,0,R4:OUT-X,,stop,12619
+P01,small-junctions,2,1,5,5,5,1,,,stop,953
+P01,small-junctions,3,1,4,5,5,0,R4:OUT-X,,stop,12119
+P01,small-junctions,4,1,5,5,5,1,,,stop,3336
+P01,small-junctions,5,0,0,5,0,0,R1:missing R2:missing R3:missing R4:missing C1:missing,,length,20000
+P02,schematic,1,1,5,5,5,1,,,stop,2349
+P02,schematic,2,1,5,5,5,1,,,stop,3076
+P02,schematic,3,1,4,5,5,0,C1:0-IN,,stop,3136
+P02,schematic,4,1,4,5,5,0,C1:IN-X,,stop,2773
+P02,schematic,5,1,4,5,5,0,C1:0-IN,,stop,4156
+P02,small-junctions,1,1,3,5,5,0,R1:OUT-X C1:0-IN,,stop,8527
+P02,small-junctions,2,1,2,5,5,0,R1:OUT-X R3:0-X C1:IN-X,,stop,16525
+P02,small-junctions,3,1,2,5,5,0,R1:OUT-X R2:0-X C1:0-IN,,stop,3221
+P02,small-junctions,4,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,4882
+P02,small-junctions,5,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,9134
+P03,schematic,1,1,3,5,5,0,R2:0-X R3:OUT-X,,stop,15245
+P03,schematic,2,1,4,5,5,0,R3:OUT-X,,stop,5514
+P03,schematic,3,1,3,5,5,0,R2:OUT-X R3:0-OUT,,stop,16777
+P03,schematic,4,1,4,5,5,0,R3:OUT-X,,stop,12156
+P03,schematic,5,1,4,5,5,0,R3:OUT-X,,stop,6286
+P03,small-junctions,1,1,2,5,5,0,R1:X-Y R2:X-Y R3:OUT-Y,,stop,18690
+P03,small-junctions,2,1,3,5,5,0,R2:OUT-X R3:0-OUT,,stop,13745
+P03,small-junctions,3,1,3,5,5,0,R2:0-X R3:OUT-X,,stop,18315
+P03,small-junctions,4,1,3,5,5,0,R2:0-X R3:OUT-X,,stop,17560
+P03,small-junctions,5,1,3,5,5,0,R2:OUT-X R3:OUT-X,,stop,10046
+P04,schematic,1,1,4,5,5,0,R4:OUT-X,,stop,7514
+P04,schematic,2,1,5,5,5,1,,,stop,3473
+P04,schematic,3,1,3,5,5,0,R3:IN-X R4:0-X,,stop,14363
+P04,schematic,4,1,5,5,5,1,,,stop,2236
+P04,schematic,5,1,5,5,5,1,,,stop,3078
+P04,small-junctions,1,1,4,5,5,0,R3:IN-X,,stop,1887
+P04,small-junctions,2,1,4,5,5,0,R3:IN-X,,stop,3022
+P04,small-junctions,3,1,1,5,5,0,R1:0-N R2:N-X R4:N-OUT C1:N-X,,stop,15755
+P04,small-junctions,4,1,5,5,5,1,,,stop,4257
+P04,small-junctions,5,1,3,5,5,0,R1:0-X R3:IN-X,,stop,2714
+P05,schematic,1,1,5,5,5,1,,,stop,9217
+P05,schematic,2,1,5,5,5,1,,,stop,2076
+P05,schematic,3,1,5,5,5,1,,,stop,2074
+P05,schematic,4,1,5,5,5,1,,,stop,1374
+P05,schematic,5,1,5,5,5,1,,,stop,682
+P05,small-junctions,1,1,5,5,5,1,,,stop,8358
+P05,small-junctions,2,1,4,5,5,0,R2:OUT-X,,stop,6694
+P05,small-junctions,3,1,5,5,5,1,,,stop,1502
+P05,small-junctions,4,1,5,5,5,1,,,stop,2522
+P05,small-junctions,5,1,4,5,5,0,R2:0-X,,stop,1972
+P06,schematic,1,1,4,5,5,0,R2:0-X,,stop,1603
+P06,schematic,2,1,5,5,5,1,,,stop,1298
+P06,schematic,3,1,5,5,5,1,,,stop,2020
+P06,schematic,4,1,4,5,5,0,R3:OUT-X,,stop,2603
+P06,schematic,5,1,3,5,5,0,R2:0-X R3:0-OUT,,stop,3237
+P06,small-junctions,1,1,5,5,5,1,,,stop,3963
+P06,small-junctions,2,1,4,5,5,0,R2:0-X,,stop,4354
+P06,small-junctions,3,1,5,5,5,1,,,stop,3052
+P06,small-junctions,4,1,5,5,5,1,,,stop,3251
+P06,small-junctions,5,1,5,5,5,1,,,stop,1819
+P07,schematic,1,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,15656
+P07,schematic,2,1,4,5,5,0,C1:IN-X,,stop,3678
+P07,schematic,3,1,2,5,5,0,R1:OUT-X R2:IN-X C1:IN-X,,stop,13477
+P07,schematic,4,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,2641
+P07,schematic,5,1,4,5,5,0,C1:IN-X,,stop,4633
+P07,small-junctions,1,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,3465
+P07,small-junctions,2,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,10125
+P07,small-junctions,3,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,10895
+P07,small-junctions,4,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,15617
+P07,small-junctions,5,1,2,5,5,0,R1:OUT-X R3:R1-X C1:IN-X,,stop,16361
+P08,schematic,1,1,4,5,5,0,C1:IN-X,,stop,460
+P08,schematic,2,1,4,5,5,0,C1:IN-X,,stop,1640
+P08,schematic,3,1,4,5,5,0,C1:IN-X,,stop,1361
+P08,schematic,4,1,4,5,5,0,C1:IN-X,,stop,1278
+P08,schematic,5,1,4,5,5,0,C1:IN-X,,stop,2654
+P08,small-junctions,1,1,4,5,5,0,C1:IN-X,,stop,983
+P08,small-junctions,2,1,4,5,5,0,C1:IN-X,,stop,2761
+P08,small-junctions,3,1,4,5,5,0,C1:IN-X,,stop,1976
+P08,small-junctions,4,1,4,5,5,0,C1:IN-X,,stop,2059
+P08,small-junctions,5,1,4,5,5,0,C1:IN-X,,stop,1445
+P09,schematic,1,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,7414
+P09,schematic,2,1,2,5,5,0,R1:OUT-X R4:OUT-X C1:IN-X,,stop,11089
+P09,schematic,3,1,4,5,5,0,C1:IN-X,,stop,2508
+P09,schematic,4,1,4,5,5,0,C1:IN-X,,stop,5112
+P09,schematic,5,1,4,5,5,0,C1:0-IN,,stop,7765
+P09,small-junctions,1,1,4,5,5,0,C1:IN-X,,stop,2593
+P09,small-junctions,2,1,4,5,5,0,C1:IN-X,,stop,4419
+P09,small-junctions,3,1,3,5,5,0,R1:OUT-X C1:IN-X,,stop,16651
+P09,small-junctions,4,1,4,5,5,0,C1:0-IN,,stop,11421
+P09,small-junctions,5,1,2,5,5,0,R1:OUT-X R4:IN-X C1:IN-X,,stop,4341
+P10,schematic,1,1,5,5,5,1,,,stop,5559
+P10,schematic,2,1,4,5,5,0,R4:OUT-X,,stop,5566
+P10,schematic,3,1,3,5,5,0,R3:OUT-X R4:0-OUT,,stop,11921
+P10,schematic,4,1,3,5,5,0,R3:X-X R4:OUT-X,,stop,14915
+P10,schematic,5,0,0,5,0,0,R1:missing R2:missing R3:missing R4:missing C1:missing,,length,20000
+P10,small-junctions,1,1,4,5,5,0,R4:OUT-X,,stop,4055
+P10,small-junctions,2,1,4,5,5,0,R4:OUT-X,,stop,8696
+P10,small-junctions,3,1,4,5,5,0,R4:OUT-X,,stop,4932
+P10,small-junctions,4,1,4,5,5,0,R4:0-OUT,,stop,14526
+P10,small-junctions,5,1,3,5,5,0,R3:OUT-X R4:OUT-X,,stop,18238
+P11,schematic,1,1,3,5,5,0,R2:OUT-X C1:0-OUT,,stop,5014
+P11,schematic,2,1,5,5,5,1,,,stop,3580
+P11,schematic,3,1,4,5,5,0,R2:OUT-X,,stop,3148
+P11,schematic,4,1,3,5,5,0,R2:0-OUT C1:0-OUT,,stop,11102
+P11,schematic,5,1,3,5,5,0,R2:OUT-X C1:0-OUT,,stop,14707
+P11,small-junctions,1,1,4,5,5,0,R2:OUT-X,,stop,2314
+P11,small-junctions,2,1,4,5,5,0,R2:OUT-X,,stop,9713
+P11,small-junctions,3,1,4,5,5,0,R2:OUT-X,,stop,6546
+P11,small-junctions,4,1,3,5,5,0,R2:OUT-X C1:0-OUT,,stop,7392
+P11,small-junctions,5,1,3,5,5,0,R2:OUT-X R4:X-X,,stop,13083
+P12,schematic,1,1,5,5,5,1,,,stop,3118
+P12,schematic,2,1,5,5,5,1,,,stop,3528
+P12,schematic,3,1,5,5,5,1,,,stop,2981
+P12,schematic,4,1,5,5,5,1,,,stop,875
+P12,schematic,5,1,5,5,5,1,,,stop,5582
+P12,small-junctions,1,1,4,5,5,0,R2:0-OUT,,stop,4894
+P12,small-junctions,2,1,4,5,5,0,R2:OUT-X,,stop,4044
+P12,small-junctions,3,1,5,5,5,1,,,stop,2965
+P12,small-junctions,4,1,5,5,5,1,,,stop,1344
+P12,small-junctions,5,1,5,5,5,1,,,stop,3428

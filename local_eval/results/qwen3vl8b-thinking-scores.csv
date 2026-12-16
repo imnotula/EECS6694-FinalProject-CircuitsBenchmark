@@ -1,0 +1,1021 @@
+case,question,condition,seed,score,flag,note
+P01,Q1,ablation,1,1,,C1 R3 R4
+P01,Q1,ablation,2,1,,C1 R3 R4
+P01,Q1,ablation,3,1,,C1 R3 R4
+P01,Q1,ablation,4,1,,C1 R3 R4
+P01,Q1,ablation,5,1,,C1 R3 R4
+P01,Q1,image,1,1,,C1 R3 R4
+P01,Q1,image,2,1,,C1 R3 R4
+P01,Q1,image,3,1,,C1 R3 R4
+P01,Q1,image,4,1,,C1 R3 R4
+P01,Q1,image,5,1,,C1 R3 R4
+P01,Q1,netlist,1,1,fallback,C1 R3 R4
+P01,Q1,netlist,2,1,,C1 R3 R4
+P01,Q1,netlist,3,0,invalid,length
+P01,Q1,netlist,4,0,,C1 V1
+P01,Q1,netlist,5,1,fallback,C1 R3 R4
+P01,Q1,noinput,1,0,,C1 R1
+P01,Q1,noinput,2,0,,C1 R1 V1
+P01,Q1,noinput,3,0,,C1 R1
+P01,Q1,noinput,4,0,,C1 R1
+P01,Q1,noinput,5,0,,R1
+P01,Q2,ablation,1,1,human,first=downward up=3 down=1
+P01,Q2,ablation,2,1,human,first=downward up=1 down=1
+P01,Q2,ablation,3,1,human,first=downward up=4 down=4
+P01,Q2,ablation,4,1,human,first=downward up=1 down=2
+P01,Q2,ablation,5,1,human,first=downward up=1 down=3
+P01,Q2,image,1,1,human,first=downward up=1 down=1
+P01,Q2,image,2,0,human,first=upward up=2 down=3
+P01,Q2,image,3,1,human,first=downward up=0 down=2
+P01,Q2,image,4,1,human,first=downward up=0 down=2
+P01,Q2,image,5,1,human,first=downward up=1 down=4
+P01,Q2,netlist,1,0,human,first=upward up=1 down=0
+P01,Q2,netlist,2,0,invalid,length
+P01,Q2,netlist,3,0,human,first=upward up=1 down=0
+P01,Q2,netlist,4,1,human,first=downward up=0 down=1
+P01,Q2,netlist,5,1,human,first=downward up=0 down=1
+P01,Q2,noinput,1,1,human,first=downward up=0 down=1
+P01,Q2,noinput,2,0,human,first=upward up=2 down=0
+P01,Q2,noinput,3,0,human,first=upward up=2 down=0
+P01,Q2,noinput,4,1,human,first=downward up=0 down=1
+P01,Q2,noinput,5,1,human,first=downward up=0 down=1
+P01,Q3,ablation,1,1,,boxed 2.00 + unit V
+P01,Q3,ablation,2,1,,boxed 2.00   V
+P01,Q3,ablation,3,1,,boxed 2.00   V
+P01,Q3,ablation,4,0,invalid,length
+P01,Q3,ablation,5,1,,boxed 2.00 V
+P01,Q3,image,1,1,,boxed 2.00   V
+P01,Q3,image,2,1,,boxed 2.00 + unit V
+P01,Q3,image,3,0,,boxed 3.00 V
+P01,Q3,image,4,0,,boxed 2.67   V
+P01,Q3,image,5,1,,boxed 2.00 V
+P01,Q3,netlist,1,1,,boxed 2.00 + unit V
+P01,Q3,netlist,2,1,,boxed 2.00 + unit volts
+P01,Q3,netlist,3,1,,boxed 2.00 + unit V
+P01,Q3,netlist,4,1,,boxed 2.00 V
+P01,Q3,netlist,5,0,,boxed 2.67 + unit V
+P01,Q3,noinput,1,0,,boxed 5.00 + unit V
+P01,Q3,noinput,2,0,,boxed 5.00 + unit V
+P01,Q3,noinput,3,0,,boxed 4.30 + unit V
+P01,Q3,noinput,4,0,,boxed 5.00 + unit V
+P01,Q3,noinput,5,0,,boxed 5.00 + unit V
+P01,Q4,ablation,1,1,,1.45 ms
+P01,Q4,ablation,2,0,,boxed 1.60 + unit stated before
+P01,Q4,ablation,3,1,,boxed 1.46 + unit ms
+P01,Q4,ablation,4,1,,1.45 ms
+P01,Q4,ablation,5,0,,boxed 1.33 + unit ms
+P01,Q4,image,1,1,,boxed 1.45 + unit ms
+P01,Q4,image,2,1,,1.45 milliseconds
+P01,Q4,image,3,1,,boxed 1.45 + unit ms
+P01,Q4,image,4,1,,boxed 1.45 + unit milliseconds
+P01,Q4,image,5,0,,boxed 1.33 + unit ms
+P01,Q4,netlist,1,1,,boxed 1.45 + unit milliseconds
+P01,Q4,netlist,2,1,,boxed 1.45 + unit milliseconds
+P01,Q4,netlist,3,1,,boxed 1.46 + unit ms
+P01,Q4,netlist,4,1,,boxed 1.46 + unit ms
+P01,Q4,netlist,5,1,,boxed 1.45 + unit ms
+P01,Q4,noinput,1,0,,boxed 1.00 + unit ms
+P01,Q4,noinput,2,0,,boxed 2.00 + unit ms
+P01,Q4,noinput,3,0,,boxed 2.00 + unit ms
+P01,Q4,noinput,4,0,,boxed 2.00 + unit milliseconds
+P01,Q4,noinput,5,0,,boxed 2.00 + unit ms
+P01,T,transcribe,1,1,,wrong=
+P01,T,transcribe,2,1,,wrong=
+P01,T,transcribe,3,1,,wrong=
+P01,T,transcribe,4,1,,wrong=
+P01,T,transcribe,5,1,,wrong=
+P02,Q1,ablation,1,1,,R1 R2 R3
+P02,Q1,ablation,2,1,,R1 R2 R3
+P02,Q1,ablation,3,0,,R1 R3
+P02,Q1,ablation,4,1,,R1 R2 R3
+P02,Q1,ablation,5,1,,R1 R2 R3
+P02,Q1,image,1,1,,R1 R2 R3
+P02,Q1,image,2,1,,R1 R2 R3
+P02,Q1,image,3,1,,R1 R2 R3
+P02,Q1,image,4,1,,R1 R2 R3
+P02,Q1,image,5,1,,R1 R2 R3
+P02,Q1,netlist,1,1,,R1 R2 R3
+P02,Q1,netlist,2,1,,R1 R2 R3
+P02,Q1,netlist,3,1,fallback,R1 R2 R3
+P02,Q1,netlist,4,1,,R1 R2 R3
+P02,Q1,netlist,5,1,,R1 R2 R3
+P02,Q1,noinput,1,0,,C1 R1
+P02,Q1,noinput,2,0,,C1 R1
+P02,Q1,noinput,3,0,,C1 R1
+P02,Q1,noinput,4,0,,C1 R1
+P02,Q1,noinput,5,0,,R1
+P02,Q2,ablation,1,1,human,first=upward up=2 down=0
+P02,Q2,ablation,2,1,human,first=upward up=7 down=0
+P02,Q2,ablation,3,1,human,first=upward up=4 down=0
+P02,Q2,ablation,4,1,human,first=upward up=1 down=0
+P02,Q2,ablation,5,1,human,first=upward up=5 down=0
+P02,Q2,image,1,1,human,first=upward up=1 down=0
+P02,Q2,image,2,1,human,first=upward up=2 down=4
+P02,Q2,image,3,0,human,first=downward up=2 down=2
+P02,Q2,image,4,0,human,first=downward up=8 down=7
+P02,Q2,image,5,1,human,first=upward up=4 down=1
+P02,Q2,netlist,1,1,human,first=upward up=2 down=0
+P02,Q2,netlist,2,0,human,first=downward up=0 down=1
+P02,Q2,netlist,3,1,human,first=upward up=6 down=0
+P02,Q2,netlist,4,0,human,first=None up=0 down=0
+P02,Q2,netlist,5,0,human,first=downward up=0 down=1
+P02,Q2,noinput,1,0,human,first=downward up=0 down=1
+P02,Q2,noinput,2,0,human,first=downward up=1 down=2
+P02,Q2,noinput,3,0,human,first=downward up=0 down=1
+P02,Q2,noinput,4,0,human,first=downward up=2 down=4
+P02,Q2,noinput,5,0,human,first=downward up=0 down=1
+P02,Q3,ablation,1,0,,boxed 1.53 + unit V
+P02,Q3,ablation,2,1,,boxed 3.45   V
+P02,Q3,ablation,3,1,,boxed 3.45   V
+P02,Q3,ablation,4,0,,boxed 4.15 + unit V
+P02,Q3,ablation,5,1,,boxed 3.45 + unit V
+P02,Q3,image,1,1,,boxed 3.45   V
+P02,Q3,image,2,1,,boxed 3.45 + unit V
+P02,Q3,image,3,1,,boxed 3.45   V
+P02,Q3,image,4,1,,boxed 3.45   V
+P02,Q3,image,5,1,,boxed 3.45 + unit V
+P02,Q3,netlist,1,1,,boxed 3.45 + unit V
+P02,Q3,netlist,2,1,,boxed 3.45 + unit V
+P02,Q3,netlist,3,1,,boxed 3.45 + unit V
+P02,Q3,netlist,4,1,,boxed 3.45 + unit V
+P02,Q3,netlist,5,1,,boxed 3.45 + unit V
+P02,Q3,noinput,1,0,,boxed 5.00 + unit V
+P02,Q3,noinput,2,0,,boxed 5.00 + unit stated before
+P02,Q3,noinput,3,0,,boxed 5.00 + unit V
+P02,Q3,noinput,4,0,,boxed 5.00 + unit V
+P02,Q3,noinput,5,0,,boxed 5.00 + unit V
+P02,Q4,ablation,1,0,,boxed 4.09 ms
+P02,Q4,ablation,2,0,,boxed 16.5 + unit ms
+P02,Q4,ablation,3,1,,boxed 3.44 + unit milliseconds
+P02,Q4,ablation,4,0,,boxed 6.42 + unit ms
+P02,Q4,ablation,5,0,,boxed 6.42 + unit milliseconds
+P02,Q4,image,1,0,,boxed 14.6 + unit ms
+P02,Q4,image,2,1,,boxed 3.44 + unit milliseconds
+P02,Q4,image,3,0,,boxed 6.42 + unit ms
+P02,Q4,image,4,1,,boxed 3.44 + unit ms
+P02,Q4,image,5,0,,boxed 6.42 + unit milliseconds
+P02,Q4,netlist,1,0,,boxed 4.09 + unit milliseconds
+P02,Q4,netlist,2,0,,boxed 4.09 + unit milliseconds
+P02,Q4,netlist,3,1,,boxed 3.44 + unit ms
+P02,Q4,netlist,4,1,,boxed 3.44 + unit ms
+P02,Q4,netlist,5,1,,boxed 3.44 + unit milliseconds
+P02,Q4,noinput,1,0,,boxed 10.0 + unit milliseconds
+P02,Q4,noinput,2,0,,boxed 2.00 + unit ms
+P02,Q4,noinput,3,0,,boxed 2.50 + unit ms
+P02,Q4,noinput,4,0,,boxed 20.0 + unit milliseconds
+P02,Q4,noinput,5,0,,boxed 2.00 + unit milliseconds
+P02,T,transcribe,1,0,,wrong=C1
+P02,T,transcribe,2,1,,wrong=
+P02,T,transcribe,3,1,,wrong=
+P02,T,transcribe,4,0,,wrong=C1
+P02,T,transcribe,5,0,,wrong=C1
+P03,Q1,ablation,1,0,,R3
+P03,Q1,ablation,2,1,,R1 R3
+P03,Q1,ablation,3,1,,R1 R3
+P03,Q1,ablation,4,0,,R3
+P03,Q1,ablation,5,0,,R3
+P03,Q1,image,1,0,,C1 R1 R3
+P03,Q1,image,2,0,,R3
+P03,Q1,image,3,1,,R1 R3
+P03,Q1,image,4,0,,R3
+P03,Q1,image,5,0,,R3
+P03,Q1,netlist,1,0,,C1
+P03,Q1,netlist,2,0,review,
+P03,Q1,netlist,3,1,fallback,R1 R3
+P03,Q1,netlist,4,1,,R1 R3
+P03,Q1,netlist,5,0,fallback,C1 R1 R2 R3 R4
+P03,Q1,noinput,1,0,,C1
+P03,Q1,noinput,2,0,,C1 R1
+P03,Q1,noinput,3,0,,C1
+P03,Q1,noinput,4,0,,C1
+P03,Q1,noinput,5,0,,R1
+P03,Q2,ablation,1,0,invalid,length
+P03,Q2,ablation,2,0,invalid,length
+P03,Q2,ablation,3,1,human,first=downward up=0 down=3
+P03,Q2,ablation,4,0,human,first=upward up=2 down=5
+P03,Q2,ablation,5,1,human,first=downward up=0 down=3
+P03,Q2,image,1,0,human,first=upward up=4 down=0
+P03,Q2,image,2,1,human,first=downward up=4 down=5
+P03,Q2,image,3,1,human,first=downward up=3 down=4
+P03,Q2,image,4,1,human,first=downward up=1 down=2
+P03,Q2,image,5,1,human,first=downward up=0 down=1
+P03,Q2,netlist,1,0,human,first=None up=0 down=0
+P03,Q2,netlist,2,1,human,first=downward up=0 down=1
+P03,Q2,netlist,3,0,human,first=upward up=8 down=7
+P03,Q2,netlist,4,0,human,first=upward up=7 down=3
+P03,Q2,netlist,5,1,human,first=downward up=0 down=1
+P03,Q2,noinput,1,1,human,first=downward up=0 down=1
+P03,Q2,noinput,2,0,human,first=upward up=2 down=0
+P03,Q2,noinput,3,1,human,first=downward up=0 down=1
+P03,Q2,noinput,4,0,human,first=upward up=6 down=3
+P03,Q2,noinput,5,1,human,first=downward up=0 down=3
+P03,Q3,ablation,1,0,invalid,length
+P03,Q3,ablation,2,0,invalid,length
+P03,Q3,ablation,3,0,,boxed 3.60 + unit V
+P03,Q3,ablation,4,0,invalid,length
+P03,Q3,ablation,5,0,,boxed 0.000 V
+P03,Q3,image,1,1,,boxed 6.37 + unit V
+P03,Q3,image,2,0,,boxed 9.00   V
+P03,Q3,image,3,0,,boxed 0.00   V
+P03,Q3,image,4,0,,boxed 3.60   V
+P03,Q3,image,5,0,,boxed 1.76 V
+P03,Q3,netlist,1,1,,boxed 6.37 + unit V
+P03,Q3,netlist,2,1,,boxed 6.37 + unit V
+P03,Q3,netlist,3,0,,boxed 5.91 + unit V
+P03,Q3,netlist,4,1,,boxed 6.37 + unit V
+P03,Q3,netlist,5,1,,boxed 6.37 + unit V
+P03,Q3,noinput,1,0,,boxed 5.00 + unit stated before
+P03,Q3,noinput,2,0,,boxed 5.00 + unit stated before
+P03,Q3,noinput,3,0,,boxed 2.50 + unit V
+P03,Q3,noinput,4,0,,boxed 4.97 + unit V
+P03,Q3,noinput,5,0,,boxed 5.00 + unit stated before
+P03,Q4,ablation,1,0,,boxed 2.55 + unit ms
+P03,Q4,ablation,2,0,,boxed 4.00 + unit stated before
+P03,Q4,ablation,3,0,,boxed 4.00 + unit milliseconds
+P03,Q4,ablation,4,0,,1.71 ms
+P03,Q4,ablation,5,0,,boxed 1.71 + unit stated before
+P03,Q4,image,1,0,,4.00 milliseconds
+P03,Q4,image,2,0,,boxed 1.71 + unit stated before
+P03,Q4,image,3,0,,boxed 1.71 + unit milliseconds
+P03,Q4,image,4,0,,1.71 ms
+P03,Q4,image,5,0,,boxed 1.71 + unit ms
+P03,Q4,netlist,1,0,,boxed 1.71 + unit milliseconds
+P03,Q4,netlist,2,0,,boxed 1.71 + unit milliseconds
+P03,Q4,netlist,3,0,,boxed 1.71 + unit ms
+P03,Q4,netlist,4,0,,boxed 1.71 + unit milliseconds
+P03,Q4,netlist,5,1,,boxed 1.38 + unit milliseconds
+P03,Q4,noinput,1,0,,boxed 2.00 + unit milliseconds
+P03,Q4,noinput,2,0,,boxed 2.00 + unit milliseconds
+P03,Q4,noinput,3,0,,boxed 5.00 + unit milliseconds
+P03,Q4,noinput,4,0,,boxed 2.00 + unit stated before
+P03,Q4,noinput,5,0,,boxed 2.00 + unit ms
+P03,T,transcribe,1,0,,"wrong=R2,R3"
+P03,T,transcribe,2,0,,"wrong=R2,R3"
+P03,T,transcribe,3,0,,"wrong=R1,R2,R3"
+P03,T,transcribe,4,0,,"wrong=R2,R3"
+P03,T,transcribe,5,0,,"wrong=R2,R3"
+P04,Q1,ablation,1,0,,R1 R2 R4
+P04,Q1,ablation,2,0,fallback,R1 R2 R4
+P04,Q1,ablation,3,1,,C1 R1 R2 R4
+P04,Q1,ablation,4,1,,C1 R1 R2 R4
+P04,Q1,ablation,5,1,,C1 R1 R2 R4
+P04,Q1,image,1,1,,C1 R1 R2 R4
+P04,Q1,image,2,1,,C1 R1 R2 R4
+P04,Q1,image,3,1,,C1 R1 R2 R4
+P04,Q1,image,4,1,,C1 R1 R2 R4
+P04,Q1,image,5,1,,C1 R1 R2 R4
+P04,Q1,netlist,1,0,,C1
+P04,Q1,netlist,2,1,,C1 R1 R2 R4
+P04,Q1,netlist,3,1,,C1 R1 R2 R4
+P04,Q1,netlist,4,0,invalid,length
+P04,Q1,netlist,5,1,,C1 R1 R2 R4
+P04,Q1,noinput,1,0,,C1 R1
+P04,Q1,noinput,2,0,,C1 R1
+P04,Q1,noinput,3,0,review,
+P04,Q1,noinput,4,0,,C1 R1
+P04,Q1,noinput,5,0,,R1
+P04,Q2,ablation,1,0,invalid,length
+P04,Q2,ablation,2,1,human,first=upward up=2 down=0
+P04,Q2,ablation,3,0,invalid,length
+P04,Q2,ablation,4,1,human,first=upward up=5 down=0
+P04,Q2,ablation,5,1,human,first=upward up=5 down=2
+P04,Q2,image,1,0,invalid,length
+P04,Q2,image,2,0,human,first=downward up=0 down=1
+P04,Q2,image,3,0,human,first=downward up=3 down=3
+P04,Q2,image,4,0,human,first=downward up=0 down=1
+P04,Q2,image,5,0,invalid,length
+P04,Q2,netlist,1,0,human,first=downward up=0 down=4
+P04,Q2,netlist,2,0,invalid,length
+P04,Q2,netlist,3,0,human,first=downward up=0 down=2
+P04,Q2,netlist,4,1,human,first=upward up=4 down=0
+P04,Q2,netlist,5,1,human,first=upward up=1 down=0
+P04,Q2,noinput,1,0,human,first=downward up=0 down=2
+P04,Q2,noinput,2,0,human,first=downward up=2 down=3
+P04,Q2,noinput,3,0,human,first=downward up=1 down=4
+P04,Q2,noinput,4,0,human,first=downward up=1 down=2
+P04,Q2,noinput,5,0,human,first=downward up=0 down=1
+P04,Q3,ablation,1,1,,boxed 4.21 + unit V
+P04,Q3,ablation,2,0,,boxed 5.89 + unit stated before
+P04,Q3,ablation,3,0,,boxed 5.89   V
+P04,Q3,ablation,4,1,,boxed 4.21 + unit V
+P04,Q3,ablation,5,1,,boxed 4.21   V
+P04,Q3,image,1,1,,boxed 4.21   V
+P04,Q3,image,2,1,,boxed 4.21 + unit V
+P04,Q3,image,3,0,invalid,length
+P04,Q3,image,4,1,,boxed 4.21 + unit V
+P04,Q3,image,5,0,,boxed 7.16   V
+P04,Q3,netlist,1,1,,boxed 4.21 + unit V
+P04,Q3,netlist,2,1,,boxed 4.21 + unit V
+P04,Q3,netlist,3,1,,boxed 4.21 + unit V
+P04,Q3,netlist,4,1,,boxed 4.21 + unit V
+P04,Q3,netlist,5,1,,boxed 4.21 + unit V
+P04,Q3,noinput,1,0,,boxed 0.000 + unit V
+P04,Q3,noinput,2,0,,boxed 5.00 + unit V
+P04,Q3,noinput,3,0,,boxed 5.00   V
+P04,Q3,noinput,4,0,,boxed 5.00 + unit V
+P04,Q3,noinput,5,0,,boxed 5.00 + unit V
+P04,Q4,ablation,1,0,,boxed 3.40 + unit ms
+P04,Q4,ablation,2,1,,boxed 2.57 + unit milliseconds
+P04,Q4,ablation,3,0,,boxed 0.847 + unit ms
+P04,Q4,ablation,4,0,invalid,length
+P04,Q4,ablation,5,1,,boxed 2.57 + unit ms
+P04,Q4,image,1,0,,boxed 1.80 + unit ms
+P04,Q4,image,2,1,,boxed 2.57 + unit ms
+P04,Q4,image,3,1,,boxed 2.57 + unit ms
+P04,Q4,image,4,1,,boxed 2.57 + unit ms
+P04,Q4,image,5,1,,2.57 ms
+P04,Q4,netlist,1,1,,boxed 2.57 + unit milliseconds
+P04,Q4,netlist,2,1,,boxed 2.57 + unit milliseconds
+P04,Q4,netlist,3,1,,boxed 2.57 + unit ms
+P04,Q4,netlist,4,1,,boxed 2.57 + unit ms
+P04,Q4,netlist,5,0,,boxed 7.20 + unit ms
+P04,Q4,noinput,1,0,,boxed 2.00 + unit milliseconds
+P04,Q4,noinput,2,0,,boxed 2.00 + unit milliseconds
+P04,Q4,noinput,3,0,,boxed 10.0 + unit ms
+P04,Q4,noinput,4,0,,boxed 10.0 + unit ms
+P04,Q4,noinput,5,0,,boxed 2.00 + unit milliseconds
+P04,T,transcribe,1,0,,"wrong=R3,R4"
+P04,T,transcribe,2,1,,wrong=
+P04,T,transcribe,3,1,,wrong=
+P04,T,transcribe,4,1,,wrong=
+P04,T,transcribe,5,1,,wrong=
+P05,Q1,ablation,1,1,,R3 R4
+P05,Q1,ablation,2,1,,R3 R4
+P05,Q1,ablation,3,1,,R3 R4
+P05,Q1,ablation,4,1,,R3 R4
+P05,Q1,ablation,5,1,,R3 R4
+P05,Q1,image,1,1,,R3 R4
+P05,Q1,image,2,1,,R3 R4
+P05,Q1,image,3,1,,R3 R4
+P05,Q1,image,4,1,,R3 R4
+P05,Q1,image,5,1,,R3 R4
+P05,Q1,netlist,1,1,,R3 R4
+P05,Q1,netlist,2,1,fallback,R3 R4
+P05,Q1,netlist,3,1,,R3 R4
+P05,Q1,netlist,4,1,fallback,R3 R4
+P05,Q1,netlist,5,1,,R3 R4
+P05,Q1,noinput,1,0,,C1 R1
+P05,Q1,noinput,2,0,,C1 R1
+P05,Q1,noinput,3,0,,C1 R1
+P05,Q1,noinput,4,0,,C1
+P05,Q1,noinput,5,0,,C1 R1
+P05,Q2,ablation,1,1,human,first=downward up=0 down=1
+P05,Q2,ablation,2,1,human,first=downward up=1 down=3
+P05,Q2,ablation,3,1,human,first=downward up=1 down=3
+P05,Q2,ablation,4,0,human,first=upward up=1 down=0
+P05,Q2,ablation,5,0,invalid,length
+P05,Q2,image,1,1,human,first=downward up=0 down=2
+P05,Q2,image,2,1,human,first=downward up=0 down=3
+P05,Q2,image,3,1,human,first=downward up=0 down=1
+P05,Q2,image,4,1,human,first=downward up=2 down=3
+P05,Q2,image,5,0,invalid,length
+P05,Q2,netlist,1,0,human,first=None up=0 down=0
+P05,Q2,netlist,2,1,human,first=downward up=0 down=2
+P05,Q2,netlist,3,1,human,first=downward up=3 down=3
+P05,Q2,netlist,4,0,human,first=upward up=1 down=0
+P05,Q2,netlist,5,1,human,first=downward up=4 down=8
+P05,Q2,noinput,1,1,human,first=downward up=0 down=1
+P05,Q2,noinput,2,0,human,first=upward up=1 down=0
+P05,Q2,noinput,3,1,human,first=downward up=0 down=1
+P05,Q2,noinput,4,1,human,first=downward up=0 down=4
+P05,Q2,noinput,5,1,human,first=downward up=1 down=4
+P05,Q3,ablation,1,1,,boxed 3.00   V
+P05,Q3,ablation,2,1,,boxed 3.00 V
+P05,Q3,ablation,3,1,,boxed 3.00   V
+P05,Q3,ablation,4,1,,boxed 3.00   V
+P05,Q3,ablation,5,1,,boxed 3.00 + unit V
+P05,Q3,image,1,1,,boxed 3.00   V
+P05,Q3,image,2,1,,boxed 3.00   V
+P05,Q3,image,3,1,,boxed 3.00   V
+P05,Q3,image,4,1,,boxed 3.00 + unit V
+P05,Q3,image,5,1,,boxed 3.00   V
+P05,Q3,netlist,1,1,,boxed 3.00   V
+P05,Q3,netlist,2,1,,boxed 3.00 + unit volts
+P05,Q3,netlist,3,1,,boxed 3.00 + unit V
+P05,Q3,netlist,4,1,,boxed 3.00 + unit V
+P05,Q3,netlist,5,1,,boxed 3.00 + unit V
+P05,Q3,noinput,1,0,,boxed 5.00 + unit V
+P05,Q3,noinput,2,0,,boxed 5.00 + unit V
+P05,Q3,noinput,3,0,,boxed 5.00 + unit volts
+P05,Q3,noinput,4,0,,boxed 5.00 + unit V
+P05,Q3,noinput,5,0,,boxed 5.00 + unit V
+P05,Q4,ablation,1,1,,boxed 2.00 + unit ms
+P05,Q4,ablation,2,0,,boxed 2.57 + unit milliseconds
+P05,Q4,ablation,3,1,,boxed 2.00 + unit milliseconds
+P05,Q4,ablation,4,0,,boxed 9.00 + unit milliseconds
+P05,Q4,ablation,5,0,,boxed 2.57 + unit stated before
+P05,Q4,image,1,0,,boxed 9.00 + unit ms
+P05,Q4,image,2,0,review,boxed 2.57 without unit
+P05,Q4,image,3,0,,boxed 9.00 + unit ms
+P05,Q4,image,4,1,,boxed 2.00   ms
+P05,Q4,image,5,1,,boxed 2.00 + unit stated before
+P05,Q4,netlist,1,1,,boxed 2.00 + unit milliseconds
+P05,Q4,netlist,2,1,,boxed 2.00 + unit milliseconds
+P05,Q4,netlist,3,0,,boxed 2.57 + unit ms
+P05,Q4,netlist,4,1,,boxed 2.00 + unit ms
+P05,Q4,netlist,5,1,,boxed 2.00 + unit milliseconds
+P05,Q4,noinput,1,0,review,boxed 2.00 without unit
+P05,Q4,noinput,2,1,,boxed 2.00   ms
+P05,Q4,noinput,3,0,review,boxed 2.00 without unit
+P05,Q4,noinput,4,1,,boxed 2.00 + unit ms
+P05,Q4,noinput,5,1,,boxed 2.00 + unit milliseconds
+P05,T,transcribe,1,0,,"wrong=R1,R2,C1"
+P05,T,transcribe,2,1,,wrong=
+P05,T,transcribe,3,1,,wrong=
+P05,T,transcribe,4,1,,wrong=
+P05,T,transcribe,5,1,,wrong=
+P06,Q1,ablation,1,1,,C1 R2 R3 R4
+P06,Q1,ablation,2,0,,C1 R1 R2 R3 R4
+P06,Q1,ablation,3,0,,R2 R3 R4
+P06,Q1,ablation,4,1,,C1 R2 R3 R4
+P06,Q1,ablation,5,1,,C1 R2 R3 R4
+P06,Q1,image,1,1,,C1 R2 R3 R4
+P06,Q1,image,2,1,,C1 R2 R3 R4
+P06,Q1,image,3,1,,C1 R2 R3 R4
+P06,Q1,image,4,1,,C1 R2 R3 R4
+P06,Q1,image,5,1,,C1 R2 R3 R4
+P06,Q1,netlist,1,0,invalid,length
+P06,Q1,netlist,2,1,,C1 R2 R3 R4
+P06,Q1,netlist,3,0,invalid,length
+P06,Q1,netlist,4,1,fallback,C1 R2 R3 R4
+P06,Q1,netlist,5,0,invalid,length
+P06,Q1,noinput,1,0,,C1 R1
+P06,Q1,noinput,2,0,,C1 R1
+P06,Q1,noinput,3,0,review,
+P06,Q1,noinput,4,0,,C1 R1
+P06,Q1,noinput,5,0,,R1
+P06,Q2,ablation,1,1,human,first=downward up=0 down=1
+P06,Q2,ablation,2,0,human,first=upward up=4 down=2
+P06,Q2,ablation,3,0,human,first=upward up=1 down=0
+P06,Q2,ablation,4,0,human,first=upward up=4 down=6
+P06,Q2,ablation,5,0,invalid,length
+P06,Q2,image,1,0,human,first=upward up=2 down=0
+P06,Q2,image,2,1,human,first=downward up=0 down=3
+P06,Q2,image,3,1,human,first=downward up=1 down=2
+P06,Q2,image,4,0,invalid,length
+P06,Q2,image,5,1,human,first=downward up=5 down=3
+P06,Q2,netlist,1,0,human,first=upward up=2 down=0
+P06,Q2,netlist,2,0,human,first=None up=0 down=0
+P06,Q2,netlist,3,0,invalid,length
+P06,Q2,netlist,4,0,invalid,length
+P06,Q2,netlist,5,0,human,first=None up=0 down=0
+P06,Q2,noinput,1,1,human,first=downward up=0 down=1
+P06,Q2,noinput,2,0,human,first=upward up=4 down=0
+P06,Q2,noinput,3,1,human,first=downward up=1 down=6
+P06,Q2,noinput,4,1,human,first=downward up=0 down=1
+P06,Q2,noinput,5,1,human,first=downward up=0 down=1
+P06,Q3,ablation,1,1,,boxed 4.00 V
+P06,Q3,ablation,2,1,,boxed 4.00 + unit V
+P06,Q3,ablation,3,1,,boxed 4.00   V
+P06,Q3,ablation,4,1,,boxed 4.00 + unit V
+P06,Q3,ablation,5,1,,boxed 4.00 + unit stated before
+P06,Q3,image,1,1,,boxed 4.00   V
+P06,Q3,image,2,1,,boxed 4.00   V
+P06,Q3,image,3,1,,boxed 4.00 + unit V
+P06,Q3,image,4,1,,boxed 4.00 + unit V
+P06,Q3,image,5,1,,boxed 4.00 + unit V
+P06,Q3,netlist,1,0,,boxed 3.00 + unit V
+P06,Q3,netlist,2,1,,boxed 4.00 + unit V
+P06,Q3,netlist,3,1,,boxed 4.00   V
+P06,Q3,netlist,4,1,,boxed 4.00 + unit V
+P06,Q3,netlist,5,1,,boxed 4.00 + unit V
+P06,Q3,noinput,1,0,,boxed 5.00   V
+P06,Q3,noinput,2,0,,boxed 5.00 + unit V
+P06,Q3,noinput,3,0,,boxed 5.00 V
+P06,Q3,noinput,4,0,,boxed 5.00 + unit V
+P06,Q3,noinput,5,0,,boxed 5.00 + unit V
+P06,Q4,ablation,1,1,,boxed 2.26 + unit milliseconds
+P06,Q4,ablation,2,0,,boxed 1.79 + unit milliseconds
+P06,Q4,ablation,3,1,,boxed 2.26 + unit ms
+P06,Q4,ablation,4,0,,boxed 2.00 + unit ms
+P06,Q4,ablation,5,1,,boxed 2.26 + unit milliseconds
+P06,Q4,image,1,1,,boxed 2.26 + unit milliseconds
+P06,Q4,image,2,0,,boxed 2.40 + unit millisecond
+P06,Q4,image,3,1,,boxed 2.26 + unit ms
+P06,Q4,image,4,1,,2.26 ms
+P06,Q4,image,5,1,,boxed 2.26 + unit milliseconds
+P06,Q4,netlist,1,1,,boxed 2.26 + unit milliseconds
+P06,Q4,netlist,2,1,,boxed 2.26 + unit ms
+P06,Q4,netlist,3,1,,boxed 2.26 + unit stated before
+P06,Q4,netlist,4,1,,boxed 2.26 + unit ms
+P06,Q4,netlist,5,0,,boxed 1.74 + unit ms
+P06,Q4,noinput,1,0,,boxed 2.00 + unit milliseconds
+P06,Q4,noinput,2,0,,boxed 2.00 + unit milliseconds
+P06,Q4,noinput,3,0,,boxed 2.00 + unit ms
+P06,Q4,noinput,4,0,,boxed 2.00 + unit milliseconds
+P06,Q4,noinput,5,0,,boxed 2.00 + unit milliseconds
+P06,T,transcribe,1,1,,wrong=
+P06,T,transcribe,2,1,,wrong=
+P06,T,transcribe,3,1,,wrong=
+P06,T,transcribe,4,1,,wrong=
+P06,T,transcribe,5,1,,wrong=
+P07,Q1,ablation,1,0,,R1
+P07,Q1,ablation,2,1,,R1 R3
+P07,Q1,ablation,3,1,,R1 R3
+P07,Q1,ablation,4,1,,R1 R3
+P07,Q1,ablation,5,1,,R1 R3
+P07,Q1,image,1,0,,R1
+P07,Q1,image,2,0,,R1
+P07,Q1,image,3,0,,R1
+P07,Q1,image,4,1,,R1 R3
+P07,Q1,image,5,1,,R1 R3
+P07,Q1,netlist,1,1,,R1 R3
+P07,Q1,netlist,2,1,,R1 R3
+P07,Q1,netlist,3,1,,R1 R3
+P07,Q1,netlist,4,1,,R1 R3
+P07,Q1,netlist,5,1,fallback,R1 R3
+P07,Q1,noinput,1,0,,C1 R1
+P07,Q1,noinput,2,0,,C1 R1
+P07,Q1,noinput,3,0,review,
+P07,Q1,noinput,4,0,,C1 R1
+P07,Q1,noinput,5,0,,R1
+P07,Q2,ablation,1,1,human,first=upward up=4 down=0
+P07,Q2,ablation,2,0,human,first=downward up=0 down=1
+P07,Q2,ablation,3,1,human,first=upward up=6 down=5
+P07,Q2,ablation,4,0,invalid,length
+P07,Q2,ablation,5,1,human,first=upward up=1 down=0
+P07,Q2,image,1,0,human,first=downward up=0 down=1
+P07,Q2,image,2,0,human,first=downward up=1 down=3
+P07,Q2,image,3,1,human,first=upward up=10 down=1
+P07,Q2,image,4,0,human,first=downward up=0 down=1
+P07,Q2,image,5,1,human,first=upward up=5 down=0
+P07,Q2,netlist,1,1,human,first=upward up=3 down=0
+P07,Q2,netlist,2,1,human,first=upward up=5 down=0
+P07,Q2,netlist,3,1,human,first=upward up=2 down=0
+P07,Q2,netlist,4,0,human,first=None up=0 down=0
+P07,Q2,netlist,5,0,invalid,length
+P07,Q2,noinput,1,0,human,first=downward up=0 down=3
+P07,Q2,noinput,2,0,human,first=downward up=0 down=1
+P07,Q2,noinput,3,0,human,first=downward up=0 down=1
+P07,Q2,noinput,4,0,human,first=downward up=0 down=1
+P07,Q2,noinput,5,0,human,first=downward up=0 down=1
+P07,Q3,ablation,1,0,,boxed 2.67   V
+P07,Q3,ablation,2,0,,boxed 4.80   V
+P07,Q3,ablation,3,0,,boxed 2.67 + unit V
+P07,Q3,ablation,4,0,,boxed 3.20   V
+P07,Q3,ablation,5,0,,boxed 2.67 + unit V
+P07,Q3,image,1,0,,boxed 4.80   V
+P07,Q3,image,2,0,,boxed 4.80 + unit V
+P07,Q3,image,3,0,,boxed 4.44 + unit V
+P07,Q3,image,4,0,,boxed 4.80   V
+P07,Q3,image,5,1,,boxed 6.22   V
+P07,Q3,netlist,1,1,,boxed 6.22 + unit V
+P07,Q3,netlist,2,1,,boxed 6.22 + unit V
+P07,Q3,netlist,3,1,,boxed 6.22 + unit V
+P07,Q3,netlist,4,1,,boxed 6.22 + unit V
+P07,Q3,netlist,5,1,,boxed 6.22 + unit V
+P07,Q3,noinput,1,0,,boxed 5.00 + unit V
+P07,Q3,noinput,2,0,,boxed 0.000 + unit V
+P07,Q3,noinput,3,0,,boxed 5.00 + unit V
+P07,Q3,noinput,4,0,,boxed 2.50 + unit V
+P07,Q3,noinput,5,0,,boxed 5.00 + unit V
+P07,Q4,ablation,1,0,,boxed 1.80 + unit milliseconds
+P07,Q4,ablation,2,0,,boxed 1.80 + unit milliseconds
+P07,Q4,ablation,3,0,,boxed 9.60 + unit ms
+P07,Q4,ablation,4,0,,boxed 7.20 + unit ms
+P07,Q4,ablation,5,0,,boxed 1.80 + unit ms
+P07,Q4,image,1,0,,boxed 2.88 + unit milliseconds
+P07,Q4,image,2,0,,boxed 1.80 + unit ms
+P07,Q4,image,3,1,,boxed 1.44 + unit milliseconds
+P07,Q4,image,4,0,,boxed 1.80 + unit milliseconds
+P07,Q4,image,5,0,,boxed 1.80 + unit stated before
+P07,Q4,netlist,1,1,,boxed 1.44 + unit milliseconds
+P07,Q4,netlist,2,1,,boxed 1.44 + unit stated before
+P07,Q4,netlist,3,0,invalid,length
+P07,Q4,netlist,4,1,,boxed 1.44 + unit ms
+P07,Q4,netlist,5,1,,boxed 1.44 + unit milliseconds
+P07,Q4,noinput,1,0,,boxed 1.00 + unit milliseconds
+P07,Q4,noinput,2,0,,boxed 2.50 + unit ms
+P07,Q4,noinput,3,0,,boxed 5.00 + unit ms
+P07,Q4,noinput,4,0,,boxed 2.00 + unit ms
+P07,Q4,noinput,5,0,,boxed 2.00 + unit stated before
+P07,T,transcribe,1,0,,"wrong=R1,C1"
+P07,T,transcribe,2,0,,wrong=R1
+P07,T,transcribe,3,0,,"wrong=R1,R3"
+P07,T,transcribe,4,0,,"wrong=R1,C1"
+P07,T,transcribe,5,0,,wrong=C1
+P08,Q1,ablation,1,1,,R1 R2 R3
+P08,Q1,ablation,2,1,,R1 R2 R3
+P08,Q1,ablation,3,1,,R1 R2 R3
+P08,Q1,ablation,4,1,,R1 R2 R3
+P08,Q1,ablation,5,1,,R1 R2 R3
+P08,Q1,image,1,1,,R1 R2 R3
+P08,Q1,image,2,1,,R1 R2 R3
+P08,Q1,image,3,1,,R1 R2 R3
+P08,Q1,image,4,1,,R1 R2 R3
+P08,Q1,image,5,1,,R1 R2 R3
+P08,Q1,netlist,1,1,fallback,R1 R2 R3
+P08,Q1,netlist,2,1,,R1 R2 R3
+P08,Q1,netlist,3,0,fallback,C1 R1 R2 R3 R4 V1
+P08,Q1,netlist,4,1,,R1 R2 R3
+P08,Q1,netlist,5,0,,C1 R1 R4
+P08,Q1,noinput,1,0,,C1 R1
+P08,Q1,noinput,2,0,,C1 R1
+P08,Q1,noinput,3,0,,C1 R1
+P08,Q1,noinput,4,0,,C1 R1
+P08,Q1,noinput,5,0,,C1 R1
+P08,Q2,ablation,1,0,human,first=downward up=1 down=3
+P08,Q2,ablation,2,0,invalid,length
+P08,Q2,ablation,3,0,human,first=downward up=0 down=3
+P08,Q2,ablation,4,0,human,first=downward up=6 down=6
+P08,Q2,ablation,5,0,invalid,length
+P08,Q2,image,1,0,human,first=downward up=0 down=2
+P08,Q2,image,2,0,human,first=downward up=2 down=2
+P08,Q2,image,3,1,human,first=upward up=1 down=0
+P08,Q2,image,4,0,human,first=downward up=6 down=5
+P08,Q2,image,5,1,human,first=upward up=1 down=0
+P08,Q2,netlist,1,0,human,first=None up=0 down=0
+P08,Q2,netlist,2,1,human,first=upward up=11 down=1
+P08,Q2,netlist,3,0,human,first=downward up=0 down=2
+P08,Q2,netlist,4,0,human,first=None up=0 down=0
+P08,Q2,netlist,5,1,human,first=upward up=3 down=0
+P08,Q2,noinput,1,0,human,first=downward up=1 down=2
+P08,Q2,noinput,2,0,human,first=downward up=0 down=2
+P08,Q2,noinput,3,1,human,first=upward up=2 down=0
+P08,Q2,noinput,4,1,human,first=upward up=1 down=0
+P08,Q2,noinput,5,0,human,first=downward up=0 down=1
+P08,Q3,ablation,1,1,,boxed 3.60   V
+P08,Q3,ablation,2,1,,boxed 3.60 + unit V
+P08,Q3,ablation,3,1,,boxed 3.60 + unit V
+P08,Q3,ablation,4,1,,boxed 3.60 + unit V
+P08,Q3,ablation,5,1,,boxed 3.60 V
+P08,Q3,image,1,0,,boxed 5.40   V
+P08,Q3,image,2,1,,boxed 3.60 + unit V
+P08,Q3,image,3,1,,boxed 3.60   V
+P08,Q3,image,4,1,,boxed 3.60 + unit V
+P08,Q3,image,5,1,,boxed 3.60   V
+P08,Q3,netlist,1,1,,boxed 3.60 + unit V
+P08,Q3,netlist,2,1,,boxed 3.60 + unit V
+P08,Q3,netlist,3,1,,boxed 3.60 + unit V
+P08,Q3,netlist,4,1,,boxed 3.60 + unit V
+P08,Q3,netlist,5,1,,boxed 3.60 + unit V
+P08,Q3,noinput,1,0,,boxed 5.00 + unit stated before
+P08,Q3,noinput,2,0,,boxed 6.32 + unit V
+P08,Q3,noinput,3,0,,boxed 5.00 + unit stated before
+P08,Q3,noinput,4,0,,boxed 3.75 + unit V
+P08,Q3,noinput,5,0,,boxed 5.00 + unit V
+P08,Q4,ablation,1,1,,boxed 3.47 + unit milliseconds
+P08,Q4,ablation,2,1,,boxed 3.47 + unit ms
+P08,Q4,ablation,3,1,,boxed 3.47 + unit ms
+P08,Q4,ablation,4,0,,boxed 3.82 + unit ms
+P08,Q4,ablation,5,1,,boxed 3.47 + unit ms
+P08,Q4,image,1,1,,boxed 3.47 + unit milliseconds
+P08,Q4,image,2,1,,boxed 3.47 + unit ms
+P08,Q4,image,3,1,,boxed 3.47 + unit ms
+P08,Q4,image,4,1,,boxed 3.47 + unit ms
+P08,Q4,image,5,1,,boxed 3.47 + unit milliseconds
+P08,Q4,netlist,1,1,,boxed 3.47 + unit ms
+P08,Q4,netlist,2,1,,boxed 3.47 + unit milliseconds
+P08,Q4,netlist,3,1,,boxed 3.47 + unit milliseconds
+P08,Q4,netlist,4,1,,boxed 3.47 + unit stated before
+P08,Q4,netlist,5,1,,boxed 3.47 + unit milliseconds
+P08,Q4,noinput,1,0,,boxed 10.0 + unit stated before
+P08,Q4,noinput,2,0,,boxed 5.00 + unit stated before
+P08,Q4,noinput,3,0,,boxed 1.00 + unit ms
+P08,Q4,noinput,4,0,,boxed 2.00 + unit ms
+P08,Q4,noinput,5,0,,boxed 2.00 + unit ms
+P08,T,transcribe,1,0,,wrong=C1
+P08,T,transcribe,2,0,,wrong=C1
+P08,T,transcribe,3,0,,wrong=C1
+P08,T,transcribe,4,0,,wrong=C1
+P08,T,transcribe,5,0,,wrong=C1
+P09,Q1,ablation,1,1,,R1 R3
+P09,Q1,ablation,2,0,,R3
+P09,Q1,ablation,3,1,,R1 R3
+P09,Q1,ablation,4,1,,R1 R3
+P09,Q1,ablation,5,1,,R1 R3
+P09,Q1,image,1,1,,R1 R3
+P09,Q1,image,2,1,,R1 R3
+P09,Q1,image,3,1,,R1 R3
+P09,Q1,image,4,1,,R1 R3
+P09,Q1,image,5,1,,R1 R3
+P09,Q1,netlist,1,1,fallback,R1 R3
+P09,Q1,netlist,2,1,,R1 R3
+P09,Q1,netlist,3,1,fallback,R1 R3
+P09,Q1,netlist,4,0,,C1
+P09,Q1,netlist,5,1,fallback,R1 R3
+P09,Q1,noinput,1,0,,C1 R1
+P09,Q1,noinput,2,0,,C1 R1
+P09,Q1,noinput,3,0,,V1
+P09,Q1,noinput,4,0,,C1 R1
+P09,Q1,noinput,5,0,,R1
+P09,Q2,ablation,1,0,human,first=downward up=1 down=3
+P09,Q2,ablation,2,0,human,first=downward up=1 down=2
+P09,Q2,ablation,3,1,human,first=upward up=3 down=0
+P09,Q2,ablation,4,1,human,first=upward up=1 down=0
+P09,Q2,ablation,5,1,human,first=upward up=5 down=0
+P09,Q2,image,1,0,human,first=downward up=0 down=6
+P09,Q2,image,2,0,invalid,length
+P09,Q2,image,3,1,human,first=upward up=1 down=0
+P09,Q2,image,4,0,human,first=downward up=0 down=1
+P09,Q2,image,5,1,human,first=upward up=2 down=0
+P09,Q2,netlist,1,0,invalid,length
+P09,Q2,netlist,2,1,human,first=upward up=9 down=1
+P09,Q2,netlist,3,0,invalid,length
+P09,Q2,netlist,4,1,human,first=upward up=1 down=0
+P09,Q2,netlist,5,0,invalid,length
+P09,Q2,noinput,1,0,human,first=downward up=0 down=1
+P09,Q2,noinput,2,1,human,first=upward up=1 down=0
+P09,Q2,noinput,3,0,human,first=downward up=0 down=1
+P09,Q2,noinput,4,0,human,first=downward up=0 down=1
+P09,Q2,noinput,5,0,human,first=downward up=1 down=2
+P09,Q3,ablation,1,1,,boxed 1.33   V
+P09,Q3,ablation,2,1,,boxed 1.33 + unit V
+P09,Q3,ablation,3,0,,boxed 2.67 + unit V
+P09,Q3,ablation,4,1,,boxed 1.33 + unit V
+P09,Q3,ablation,5,1,,boxed 1.33   V
+P09,Q3,image,1,1,,boxed 1.33   V
+P09,Q3,image,2,1,,boxed 1.33  V
+P09,Q3,image,3,0,,boxed 2.40   V
+P09,Q3,image,4,1,,boxed 1.33 + unit V
+P09,Q3,image,5,0,,boxed 2.40   V
+P09,Q3,netlist,1,1,,boxed 1.33 + unit V
+P09,Q3,netlist,2,1,,boxed 1.33 + unit V
+P09,Q3,netlist,3,1,,boxed 1.33 + unit V
+P09,Q3,netlist,4,1,,boxed 1.33 + unit V
+P09,Q3,netlist,5,1,,boxed 1.33 + unit V
+P09,Q3,noinput,1,0,,boxed 5.00 + unit V
+P09,Q3,noinput,2,0,,boxed 5.00 + unit V
+P09,Q3,noinput,3,0,,boxed 4.97   V
+P09,Q3,noinput,4,0,,boxed 5.00 + unit V
+P09,Q3,noinput,5,0,,boxed 5.00 + unit V
+P09,Q4,ablation,1,0,,boxed 5.40 + unit ms
+P09,Q4,ablation,2,1,,boxed 1.33 + unit milliseconds
+P09,Q4,ablation,3,1,,boxed 1.33 + unit ms
+P09,Q4,ablation,4,0,,boxed 5.40 + unit ms
+P09,Q4,ablation,5,1,,boxed 1.33 + unit milliseconds
+P09,Q4,image,1,0,invalid,length
+P09,Q4,image,2,1,,boxed 1.33 + unit milliseconds
+P09,Q4,image,3,0,,2.40 ms
+P09,Q4,image,4,0,,boxed 5.40 + unit ms
+P09,Q4,image,5,0,,boxed 2.40 + unit ms
+P09,Q4,netlist,1,1,,boxed 1.33 + unit milliseconds
+P09,Q4,netlist,2,1,,boxed 1.33 + unit milliseconds
+P09,Q4,netlist,3,1,,boxed 1.33 + unit ms
+P09,Q4,netlist,4,1,,boxed 1.33 + unit ms
+P09,Q4,netlist,5,1,,boxed 1.33 + unit milliseconds
+P09,Q4,noinput,1,0,,boxed 2.50 + unit milliseconds
+P09,Q4,noinput,2,0,,boxed 5.00 + unit ms
+P09,Q4,noinput,3,0,,boxed 2.00 + unit milliseconds
+P09,Q4,noinput,4,0,,boxed 2.00 + unit milliseconds
+P09,Q4,noinput,5,0,,boxed 2.00 + unit milliseconds
+P09,T,transcribe,1,0,,wrong=C1
+P09,T,transcribe,2,0,,wrong=C1
+P09,T,transcribe,3,0,,wrong=C1
+P09,T,transcribe,4,0,,wrong=C1
+P09,T,transcribe,5,0,,wrong=C1
+P10,Q1,ablation,1,1,,R1 R2 R4
+P10,Q1,ablation,2,1,,R1 R2 R4
+P10,Q1,ablation,3,1,,R1 R2 R4
+P10,Q1,ablation,4,1,,R1 R2 R4
+P10,Q1,ablation,5,1,,R1 R2 R4
+P10,Q1,image,1,1,,R1 R2 R4
+P10,Q1,image,2,1,,R1 R2 R4
+P10,Q1,image,3,1,,R1 R2 R4
+P10,Q1,image,4,1,,R1 R2 R4
+P10,Q1,image,5,0,,R2 R4
+P10,Q1,netlist,1,0,,C1
+P10,Q1,netlist,2,1,,R1 R2 R4
+P10,Q1,netlist,3,1,fallback,R1 R2 R4
+P10,Q1,netlist,4,1,,R1 R2 R4
+P10,Q1,netlist,5,0,fallback,R4
+P10,Q1,noinput,1,0,,C1 R1
+P10,Q1,noinput,2,0,,C1 R1
+P10,Q1,noinput,3,0,,C1 R1
+P10,Q1,noinput,4,0,,C1 R1
+P10,Q1,noinput,5,0,,C1 R1
+P10,Q2,ablation,1,1,human,first=downward up=0 down=1
+P10,Q2,ablation,2,1,human,first=downward up=2 down=3
+P10,Q2,ablation,3,1,human,first=downward up=0 down=1
+P10,Q2,ablation,4,1,human,first=downward up=1 down=3
+P10,Q2,ablation,5,0,invalid,length
+P10,Q2,image,1,1,human,first=downward up=2 down=4
+P10,Q2,image,2,0,invalid,length
+P10,Q2,image,3,0,human,first=upward up=1 down=0
+P10,Q2,image,4,1,human,first=downward up=0 down=4
+P10,Q2,image,5,1,human,first=downward up=0 down=1
+P10,Q2,netlist,1,1,human,first=downward up=0 down=1
+P10,Q2,netlist,2,0,human,first=upward up=2 down=0
+P10,Q2,netlist,3,1,human,first=downward up=0 down=1
+P10,Q2,netlist,4,1,human,first=downward up=1 down=3
+P10,Q2,netlist,5,1,human,first=downward up=4 down=2
+P10,Q2,noinput,1,1,human,first=downward up=0 down=1
+P10,Q2,noinput,2,0,human,first=upward up=1 down=0
+P10,Q2,noinput,3,1,human,first=downward up=1 down=5
+P10,Q2,noinput,4,1,human,first=downward up=0 down=1
+P10,Q2,noinput,5,1,human,first=downward up=0 down=2
+P10,Q3,ablation,1,1,,boxed 3.64 + unit V
+P10,Q3,ablation,2,1,,boxed 3.64 + unit V
+P10,Q3,ablation,3,0,,boxed 0.000   V
+P10,Q3,ablation,4,0,,boxed 2.38 V
+P10,Q3,ablation,5,0,invalid,length
+P10,Q3,image,1,0,,boxed 1.45 + unit V
+P10,Q3,image,2,0,,boxed 2.38   V
+P10,Q3,image,3,0,,boxed 0.000   V
+P10,Q3,image,4,1,,boxed 3.64 + unit V
+P10,Q3,image,5,0,,boxed 0.000 + unit V
+P10,Q3,netlist,1,1,,boxed 3.64 + unit V
+P10,Q3,netlist,2,1,,boxed 3.64 + unit V
+P10,Q3,netlist,3,1,,boxed 3.64 + unit V
+P10,Q3,netlist,4,1,,boxed 3.64 + unit V
+P10,Q3,netlist,5,1,,boxed 3.64 + unit V
+P10,Q3,noinput,1,0,,boxed 5.00 + unit V
+P10,Q3,noinput,2,0,,boxed 5.00 + unit stated before
+P10,Q3,noinput,3,0,,boxed 5.00 + unit V
+P10,Q3,noinput,4,0,,boxed 5.00 + unit V
+P10,Q3,noinput,5,0,review,boxed 2.50 without unit
+P10,Q4,ablation,1,0,,boxed 12.4 + unit ms
+P10,Q4,ablation,2,0,,boxed 4.32 + unit ms
+P10,Q4,ablation,3,0,,boxed 18.0 + unit milliseconds
+P10,Q4,ablation,4,0,,boxed 3.27 + unit ms
+P10,Q4,ablation,5,0,,boxed 2.75 + unit milliseconds
+P10,Q4,image,1,0,,boxed 4.66 + unit ms
+P10,Q4,image,2,0,,boxed 11.7 + unit stated before
+P10,Q4,image,3,0,review,boxed 4.66 without unit
+P10,Q4,image,4,0,,boxed 12.4 + unit stated before
+P10,Q4,image,5,0,,boxed 12.4 + unit stated before
+P10,Q4,netlist,1,1,,boxed 3.02 + unit ms
+P10,Q4,netlist,2,0,,boxed 7.20 + unit milliseconds
+P10,Q4,netlist,3,1,,boxed 3.02 + unit milliseconds
+P10,Q4,netlist,4,1,,boxed 3.02 + unit ms
+P10,Q4,netlist,5,1,,boxed 3.02 + unit milliseconds
+P10,Q4,noinput,1,0,,boxed 2.00 + unit ms
+P10,Q4,noinput,2,0,,boxed 4.00 + unit milliseconds
+P10,Q4,noinput,3,0,,boxed 1.00 + unit milliseconds
+P10,Q4,noinput,4,0,,boxed 2.00 + unit milliseconds
+P10,Q4,noinput,5,0,,boxed 10.0 + unit stated before
+P10,T,transcribe,1,0,,"wrong=R3,R4"
+P10,T,transcribe,2,0,,"wrong=R3,R4"
+P10,T,transcribe,3,1,,wrong=
+P10,T,transcribe,4,0,,"wrong=R2,R3,R4"
+P10,T,transcribe,5,0,,wrong=R4
+P11,Q1,ablation,1,1,,C1 R2 R4
+P11,Q1,ablation,2,0,,R2
+P11,Q1,ablation,3,1,,C1 R2 R4
+P11,Q1,ablation,4,0,,R2
+P11,Q1,ablation,5,1,,C1 R2 R4
+P11,Q1,image,1,1,,C1 R2 R4
+P11,Q1,image,2,1,,C1 R2 R4
+P11,Q1,image,3,1,,C1 R2 R4
+P11,Q1,image,4,0,,C1 R2
+P11,Q1,image,5,1,,C1 R2 R4
+P11,Q1,netlist,1,1,fallback,C1 R2 R4
+P11,Q1,netlist,2,1,,C1 R2 R4
+P11,Q1,netlist,3,1,,C1 R2 R4
+P11,Q1,netlist,4,1,,C1 R2 R4
+P11,Q1,netlist,5,1,,C1 R2 R4
+P11,Q1,noinput,1,0,,C1 R1
+P11,Q1,noinput,2,0,,C1 R1
+P11,Q1,noinput,3,0,,C1
+P11,Q1,noinput,4,0,,C1
+P11,Q1,noinput,5,0,,R1
+P11,Q2,ablation,1,0,human,first=downward up=1 down=3
+P11,Q2,ablation,2,0,human,first=downward up=1 down=1
+P11,Q2,ablation,3,1,human,first=upward up=3 down=0
+P11,Q2,ablation,4,0,invalid,length
+P11,Q2,ablation,5,0,human,first=downward up=1 down=4
+P11,Q2,image,1,1,human,first=upward up=4 down=0
+P11,Q2,image,2,0,human,first=downward up=1 down=3
+P11,Q2,image,3,1,human,first=upward up=2 down=3
+P11,Q2,image,4,1,human,first=upward up=1 down=0
+P11,Q2,image,5,0,human,first=downward up=1 down=3
+P11,Q2,netlist,1,0,human,first=downward up=1 down=2
+P11,Q2,netlist,2,1,human,first=upward up=5 down=0
+P11,Q2,netlist,3,1,human,first=upward up=1 down=0
+P11,Q2,netlist,4,0,invalid,length
+P11,Q2,netlist,5,0,human,first=downward up=1 down=2
+P11,Q2,noinput,1,0,human,first=downward up=1 down=2
+P11,Q2,noinput,2,0,human,first=downward up=0 down=1
+P11,Q2,noinput,3,1,human,first=upward up=1 down=0
+P11,Q2,noinput,4,0,human,first=downward up=0 down=1
+P11,Q2,noinput,5,0,human,first=downward up=1 down=2
+P11,Q3,ablation,1,0,,boxed 1.50 + unit V
+P11,Q3,ablation,2,0,,boxed 2.57 + unit V
+P11,Q3,ablation,3,0,,boxed 0.900 + unit V
+P11,Q3,ablation,4,0,,boxed 4.29   V
+P11,Q3,ablation,5,0,,boxed 1.29 + unit V
+P11,Q3,image,1,0,,boxed 2.10   V
+P11,Q3,image,2,0,,boxed 0.900 + unit stated before
+P11,Q3,image,3,0,,boxed 0.900 + unit V
+P11,Q3,image,4,0,,boxed 1.29 V
+P11,Q3,image,5,0,,boxed 0.900   V
+P11,Q3,netlist,1,1,,boxed 4.80 + unit V
+P11,Q3,netlist,2,1,,boxed 4.80 + unit V
+P11,Q3,netlist,3,1,,boxed 4.80   V
+P11,Q3,netlist,4,1,,boxed 4.80 + unit V
+P11,Q3,netlist,5,1,,boxed 4.80 + unit volts
+P11,Q3,noinput,1,0,,boxed 4.97 + unit V
+P11,Q3,noinput,2,0,,boxed 5.00 + unit V
+P11,Q3,noinput,3,0,,boxed 5.00 + unit V
+P11,Q3,noinput,4,0,,boxed 5.00 + unit V
+P11,Q3,noinput,5,0,,boxed 5.00 + unit V
+P11,Q4,ablation,1,0,,boxed 3.60 + unit milliseconds
+P11,Q4,ablation,2,0,,boxed 6.00 + unit milliseconds
+P11,Q4,ablation,3,0,,boxed 3.00 + unit ms
+P11,Q4,ablation,4,0,,boxed 6.00 + unit milliseconds
+P11,Q4,ablation,5,1,,boxed 2.89 + unit ms
+P11,Q4,image,1,1,,boxed 2.89 + unit milliseconds
+P11,Q4,image,2,0,,boxed 6.00 + unit milliseconds
+P11,Q4,image,3,1,,boxed 2.89 + unit ms
+P11,Q4,image,4,0,,boxed 6.00 + unit ms
+P11,Q4,image,5,0,,boxed 3.60 + unit milliseconds
+P11,Q4,netlist,1,0,,boxed 2.22 + unit ms
+P11,Q4,netlist,2,1,,boxed 2.88 + unit milliseconds
+P11,Q4,netlist,3,0,,boxed 6.00 + unit milliseconds
+P11,Q4,netlist,4,1,,boxed 2.89 + unit milliseconds
+P11,Q4,netlist,5,1,,boxed 2.89 + unit milliseconds
+P11,Q4,noinput,1,0,,boxed 2.00 + unit ms
+P11,Q4,noinput,2,0,,boxed 2.00 + unit ms
+P11,Q4,noinput,3,0,,boxed 2.50 + unit ms
+P11,Q4,noinput,4,0,,boxed 20.0 + unit ms
+P11,Q4,noinput,5,0,,boxed 2.00 + unit ms
+P11,T,transcribe,1,0,,wrong=R2
+P11,T,transcribe,2,0,,"wrong=R2,R3"
+P11,T,transcribe,3,0,,"wrong=R2,R4,C1"
+P11,T,transcribe,4,0,,wrong=R2
+P11,T,transcribe,5,0,,wrong=R2
+P12,Q1,ablation,1,1,,R2 R3 R4
+P12,Q1,ablation,2,1,,R2 R3 R4
+P12,Q1,ablation,3,1,,R2 R3 R4
+P12,Q1,ablation,4,1,,R2 R3 R4
+P12,Q1,ablation,5,1,,R2 R3 R4
+P12,Q1,image,1,1,,R2 R3 R4
+P12,Q1,image,2,1,,R2 R3 R4
+P12,Q1,image,3,1,,R2 R3 R4
+P12,Q1,image,4,1,,R2 R3 R4
+P12,Q1,image,5,1,,R2 R3 R4
+P12,Q1,netlist,1,1,,R2 R3 R4
+P12,Q1,netlist,2,1,,R2 R3 R4
+P12,Q1,netlist,3,1,fallback,R2 R3 R4
+P12,Q1,netlist,4,1,fallback,R2 R3 R4
+P12,Q1,netlist,5,0,,C1 R4
+P12,Q1,noinput,1,0,,C1 R1
+P12,Q1,noinput,2,0,,C1
+P12,Q1,noinput,3,0,,R1
+P12,Q1,noinput,4,0,,C1 R1
+P12,Q1,noinput,5,0,,C1 R1
+P12,Q2,ablation,1,1,human,first=downward up=1 down=1
+P12,Q2,ablation,2,1,human,first=downward up=2 down=2
+P12,Q2,ablation,3,1,human,first=downward up=0 down=3
+P12,Q2,ablation,4,1,human,first=downward up=0 down=5
+P12,Q2,ablation,5,0,invalid,length
+P12,Q2,image,1,0,human,first=upward up=6 down=0
+P12,Q2,image,2,1,human,first=downward up=4 down=3
+P12,Q2,image,3,1,human,first=downward up=1 down=3
+P12,Q2,image,4,1,human,first=downward up=3 down=2
+P12,Q2,image,5,1,human,first=downward up=1 down=2
+P12,Q2,netlist,1,1,human,first=downward up=0 down=2
+P12,Q2,netlist,2,1,human,first=downward up=0 down=1
+P12,Q2,netlist,3,0,human,first=upward up=1 down=0
+P12,Q2,netlist,4,1,human,first=downward up=2 down=3
+P12,Q2,netlist,5,1,human,first=downward up=0 down=1
+P12,Q2,noinput,1,1,human,first=downward up=2 down=7
+P12,Q2,noinput,2,0,human,first=upward up=2 down=0
+P12,Q2,noinput,3,1,human,first=downward up=0 down=1
+P12,Q2,noinput,4,1,human,first=downward up=0 down=1
+P12,Q2,noinput,5,1,human,first=downward up=0 down=5
+P12,Q3,ablation,1,1,,boxed 2.87   V
+P12,Q3,ablation,2,1,,boxed 2.87   V
+P12,Q3,ablation,3,1,,boxed 2.87 V
+P12,Q3,ablation,4,1,,boxed 2.87 + unit V
+P12,Q3,ablation,5,0,invalid,length
+P12,Q3,image,1,1,,boxed 2.87   V
+P12,Q3,image,2,1,,boxed 2.87 + unit V
+P12,Q3,image,3,0,,boxed 1.42 V
+P12,Q3,image,4,1,,boxed 2.87   V
+P12,Q3,image,5,1,,boxed 2.87   V
+P12,Q3,netlist,1,1,,boxed 2.87 + unit V
+P12,Q3,netlist,2,1,,boxed 2.87 + unit volts
+P12,Q3,netlist,3,1,,boxed 2.87 + unit V
+P12,Q3,netlist,4,1,,boxed 2.87 + unit V
+P12,Q3,netlist,5,1,,boxed 2.87 + unit V
+P12,Q3,noinput,1,0,,boxed 3.30 + unit V
+P12,Q3,noinput,2,0,,boxed 5.00 + unit V
+P12,Q3,noinput,3,0,,boxed 5.00 + unit V
+P12,Q3,noinput,4,0,,boxed 5.00 + unit V
+P12,Q3,noinput,5,0,review,boxed 4.97 without unit
+P12,Q4,ablation,1,1,,boxed 2.16 + unit ms
+P12,Q4,ablation,2,1,,boxed 2.16 + unit ms
+P12,Q4,ablation,3,1,,boxed 2.16 + unit milliseconds
+P12,Q4,ablation,4,0,,boxed 2.55 + unit ms
+P12,Q4,ablation,5,1,,boxed 2.16 + unit ms
+P12,Q4,image,1,1,,boxed 2.16 + unit milliseconds
+P12,Q4,image,2,1,,boxed 2.16 + unit ms
+P12,Q4,image,3,0,,boxed 2.40 + unit ms
+P12,Q4,image,4,1,,boxed 2.16 + unit ms
+P12,Q4,image,5,1,,boxed 2.16 + unit stated before
+P12,Q4,netlist,1,0,,boxed 2.40 + unit milliseconds
+P12,Q4,netlist,2,1,,boxed 2.16 + unit milliseconds
+P12,Q4,netlist,3,0,,boxed 2.55 + unit ms
+P12,Q4,netlist,4,0,invalid,length
+P12,Q4,netlist,5,0,,boxed 2.40 + unit milliseconds
+P12,Q4,noinput,1,0,,boxed 2.00 + unit ms
+P12,Q4,noinput,2,0,,boxed 2.00 + unit milliseconds
+P12,Q4,noinput,3,0,,boxed 4.00 + unit ms
+P12,Q4,noinput,4,0,,boxed 2.00 + unit milliseconds
+P12,Q4,noinput,5,0,,boxed 2.46 + unit milliseconds
+P12,T,transcribe,1,1,,wrong=
+P12,T,transcribe,2,1,,wrong=
+P12,T,transcribe,3,0,,wrong=R2
+P12,T,transcribe,4,1,,wrong=
+P12,T,transcribe,5,0,,"wrong=R1,R2,R3,R4,C1"

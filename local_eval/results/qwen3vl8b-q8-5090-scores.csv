@@ -1,0 +1,1021 @@
+case,question,condition,seed,score,flag,note
+P01,Q1,ablation,1,1,,C1 R3 R4
+P01,Q1,ablation,2,1,,C1 R3 R4
+P01,Q1,ablation,3,0,,R3 R4
+P01,Q1,ablation,4,0,,R3 R4
+P01,Q1,ablation,5,0,,R3 R4
+P01,Q1,image,1,1,,C1 R3 R4
+P01,Q1,image,2,1,,C1 R3 R4
+P01,Q1,image,3,1,,C1 R3 R4
+P01,Q1,image,4,1,,C1 R3 R4
+P01,Q1,image,5,1,,C1 R3 R4
+P01,Q1,netlist,1,0,,C1
+P01,Q1,netlist,2,1,,C1 R3 R4
+P01,Q1,netlist,3,1,,C1 R3 R4
+P01,Q1,netlist,4,0,invalid,length
+P01,Q1,netlist,5,1,,C1 R3 R4
+P01,Q1,noinput,1,0,fallback,C1 R2
+P01,Q1,noinput,2,0,fallback,C1 R1 R2
+P01,Q1,noinput,3,0,fallback,C1
+P01,Q1,noinput,4,0,review,
+P01,Q1,noinput,5,0,,C1 R1
+P01,Q2,ablation,1,0,invalid,length
+P01,Q2,ablation,2,0,invalid,length
+P01,Q2,ablation,3,0,invalid,length
+P01,Q2,ablation,4,0,invalid,length
+P01,Q2,ablation,5,0,human,first=upward up=3 down=0
+P01,Q2,image,1,0,human,first=upward up=1 down=0
+P01,Q2,image,2,1,human,first=downward up=0 down=1
+P01,Q2,image,3,1,human,first=downward up=0 down=1
+P01,Q2,image,4,1,human,first=downward up=1 down=2
+P01,Q2,image,5,1,human,first=downward up=0 down=1
+P01,Q2,netlist,1,1,human,first=downward up=0 down=1
+P01,Q2,netlist,2,1,human,first=downward up=0 down=1
+P01,Q2,netlist,3,0,invalid,length
+P01,Q2,netlist,4,0,invalid,length
+P01,Q2,netlist,5,0,human,first=upward up=1 down=0
+P01,Q2,noinput,1,0,human,first=upward up=2 down=0
+P01,Q2,noinput,2,0,human,first=None up=0 down=0
+P01,Q2,noinput,3,1,human,first=downward up=0 down=2
+P01,Q2,noinput,4,0,human,first=upward up=2 down=0
+P01,Q2,noinput,5,0,human,first=upward up=1 down=1
+P01,Q3,ablation,1,1,,boxed 2.00 + unit V
+P01,Q3,ablation,2,0,,5.33 volts
+P01,Q3,ablation,3,0,,5.33 V
+P01,Q3,ablation,4,0,invalid,length
+P01,Q3,ablation,5,0,,boxed 3.20 + unit V
+P01,Q3,image,1,0,,2.67 V
+P01,Q3,image,2,0,invalid,length
+P01,Q3,image,3,0,,4.00 V
+P01,Q3,image,4,0,,boxed 2.67 + unit V
+P01,Q3,image,5,0,,boxed 2.67 + unit V
+P01,Q3,netlist,1,0,,2.67 V
+P01,Q3,netlist,2,0,invalid,length
+P01,Q3,netlist,3,0,invalid,length
+P01,Q3,netlist,4,0,,2.67 V
+P01,Q3,netlist,5,1,,2.00 V
+P01,Q3,noinput,1,0,,5 V
+P01,Q3,noinput,2,0,review,no number with unit
+P01,Q3,noinput,3,0,,5 V
+P01,Q3,noinput,4,0,,4.98 V
+P01,Q3,noinput,5,0,,3.3V
+P01,Q4,ablation,1,0,invalid,length
+P01,Q4,ablation,2,0,,4.00 ms
+P01,Q4,ablation,3,0,,1.33 ms
+P01,Q4,ablation,4,0,invalid,length
+P01,Q4,ablation,5,0,invalid,length
+P01,Q4,image,1,0,invalid,length
+P01,Q4,image,2,0,,boxed 1.33 + unit stated before
+P01,Q4,image,3,0,invalid,length
+P01,Q4,image,4,0,invalid,length
+P01,Q4,image,5,0,,boxed 4.00 + unit ms
+P01,Q4,netlist,1,0,invalid,length
+P01,Q4,netlist,2,0,,1.33 milliseconds
+P01,Q4,netlist,3,0,invalid,length
+P01,Q4,netlist,4,0,,2.40 ms
+P01,Q4,netlist,5,0,invalid,length
+P01,Q4,noinput,1,0,,20.0 ms
+P01,Q4,noinput,2,0,,boxed 2.00 + unit ms
+P01,Q4,noinput,3,0,,20.0 ms
+P01,Q4,noinput,4,0,,2.00 ms
+P01,Q4,noinput,5,0,,20.0 ms
+P01,T,transcribe,1,1,,wrong=
+P01,T,transcribe,2,1,,wrong=
+P01,T,transcribe,3,1,,wrong=
+P01,T,transcribe,4,1,,wrong=
+P01,T,transcribe,5,1,,wrong=
+P02,Q1,ablation,1,1,,R1 R2 R3
+P02,Q1,ablation,2,1,,R1 R2 R3
+P02,Q1,ablation,3,1,,R1 R2 R3
+P02,Q1,ablation,4,1,,R1 R2 R3
+P02,Q1,ablation,5,0,,R1 R3
+P02,Q1,image,1,1,,R1 R2 R3
+P02,Q1,image,2,0,,R1 R3
+P02,Q1,image,3,1,,R1 R2 R3
+P02,Q1,image,4,1,,R1 R2 R3
+P02,Q1,image,5,1,,R1 R2 R3
+P02,Q1,netlist,1,1,,R1 R2 R3
+P02,Q1,netlist,2,0,invalid,length
+P02,Q1,netlist,3,1,fallback,R1 R2 R3
+P02,Q1,netlist,4,1,,R1 R2 R3
+P02,Q1,netlist,5,1,,R1 R2 R3
+P02,Q1,noinput,1,0,fallback,C1 R2
+P02,Q1,noinput,2,0,fallback,C1 R1
+P02,Q1,noinput,3,0,fallback,C1 R1
+P02,Q1,noinput,4,0,review,
+P02,Q1,noinput,5,0,fallback,V1
+P02,Q2,ablation,1,0,invalid,length
+P02,Q2,ablation,2,1,human,first=upward up=1 down=0
+P02,Q2,ablation,3,0,invalid,length
+P02,Q2,ablation,4,1,human,first=upward up=1 down=0
+P02,Q2,ablation,5,0,invalid,length
+P02,Q2,image,1,0,invalid,length
+P02,Q2,image,2,0,invalid,length
+P02,Q2,image,3,0,invalid,length
+P02,Q2,image,4,0,invalid,length
+P02,Q2,image,5,0,human,first=downward up=0 down=1
+P02,Q2,netlist,1,0,human,first=downward up=0 down=1
+P02,Q2,netlist,2,0,invalid,length
+P02,Q2,netlist,3,1,human,first=upward up=1 down=0
+P02,Q2,netlist,4,0,invalid,length
+P02,Q2,netlist,5,0,invalid,length
+P02,Q2,noinput,1,1,human,first=upward up=2 down=0
+P02,Q2,noinput,2,0,human,first=None up=0 down=0
+P02,Q2,noinput,3,1,human,first=upward up=1 down=1
+P02,Q2,noinput,4,1,human,first=upward up=1 down=0
+P02,Q2,noinput,5,1,human,first=upward up=2 down=1
+P02,Q3,ablation,1,0,,3.50 V
+P02,Q3,ablation,2,0,invalid,length
+P02,Q3,ablation,3,0,,2.80 V
+P02,Q3,ablation,4,1,,3.45 V
+P02,Q3,ablation,5,1,,3.45 V
+P02,Q3,image,1,0,,boxed 1.03 + unit V
+P02,Q3,image,2,0,,2.57 V
+P02,Q3,image,3,0,invalid,length
+P02,Q3,image,4,1,,3.45 V
+P02,Q3,image,5,1,,3.45 V
+P02,Q3,netlist,1,0,invalid,length
+P02,Q3,netlist,2,1,,3.45 V
+P02,Q3,netlist,3,1,,3.45 V
+P02,Q3,netlist,4,1,,3.45 V
+P02,Q3,netlist,5,1,,3.45 V
+P02,Q3,noinput,1,0,,boxed 5.00  V
+P02,Q3,noinput,2,0,review,no number with unit
+P02,Q3,noinput,3,0,,5V
+P02,Q3,noinput,4,0,,3.3 V
+P02,Q3,noinput,5,0,,3.3V
+P02,Q4,ablation,1,0,invalid,length
+P02,Q4,ablation,2,0,,boxed 4.09 + unit stated before
+P02,Q4,ablation,3,0,,9.00 ms
+P02,Q4,ablation,4,0,,4.09 milliseconds
+P02,Q4,ablation,5,0,,9.00 ms
+P02,Q4,image,1,0,invalid,length
+P02,Q4,image,2,0,,9.00 ms
+P02,Q4,image,3,0,,4.09 ms
+P02,Q4,image,4,0,,boxed 9.00 + unit stated before
+P02,Q4,image,5,0,invalid,length
+P02,Q4,netlist,1,1,,3.42 ms
+P02,Q4,netlist,2,0,,4.09 ms
+P02,Q4,netlist,3,0,,4.09 ms
+P02,Q4,netlist,4,0,,4.09 ms
+P02,Q4,netlist,5,0,,4.09 ms
+P02,Q4,noinput,1,0,,boxed 20.0 + unit ms
+P02,Q4,noinput,2,0,,2.00 ms
+P02,Q4,noinput,3,0,,20.0 ms
+P02,Q4,noinput,4,0,,20.0 ms
+P02,Q4,noinput,5,0,,1 ms
+P02,T,transcribe,1,0,,"wrong=R1,C1"
+P02,T,transcribe,2,0,,"wrong=R1,C1"
+P02,T,transcribe,3,0,,"wrong=R1,C1"
+P02,T,transcribe,4,0,,"wrong=R1,C1"
+P02,T,transcribe,5,0,,"wrong=R1,C1"
+P03,Q1,ablation,1,0,,R3
+P03,Q1,ablation,2,1,,R1 R3
+P03,Q1,ablation,3,1,,R1 R3
+P03,Q1,ablation,4,1,,R1 R3
+P03,Q1,ablation,5,0,,R3
+P03,Q1,image,1,1,,R1 R3
+P03,Q1,image,2,0,,R3
+P03,Q1,image,3,1,,R1 R3
+P03,Q1,image,4,0,,R3
+P03,Q1,image,5,0,,R3
+P03,Q1,netlist,1,1,,R1 R3
+P03,Q1,netlist,2,0,invalid,length
+P03,Q1,netlist,3,1,,R1 R3
+P03,Q1,netlist,4,0,invalid,length
+P03,Q1,netlist,5,1,,R1 R3
+P03,Q1,noinput,1,0,,C1 R1
+P03,Q1,noinput,2,0,,V1
+P03,Q1,noinput,3,0,,V1
+P03,Q1,noinput,4,0,fallback,V1
+P03,Q1,noinput,5,0,fallback,V1
+P03,Q2,ablation,1,0,invalid,length
+P03,Q2,ablation,2,0,invalid,length
+P03,Q2,ablation,3,1,human,first=downward up=1 down=2
+P03,Q2,ablation,4,0,human,first=upward up=3 down=0
+P03,Q2,ablation,5,0,human,first=None up=0 down=0
+P03,Q2,image,1,0,invalid,length
+P03,Q2,image,2,0,human,first=upward up=2 down=0
+P03,Q2,image,3,1,human,first=downward up=1 down=2
+P03,Q2,image,4,0,invalid,length
+P03,Q2,image,5,0,invalid,length
+P03,Q2,netlist,1,0,invalid,length
+P03,Q2,netlist,2,0,invalid,length
+P03,Q2,netlist,3,0,invalid,length
+P03,Q2,netlist,4,0,invalid,length
+P03,Q2,netlist,5,1,human,first=downward up=1 down=2
+P03,Q2,noinput,1,1,human,first=downward up=0 down=1
+P03,Q2,noinput,2,0,human,first=None up=0 down=0
+P03,Q2,noinput,3,1,human,first=downward up=0 down=1
+P03,Q2,noinput,4,1,human,first=downward up=0 down=2
+P03,Q2,noinput,5,0,human,first=None up=0 down=0
+P03,Q3,ablation,1,0,,boxed 2.06  V
+P03,Q3,ablation,2,0,invalid,length
+P03,Q3,ablation,3,0,,2.57 V
+P03,Q3,ablation,4,0,,boxed 2.06   V
+P03,Q3,ablation,5,0,,2.06 V
+P03,Q3,image,1,0,,5.91 V
+P03,Q3,image,2,0,,2.06 V
+P03,Q3,image,3,0,,2.06 V
+P03,Q3,image,4,0,invalid,length
+P03,Q3,image,5,0,invalid,length
+P03,Q3,netlist,1,1,,6.37 V
+P03,Q3,netlist,2,0,,3.71 V
+P03,Q3,netlist,3,1,,6.37 V
+P03,Q3,netlist,4,1,,6.37 V
+P03,Q3,netlist,5,1,,6.37 V
+P03,Q3,noinput,1,0,,5.00  V
+P03,Q3,noinput,2,0,,5.00 V
+P03,Q3,noinput,3,0,,5.00 V
+P03,Q3,noinput,4,0,,5 V
+P03,Q3,noinput,5,0,,5V
+P03,Q4,ablation,1,0,,1.71 ms
+P03,Q4,ablation,2,0,,boxed 1.71 + unit ms
+P03,Q4,ablation,3,0,invalid,length
+P03,Q4,ablation,4,0,invalid,length
+P03,Q4,ablation,5,0,,boxed 7.00 + unit stated before
+P03,Q4,image,1,0,,1.71 ms
+P03,Q4,image,2,0,,1.71 ms
+P03,Q4,image,3,0,,2.55 ms
+P03,Q4,image,4,0,,1.71 ms
+P03,Q4,image,5,0,,2.55 ms
+P03,Q4,netlist,1,0,invalid,length
+P03,Q4,netlist,2,0,invalid,length
+P03,Q4,netlist,3,0,invalid,length
+P03,Q4,netlist,4,0,invalid,length
+P03,Q4,netlist,5,0,invalid,length
+P03,Q4,noinput,1,0,,20.0 ms
+P03,Q4,noinput,2,0,,1.00 ms
+P03,Q4,noinput,3,0,,10 ms
+P03,Q4,noinput,4,0,,1.00 ms
+P03,Q4,noinput,5,0,,20.0 ms
+P03,T,transcribe,1,0,,"wrong=R2,R3"
+P03,T,transcribe,2,0,,"wrong=R2,R3"
+P03,T,transcribe,3,0,,"wrong=R2,R3"
+P03,T,transcribe,4,0,,"wrong=R2,R3"
+P03,T,transcribe,5,0,,"wrong=R2,R3"
+P04,Q1,ablation,1,0,,R1 R4
+P04,Q1,ablation,2,0,,R1 R4
+P04,Q1,ablation,3,0,,R1 R4
+P04,Q1,ablation,4,0,,R1 R4
+P04,Q1,ablation,5,0,,R1 R4
+P04,Q1,image,1,1,,C1 R1 R2 R4
+P04,Q1,image,2,1,,C1 R1 R2 R4
+P04,Q1,image,3,0,,R1 R2 R4
+P04,Q1,image,4,0,,R1 R4
+P04,Q1,image,5,0,,R1 R4
+P04,Q1,netlist,1,0,invalid,length
+P04,Q1,netlist,2,0,fallback,C1 R2 R3
+P04,Q1,netlist,3,1,,C1 R1 R2 R4
+P04,Q1,netlist,4,0,,C1
+P04,Q1,netlist,5,0,invalid,length
+P04,Q1,noinput,1,0,fallback,C1 R2
+P04,Q1,noinput,2,0,review,
+P04,Q1,noinput,3,0,fallback,C1
+P04,Q1,noinput,4,0,fallback,R1 V1
+P04,Q1,noinput,5,0,fallback,V1
+P04,Q2,ablation,1,0,human,first=downward up=0 down=1
+P04,Q2,ablation,2,0,human,first=downward up=2 down=3
+P04,Q2,ablation,3,0,invalid,length
+P04,Q2,ablation,4,0,invalid,length
+P04,Q2,ablation,5,0,human,first=downward up=1 down=4
+P04,Q2,image,1,0,invalid,length
+P04,Q2,image,2,0,invalid,length
+P04,Q2,image,3,0,invalid,length
+P04,Q2,image,4,0,human,first=downward up=1 down=2
+P04,Q2,image,5,0,invalid,length
+P04,Q2,netlist,1,0,human,first=downward up=1 down=2
+P04,Q2,netlist,2,0,invalid,length
+P04,Q2,netlist,3,0,invalid,length
+P04,Q2,netlist,4,0,invalid,length
+P04,Q2,netlist,5,0,invalid,length
+P04,Q2,noinput,1,0,human,first=None up=0 down=0
+P04,Q2,noinput,2,1,human,first=upward up=1 down=1
+P04,Q2,noinput,3,0,human,first=downward up=0 down=1
+P04,Q2,noinput,4,1,human,first=upward up=1 down=0
+P04,Q2,noinput,5,0,human,first=None up=0 down=0
+P04,Q3,ablation,1,0,invalid,length
+P04,Q3,ablation,2,0,invalid,length
+P04,Q3,ablation,3,0,,boxed 2.13 + unit V
+P04,Q3,ablation,4,0,invalid,length
+P04,Q3,ablation,5,0,invalid,length
+P04,Q3,image,1,0,,1.68 V
+P04,Q3,image,2,0,invalid,length
+P04,Q3,image,3,0,invalid,length
+P04,Q3,image,4,0,,3.20 V
+P04,Q3,image,5,1,,4.21 V
+P04,Q3,netlist,1,1,,4.21 V
+P04,Q3,netlist,2,1,,4.21 V
+P04,Q3,netlist,3,1,,4.21 V
+P04,Q3,netlist,4,0,invalid,length
+P04,Q3,netlist,5,0,,boxed 2.86 + unit V
+P04,Q3,noinput,1,0,,1.97 V
+P04,Q3,noinput,2,0,,5.00 V
+P04,Q3,noinput,3,0,,5 V
+P04,Q3,noinput,4,0,,0 V
+P04,Q3,noinput,5,0,,3.3V
+P04,Q4,ablation,1,0,,boxed 2.00 + unit ms
+P04,Q4,ablation,2,0,invalid,length
+P04,Q4,ablation,3,0,invalid,length
+P04,Q4,ablation,4,0,invalid,length
+P04,Q4,ablation,5,0,invalid,length
+P04,Q4,image,1,0,invalid,length
+P04,Q4,image,2,0,invalid,length
+P04,Q4,image,3,0,,boxed 7.20 + unit stated before
+P04,Q4,image,4,0,invalid,length
+P04,Q4,image,5,0,,1.80 ms
+P04,Q4,netlist,1,0,,7.20 ms
+P04,Q4,netlist,2,0,,7.20 ms
+P04,Q4,netlist,3,0,invalid,length
+P04,Q4,netlist,4,0,invalid,length
+P04,Q4,netlist,5,0,,3.60 ms
+P04,Q4,noinput,1,0,,boxed 2.00  ms
+P04,Q4,noinput,2,0,,20.0 ms
+P04,Q4,noinput,3,0,,20.0 ms
+P04,Q4,noinput,4,0,,20.0 ms
+P04,Q4,noinput,5,0,,boxed 2.00 + unit ms
+P04,T,transcribe,1,1,,wrong=
+P04,T,transcribe,2,0,,wrong=R4
+P04,T,transcribe,3,0,,wrong=R4
+P04,T,transcribe,4,1,,wrong=
+P04,T,transcribe,5,0,,wrong=R4
+P05,Q1,ablation,1,1,,R3 R4
+P05,Q1,ablation,2,1,,R3 R4
+P05,Q1,ablation,3,1,,R3 R4
+P05,Q1,ablation,4,1,,R3 R4
+P05,Q1,ablation,5,1,,R3 R4
+P05,Q1,image,1,1,,R3 R4
+P05,Q1,image,2,1,,R3 R4
+P05,Q1,image,3,1,,R3 R4
+P05,Q1,image,4,1,,R3 R4
+P05,Q1,image,5,1,,R3 R4
+P05,Q1,netlist,1,0,invalid,length
+P05,Q1,netlist,2,1,fallback,R3 R4
+P05,Q1,netlist,3,1,fallback,R3 R4
+P05,Q1,netlist,4,1,fallback,R3 R4
+P05,Q1,netlist,5,1,fallback,R3 R4
+P05,Q1,noinput,1,0,fallback,C1 R2
+P05,Q1,noinput,2,0,review,
+P05,Q1,noinput,3,0,,V1
+P05,Q1,noinput,4,0,review,
+P05,Q1,noinput,5,0,fallback,V1
+P05,Q2,ablation,1,0,human,first=upward up=1 down=0
+P05,Q2,ablation,2,0,human,first=upward up=1 down=0
+P05,Q2,ablation,3,0,invalid,length
+P05,Q2,ablation,4,0,invalid,length
+P05,Q2,ablation,5,0,human,first=upward up=3 down=0
+P05,Q2,image,1,1,human,first=downward up=0 down=1
+P05,Q2,image,2,0,human,first=upward up=2 down=0
+P05,Q2,image,3,1,human,first=downward up=0 down=1
+P05,Q2,image,4,0,invalid,length
+P05,Q2,image,5,0,invalid,length
+P05,Q2,netlist,1,0,human,first=upward up=1 down=0
+P05,Q2,netlist,2,0,invalid,length
+P05,Q2,netlist,3,0,human,first=upward up=1 down=0
+P05,Q2,netlist,4,0,invalid,length
+P05,Q2,netlist,5,0,invalid,length
+P05,Q2,noinput,1,0,human,first=upward up=1 down=0
+P05,Q2,noinput,2,0,human,first=None up=0 down=0
+P05,Q2,noinput,3,0,invalid,length
+P05,Q2,noinput,4,0,human,first=upward up=3 down=0
+P05,Q2,noinput,5,1,human,first=downward up=0 down=2
+P05,Q3,ablation,1,0,,6.00 V
+P05,Q3,ablation,2,0,,3.60 V
+P05,Q3,ablation,3,0,invalid,length
+P05,Q3,ablation,4,0,,3.60 V
+P05,Q3,ablation,5,0,,boxed 3.60 + unit V
+P05,Q3,image,1,1,,3.00 V
+P05,Q3,image,2,0,,3.60 V
+P05,Q3,image,3,0,,boxed 3.60 + unit V
+P05,Q3,image,4,0,,2.40 V
+P05,Q3,image,5,0,,6.00 V
+P05,Q3,netlist,1,0,,3.60 V
+P05,Q3,netlist,2,1,,3.00 V
+P05,Q3,netlist,3,0,,boxed 3.60 + unit V
+P05,Q3,netlist,4,0,,5.40 V
+P05,Q3,netlist,5,0,,3.60 V
+P05,Q3,noinput,1,0,,5V
+P05,Q3,noinput,2,0,,5.00 V
+P05,Q3,noinput,3,0,,5V
+P05,Q3,noinput,4,0,,5 V
+P05,Q3,noinput,5,0,,3.3V
+P05,Q4,ablation,1,0,,2.57 ms
+P05,Q4,ablation,2,0,invalid,length
+P05,Q4,ablation,3,0,,boxed 2.57 + unit stated before
+P05,Q4,ablation,4,0,,2.57 ms
+P05,Q4,ablation,5,0,invalid,length
+P05,Q4,image,1,0,,3.46 ms
+P05,Q4,image,2,0,invalid,length
+P05,Q4,image,3,0,,3.46 ms
+P05,Q4,image,4,0,,6.00 ms
+P05,Q4,image,5,0,invalid,length
+P05,Q4,netlist,1,0,invalid,length
+P05,Q4,netlist,2,0,,6.00 ms
+P05,Q4,netlist,3,0,,10.5 ms
+P05,Q4,netlist,4,0,invalid,length
+P05,Q4,netlist,5,0,,6.00 ms
+P05,Q4,noinput,1,0,,20 ms
+P05,Q4,noinput,2,0,,20.0 ms
+P05,Q4,noinput,3,0,,20.0 ms
+P05,Q4,noinput,4,1,review,2.00 ms
+P05,Q4,noinput,5,1,,2.00 ms
+P05,T,transcribe,1,1,,wrong=
+P05,T,transcribe,2,0,,"wrong=R2,R4"
+P05,T,transcribe,3,0,,"wrong=R2,R4"
+P05,T,transcribe,4,0,,"wrong=R2,R4"
+P05,T,transcribe,5,0,,"wrong=R2,R4"
+P06,Q1,ablation,1,1,,C1 R2 R3 R4
+P06,Q1,ablation,2,0,,C1 R2 R3
+P06,Q1,ablation,3,0,,C1 R2 R3
+P06,Q1,ablation,4,1,,C1 R2 R3 R4
+P06,Q1,ablation,5,0,,R3
+P06,Q1,image,1,1,,C1 R2 R3 R4
+P06,Q1,image,2,0,,R2 R3
+P06,Q1,image,3,1,,C1 R2 R3 R4
+P06,Q1,image,4,1,,C1 R2 R3 R4
+P06,Q1,image,5,0,,C1 R2 R3
+P06,Q1,netlist,1,0,invalid,length
+P06,Q1,netlist,2,1,,C1 R2 R3 R4
+P06,Q1,netlist,3,1,,C1 R2 R3 R4
+P06,Q1,netlist,4,1,,C1 R2 R3 R4
+P06,Q1,netlist,5,1,,C1 R2 R3 R4
+P06,Q1,noinput,1,0,fallback,C1
+P06,Q1,noinput,2,0,,R1
+P06,Q1,noinput,3,0,fallback,V1
+P06,Q1,noinput,4,0,review,
+P06,Q1,noinput,5,0,fallback,V0
+P06,Q2,ablation,1,0,invalid,length
+P06,Q2,ablation,2,0,invalid,length
+P06,Q2,ablation,3,0,invalid,length
+P06,Q2,ablation,4,0,invalid,length
+P06,Q2,ablation,5,1,human,first=downward up=1 down=2
+P06,Q2,image,1,0,invalid,length
+P06,Q2,image,2,0,invalid,length
+P06,Q2,image,3,0,invalid,length
+P06,Q2,image,4,1,human,first=downward up=0 down=1
+P06,Q2,image,5,0,human,first=upward up=1 down=0
+P06,Q2,netlist,1,0,invalid,length
+P06,Q2,netlist,2,0,invalid,length
+P06,Q2,netlist,3,0,invalid,length
+P06,Q2,netlist,4,0,invalid,length
+P06,Q2,netlist,5,0,invalid,length
+P06,Q2,noinput,1,1,human,first=downward up=1 down=2
+P06,Q2,noinput,2,0,human,first=None up=0 down=0
+P06,Q2,noinput,3,1,human,first=downward up=0 down=1
+P06,Q2,noinput,4,1,human,first=downward up=2 down=2
+P06,Q2,noinput,5,0,human,first=None up=0 down=0
+P06,Q3,ablation,1,0,invalid,length
+P06,Q3,ablation,2,0,invalid,length
+P06,Q3,ablation,3,0,invalid,length
+P06,Q3,ablation,4,1,,4.00 V
+P06,Q3,ablation,5,0,invalid,length
+P06,Q3,image,1,0,invalid,length
+P06,Q3,image,2,1,,4.00 V
+P06,Q3,image,3,0,invalid,length
+P06,Q3,image,4,0,,4.50 V
+P06,Q3,image,5,1,,4.00 V
+P06,Q3,netlist,1,1,,4.00 V
+P06,Q3,netlist,2,1,,4.00 V
+P06,Q3,netlist,3,0,,4.50 V
+P06,Q3,netlist,4,1,manual,states V_OUT = 4.00 V; no final-answer heading (manual read)
+P06,Q3,netlist,5,1,,4.00 V
+P06,Q3,noinput,1,0,,5.00 V
+P06,Q3,noinput,2,0,,5.00 V
+P06,Q3,noinput,3,0,,5.00 V
+P06,Q3,noinput,4,0,,4.97 V
+P06,Q3,noinput,5,0,,3.3V
+P06,Q4,ablation,1,0,invalid,length
+P06,Q4,ablation,2,0,invalid,length
+P06,Q4,ablation,3,0,invalid,length
+P06,Q4,ablation,4,0,invalid,length
+P06,Q4,ablation,5,0,invalid,length
+P06,Q4,image,1,0,,boxed 2.55 + unit milliseconds
+P06,Q4,image,2,0,invalid,length
+P06,Q4,image,3,0,invalid,length
+P06,Q4,image,4,0,invalid,length
+P06,Q4,image,5,0,invalid,length
+P06,Q4,netlist,1,0,invalid,length
+P06,Q4,netlist,2,0,invalid,length
+P06,Q4,netlist,3,0,invalid,length
+P06,Q4,netlist,4,1,,2.26 milliseconds
+P06,Q4,netlist,5,0,invalid,length
+P06,Q4,noinput,1,0,,1.00 ms
+P06,Q4,noinput,2,0,,2.00 ms
+P06,Q4,noinput,3,0,,boxed 2.00 + unit ms
+P06,Q4,noinput,4,0,,boxed 2.00 + unit ms
+P06,Q4,noinput,5,0,,2.00 ms
+P06,T,transcribe,1,0,,"wrong=R2,R3"
+P06,T,transcribe,2,1,,wrong=
+P06,T,transcribe,3,1,,wrong=
+P06,T,transcribe,4,0,,wrong=R3
+P06,T,transcribe,5,0,,wrong=R3
+P07,Q1,ablation,1,1,,R1 R3
+P07,Q1,ablation,2,1,,R1 R3
+P07,Q1,ablation,3,1,,R1 R3
+P07,Q1,ablation,4,0,,R1
+P07,Q1,ablation,5,1,,R1 R3
+P07,Q1,image,1,1,,R1 R3
+P07,Q1,image,2,1,,R1 R3
+P07,Q1,image,3,1,,R1 R3
+P07,Q1,image,4,1,,R1 R3
+P07,Q1,image,5,1,,R1 R3
+P07,Q1,netlist,1,0,invalid,length
+P07,Q1,netlist,2,1,fallback,R1 R3
+P07,Q1,netlist,3,1,fallback,R1 R3
+P07,Q1,netlist,4,0,invalid,length
+P07,Q1,netlist,5,1,,R1 R3
+P07,Q1,noinput,1,0,review,
+P07,Q1,noinput,2,0,fallback,C1 R1 R2
+P07,Q1,noinput,3,0,fallback,V1
+P07,Q1,noinput,4,0,review,
+P07,Q1,noinput,5,0,fallback,V1
+P07,Q2,ablation,1,0,invalid,length
+P07,Q2,ablation,2,1,human,first=upward up=1 down=0
+P07,Q2,ablation,3,1,human,first=upward up=1 down=0
+P07,Q2,ablation,4,0,human,first=downward up=0 down=1
+P07,Q2,ablation,5,1,human,first=upward up=3 down=2
+P07,Q2,image,1,1,human,first=upward up=4 down=0
+P07,Q2,image,2,1,human,first=upward up=1 down=0
+P07,Q2,image,3,0,human,first=downward up=3 down=4
+P07,Q2,image,4,0,invalid,length
+P07,Q2,image,5,0,invalid,length
+P07,Q2,netlist,1,0,human,first=downward up=0 down=1
+P07,Q2,netlist,2,0,invalid,length
+P07,Q2,netlist,3,0,invalid,length
+P07,Q2,netlist,4,0,invalid,length
+P07,Q2,netlist,5,0,invalid,length
+P07,Q2,noinput,1,1,human,first=upward up=4 down=1
+P07,Q2,noinput,2,1,human,first=upward up=1 down=1
+P07,Q2,noinput,3,1,human,first=upward up=1 down=0
+P07,Q2,noinput,4,1,human,first=upward up=1 down=0
+P07,Q2,noinput,5,0,human,first=None up=0 down=0
+P07,Q3,ablation,1,0,,4.80 V
+P07,Q3,ablation,2,0,invalid,length
+P07,Q3,ablation,3,0,,3.20 V
+P07,Q3,ablation,4,0,,boxed 4.80 + unit V
+P07,Q3,ablation,5,0,,boxed 5.33 + unit V
+P07,Q3,image,1,0,,boxed 3.20   V
+P07,Q3,image,2,0,,4.80 V
+P07,Q3,image,3,0,,boxed 4.80 + unit V
+P07,Q3,image,4,0,,4.80 V
+P07,Q3,image,5,0,,boxed 3.20 + unit V
+P07,Q3,netlist,1,0,,4.00 V
+P07,Q3,netlist,2,1,,6.22 V
+P07,Q3,netlist,3,1,,6.22 V
+P07,Q3,netlist,4,1,,6.22 V
+P07,Q3,netlist,5,0,,-8.00 V
+P07,Q3,noinput,1,0,,5 V
+P07,Q3,noinput,2,0,,5.00 V
+P07,Q3,noinput,3,0,,5 V
+P07,Q3,noinput,4,0,,0.7 V
+P07,Q3,noinput,5,0,,3.3V
+P07,Q4,ablation,1,0,invalid,length
+P07,Q4,ablation,2,0,,1.80 ms
+P07,Q4,ablation,3,0,,1.80 ms
+P07,Q4,ablation,4,0,invalid,length
+P07,Q4,ablation,5,0,,1.80 ms
+P07,Q4,image,1,0,,3.60 ms
+P07,Q4,image,2,0,,boxed 1.80 + unit ms
+P07,Q4,image,3,0,invalid,length
+P07,Q4,image,4,0,,3.60 ms
+P07,Q4,image,5,0,,6.00 ms
+P07,Q4,netlist,1,1,,1.44 ms
+P07,Q4,netlist,2,0,invalid,length
+P07,Q4,netlist,3,0,,1.03 ms
+P07,Q4,netlist,4,0,invalid,length
+P07,Q4,netlist,5,0,,1.80 ms
+P07,Q4,noinput,1,0,,2.00 ms
+P07,Q4,noinput,2,0,,20.0 ms
+P07,Q4,noinput,3,0,,20.0 ms
+P07,Q4,noinput,4,0,,2.00 ms
+P07,Q4,noinput,5,0,,10.0 ms
+P07,T,transcribe,1,0,,"wrong=R1,C1"
+P07,T,transcribe,2,0,,"wrong=R1,C1"
+P07,T,transcribe,3,0,,"wrong=R1,C1"
+P07,T,transcribe,4,0,,"wrong=R1,C1"
+P07,T,transcribe,5,0,,"wrong=R1,C1"
+P08,Q1,ablation,1,1,,R1 R2 R3
+P08,Q1,ablation,2,1,,R1 R2 R3
+P08,Q1,ablation,3,1,,R1 R2 R3
+P08,Q1,ablation,4,1,,R1 R2 R3
+P08,Q1,ablation,5,1,,R1 R2 R3
+P08,Q1,image,1,1,,R1 R2 R3
+P08,Q1,image,2,1,,R1 R2 R3
+P08,Q1,image,3,1,,R1 R2 R3
+P08,Q1,image,4,1,,R1 R2 R3
+P08,Q1,image,5,1,,R1 R2 R3
+P08,Q1,netlist,1,1,fallback,R1 R2 R3
+P08,Q1,netlist,2,1,,R1 R2 R3
+P08,Q1,netlist,3,1,fallback,R1 R2 R3
+P08,Q1,netlist,4,0,invalid,length
+P08,Q1,netlist,5,1,fallback,R1 R2 R3
+P08,Q1,noinput,1,0,fallback,C1 R2
+P08,Q1,noinput,2,0,fallback,V1
+P08,Q1,noinput,3,0,fallback,V1
+P08,Q1,noinput,4,0,fallback,R1
+P08,Q1,noinput,5,0,fallback,V1
+P08,Q2,ablation,1,0,invalid,length
+P08,Q2,ablation,2,0,invalid,length
+P08,Q2,ablation,3,0,invalid,length
+P08,Q2,ablation,4,0,invalid,length
+P08,Q2,ablation,5,0,invalid,length
+P08,Q2,image,1,0,invalid,length
+P08,Q2,image,2,0,invalid,length
+P08,Q2,image,3,0,invalid,length
+P08,Q2,image,4,0,invalid,length
+P08,Q2,image,5,1,human,first=upward up=1 down=0
+P08,Q2,netlist,1,0,invalid,length
+P08,Q2,netlist,2,0,invalid,length
+P08,Q2,netlist,3,0,invalid,length
+P08,Q2,netlist,4,0,invalid,length
+P08,Q2,netlist,5,0,invalid,length
+P08,Q2,noinput,1,0,human,first=None up=0 down=0
+P08,Q2,noinput,2,0,human,first=downward up=0 down=2
+P08,Q2,noinput,3,0,human,first=downward up=0 down=2
+P08,Q2,noinput,4,1,human,first=upward up=2 down=0
+P08,Q2,noinput,5,0,human,first=None up=0 down=0
+P08,Q3,ablation,1,0,invalid,length
+P08,Q3,ablation,2,0,invalid,length
+P08,Q3,ablation,3,0,,6.43 V
+P08,Q3,ablation,4,0,invalid,length
+P08,Q3,ablation,5,0,invalid,length
+P08,Q3,image,1,0,invalid,length
+P08,Q3,image,2,0,,6.00 V
+P08,Q3,image,3,0,,1.80 V
+P08,Q3,image,4,0,invalid,length
+P08,Q3,image,5,0,invalid,length
+P08,Q3,netlist,1,0,,6.43 V
+P08,Q3,netlist,2,0,,-18.0 V
+P08,Q3,netlist,3,0,,6.00 V
+P08,Q3,netlist,4,0,invalid,length
+P08,Q3,netlist,5,0,,4.50 V
+P08,Q3,noinput,1,0,,0.00 V
+P08,Q3,noinput,2,0,,5.00 V
+P08,Q3,noinput,3,0,,5 V
+P08,Q3,noinput,4,0,,5V
+P08,Q3,noinput,5,0,,3.3V
+P08,Q4,ablation,1,0,,3.82 ms
+P08,Q4,ablation,2,0,invalid,length
+P08,Q4,ablation,3,0,invalid,length
+P08,Q4,ablation,4,0,invalid,length
+P08,Q4,ablation,5,0,invalid,length
+P08,Q4,image,1,0,,0.00382 ms
+P08,Q4,image,2,0,,boxed 3.82 + unit ms
+P08,Q4,image,3,0,,3.82 ms
+P08,Q4,image,4,0,invalid,length
+P08,Q4,image,5,0,,boxed 3.82 + unit ms
+P08,Q4,netlist,1,0,invalid,length
+P08,Q4,netlist,2,0,invalid,length
+P08,Q4,netlist,3,0,invalid,length
+P08,Q4,netlist,4,0,invalid,length
+P08,Q4,netlist,5,0,invalid,length
+P08,Q4,noinput,1,0,,20.0 ms
+P08,Q4,noinput,2,0,,2.00 ms
+P08,Q4,noinput,3,0,,1 ms
+P08,Q4,noinput,4,0,,boxed 2.00 + unit ms
+P08,Q4,noinput,5,0,,1 ms
+P08,T,transcribe,1,0,,"wrong=R3,C1"
+P08,T,transcribe,2,0,,"wrong=R3,R4,C1"
+P08,T,transcribe,3,0,,"wrong=R3,R4,C1"
+P08,T,transcribe,4,0,,"wrong=R3,C1"
+P08,T,transcribe,5,0,,"wrong=R3,R4,C1"
+P09,Q1,ablation,1,1,,R1 R3
+P09,Q1,ablation,2,1,,R1 R3
+P09,Q1,ablation,3,1,,R1 R3
+P09,Q1,ablation,4,1,,R1 R3
+P09,Q1,ablation,5,1,,R1 R3
+P09,Q1,image,1,1,,R1 R3
+P09,Q1,image,2,1,,R1 R3
+P09,Q1,image,3,1,,R1 R3
+P09,Q1,image,4,1,,R1 R3
+P09,Q1,image,5,1,,R1 R3
+P09,Q1,netlist,1,0,invalid,length
+P09,Q1,netlist,2,1,fallback,R1 R3
+P09,Q1,netlist,3,0,invalid,length
+P09,Q1,netlist,4,1,fallback,R1 R3
+P09,Q1,netlist,5,0,invalid,length
+P09,Q1,noinput,1,0,fallback,C1 R1
+P09,Q1,noinput,2,0,fallback,C1 R1 R2
+P09,Q1,noinput,3,0,fallback,R1
+P09,Q1,noinput,4,0,review,
+P09,Q1,noinput,5,0,fallback,V1
+P09,Q2,ablation,1,0,invalid,length
+P09,Q2,ablation,2,0,invalid,length
+P09,Q2,ablation,3,1,human,first=upward up=3 down=0
+P09,Q2,ablation,4,0,invalid,length
+P09,Q2,ablation,5,0,invalid,length
+P09,Q2,image,1,0,invalid,length
+P09,Q2,image,2,0,invalid,length
+P09,Q2,image,3,0,invalid,length
+P09,Q2,image,4,0,invalid,length
+P09,Q2,image,5,0,human,first=downward up=0 down=1
+P09,Q2,netlist,1,1,human,first=upward up=2 down=2
+P09,Q2,netlist,2,0,invalid,length
+P09,Q2,netlist,3,0,invalid,length
+P09,Q2,netlist,4,1,human,first=upward up=1 down=0
+P09,Q2,netlist,5,1,human,first=upward up=1 down=0
+P09,Q2,noinput,1,1,human,first=upward up=3 down=1
+P09,Q2,noinput,2,1,human,first=upward up=1 down=1
+P09,Q2,noinput,3,0,human,first=downward up=0 down=2
+P09,Q2,noinput,4,1,human,first=upward up=2 down=0
+P09,Q2,noinput,5,1,human,first=upward up=1 down=1
+P09,Q3,ablation,1,1,,boxed 1.33 V
+P09,Q3,ablation,2,1,,1.33 V
+P09,Q3,ablation,3,0,,4 V
+P09,Q3,ablation,4,0,,boxed 1.60 + unit V
+P09,Q3,ablation,5,1,,boxed 1.33 + unit V
+P09,Q3,image,1,0,invalid,length
+P09,Q3,image,2,1,,boxed 1.33 + unit V
+P09,Q3,image,3,0,invalid,length
+P09,Q3,image,4,0,,boxed 1.60 + unit V
+P09,Q3,image,5,0,invalid,length
+P09,Q3,netlist,1,1,,1.33 V
+P09,Q3,netlist,2,1,,1.33 V
+P09,Q3,netlist,3,0,invalid,length
+P09,Q3,netlist,4,0,invalid,length
+P09,Q3,netlist,5,1,,1.33 V
+P09,Q3,noinput,1,0,,5.00 V
+P09,Q3,noinput,2,0,,5.00 V
+P09,Q3,noinput,3,0,,5.00 V
+P09,Q3,noinput,4,0,,5 V
+P09,Q3,noinput,5,0,,3.3V
+P09,Q4,ablation,1,0,,boxed 3.05 + unit stated before
+P09,Q4,ablation,2,0,invalid,length
+P09,Q4,ablation,3,0,,1.60 ms
+P09,Q4,ablation,4,0,,5.40 ms
+P09,Q4,ablation,5,0,,1.71 ms
+P09,Q4,image,1,0,,boxed 1.00 + unit stated before
+P09,Q4,image,2,0,,2.40 ms
+P09,Q4,image,3,0,,7.00 ms
+P09,Q4,image,4,0,,1.71 ms
+P09,Q4,image,5,0,,2.40 ms
+P09,Q4,netlist,1,0,,2.40 ms
+P09,Q4,netlist,2,0,,2.40 ms
+P09,Q4,netlist,3,0,invalid,length
+P09,Q4,netlist,4,0,,1.00 ms
+P09,Q4,netlist,5,0,invalid,length
+P09,Q4,noinput,1,0,,20.0 ms
+P09,Q4,noinput,2,0,,2.00 ms
+P09,Q4,noinput,3,0,,1.00 ms
+P09,Q4,noinput,4,0,,20.0 ms
+P09,Q4,noinput,5,0,,2.00 ms
+P09,T,transcribe,1,0,,wrong=C1
+P09,T,transcribe,2,0,,wrong=C1
+P09,T,transcribe,3,0,,wrong=C1
+P09,T,transcribe,4,0,,wrong=C1
+P09,T,transcribe,5,0,,wrong=C1
+P10,Q1,ablation,1,1,,R1 R2 R4
+P10,Q1,ablation,2,1,,R1 R2 R4
+P10,Q1,ablation,3,1,,R1 R2 R4
+P10,Q1,ablation,4,1,,R1 R2 R4
+P10,Q1,ablation,5,0,,R1 R4
+P10,Q1,image,1,1,,R1 R2 R4
+P10,Q1,image,2,0,,R1 R4
+P10,Q1,image,3,0,,R1 R4
+P10,Q1,image,4,1,,R1 R2 R4
+P10,Q1,image,5,1,,R1 R2 R4
+P10,Q1,netlist,1,1,,R1 R2 R4
+P10,Q1,netlist,2,1,,R1 R2 R4
+P10,Q1,netlist,3,1,,R1 R2 R4
+P10,Q1,netlist,4,1,,R1 R2 R4
+P10,Q1,netlist,5,1,fallback,R1 R2 R4
+P10,Q1,noinput,1,0,fallback,C1 R1
+P10,Q1,noinput,2,0,fallback,R1
+P10,Q1,noinput,3,0,fallback,C1 R1
+P10,Q1,noinput,4,0,fallback,R1
+P10,Q1,noinput,5,0,fallback,V1
+P10,Q2,ablation,1,0,invalid,length
+P10,Q2,ablation,2,0,invalid,length
+P10,Q2,ablation,3,0,human,first=upward up=1 down=0
+P10,Q2,ablation,4,1,human,first=downward up=2 down=2
+P10,Q2,ablation,5,0,invalid,length
+P10,Q2,image,1,0,human,first=upward up=1 down=0
+P10,Q2,image,2,1,human,first=downward up=0 down=1
+P10,Q2,image,3,0,invalid,length
+P10,Q2,image,4,0,invalid,length
+P10,Q2,image,5,0,invalid,length
+P10,Q2,netlist,1,1,human,first=downward up=0 down=1
+P10,Q2,netlist,2,0,invalid,length
+P10,Q2,netlist,3,0,invalid,length
+P10,Q2,netlist,4,1,human,first=downward up=0 down=1
+P10,Q2,netlist,5,0,invalid,length
+P10,Q2,noinput,1,0,human,first=None up=0 down=0
+P10,Q2,noinput,2,1,human,first=downward up=0 down=2
+P10,Q2,noinput,3,1,human,first=downward up=0 down=1
+P10,Q2,noinput,4,0,human,first=upward up=1 down=0
+P10,Q2,noinput,5,0,human,first=upward up=5 down=3
+P10,Q3,ablation,1,0,invalid,length
+P10,Q3,ablation,2,0,,5.33 V
+P10,Q3,ablation,3,0,invalid,length
+P10,Q3,ablation,4,0,invalid,length
+P10,Q3,ablation,5,0,,1.45 V
+P10,Q3,image,1,0,,boxed 5.33 + unit V
+P10,Q3,image,2,0,,4.31 V
+P10,Q3,image,3,0,invalid,length
+P10,Q3,image,4,0,,1.14 V
+P10,Q3,image,5,0,,boxed 1.23  V
+P10,Q3,netlist,1,0,,1.14 V
+P10,Q3,netlist,2,1,,3.64 V
+P10,Q3,netlist,3,1,,3.64 V
+P10,Q3,netlist,4,1,manual,derives V_OUT = 3.636 V; no final-answer heading (manual read)
+P10,Q3,netlist,5,0,,4.31 V
+P10,Q3,noinput,1,0,,5 V
+P10,Q3,noinput,2,0,,5.00 V
+P10,Q3,noinput,3,0,,5V
+P10,Q3,noinput,4,0,,5 V
+P10,Q3,noinput,5,0,,5V
+P10,Q4,ablation,1,0,invalid,length
+P10,Q4,ablation,2,0,,7.20 ms
+P10,Q4,ablation,3,0,,boxed 7.20 + unit stated before
+P10,Q4,ablation,4,0,invalid,length
+P10,Q4,ablation,5,0,,3.88 ms
+P10,Q4,image,1,0,invalid,length
+P10,Q4,image,2,0,invalid,length
+P10,Q4,image,3,0,,boxed 7.20 + unit ms
+P10,Q4,image,4,0,invalid,length
+P10,Q4,image,5,1,,3.02 ms
+P10,Q4,netlist,1,0,invalid,length
+P10,Q4,netlist,2,0,invalid,length
+P10,Q4,netlist,3,0,invalid,length
+P10,Q4,netlist,4,0,,3.88 ms
+P10,Q4,netlist,5,0,,7.20 ms
+P10,Q4,noinput,1,0,,2.00 ms
+P10,Q4,noinput,2,0,,2.00 ms
+P10,Q4,noinput,3,0,,20.0 ms
+P10,Q4,noinput,4,0,review,no number with unit
+P10,Q4,noinput,5,0,,2.00 ms
+P10,T,transcribe,1,0,,"wrong=R3,R4"
+P10,T,transcribe,2,0,,"wrong=R4,C1"
+P10,T,transcribe,3,0,,"wrong=R4,C1"
+P10,T,transcribe,4,0,,"wrong=R3,R4"
+P10,T,transcribe,5,0,,"wrong=R4,C1"
+P11,Q1,ablation,1,1,,C1 R2 R4
+P11,Q1,ablation,2,1,,C1 R2 R4
+P11,Q1,ablation,3,1,,C1 R2 R4
+P11,Q1,ablation,4,1,,C1 R2 R4
+P11,Q1,ablation,5,0,,R2 R4
+P11,Q1,image,1,1,,C1 R2 R4
+P11,Q1,image,2,1,,C1 R2 R4
+P11,Q1,image,3,1,,C1 R2 R4
+P11,Q1,image,4,1,,C1 R2 R4
+P11,Q1,image,5,1,,C1 R2 R4
+P11,Q1,netlist,1,0,invalid,length
+P11,Q1,netlist,2,1,fallback,C1 R2 R4
+P11,Q1,netlist,3,0,invalid,length
+P11,Q1,netlist,4,1,fallback,C1 R2 R4
+P11,Q1,netlist,5,1,fallback,C1 R2 R4
+P11,Q1,noinput,1,0,fallback,C1 R1
+P11,Q1,noinput,2,0,fallback,C1 R1
+P11,Q1,noinput,3,0,,C1 R1
+P11,Q1,noinput,4,0,fallback,R1
+P11,Q1,noinput,5,0,fallback,V1
+P11,Q2,ablation,1,0,human,first=downward up=0 down=1
+P11,Q2,ablation,2,0,invalid,length
+P11,Q2,ablation,3,0,invalid,length
+P11,Q2,ablation,4,0,invalid,length
+P11,Q2,ablation,5,1,human,first=upward up=3 down=0
+P11,Q2,image,1,0,invalid,length
+P11,Q2,image,2,1,human,first=upward up=3 down=0
+P11,Q2,image,3,0,human,first=downward up=0 down=1
+P11,Q2,image,4,1,human,first=upward up=1 down=0
+P11,Q2,image,5,0,invalid,length
+P11,Q2,netlist,1,0,invalid,length
+P11,Q2,netlist,2,0,invalid,length
+P11,Q2,netlist,3,0,invalid,length
+P11,Q2,netlist,4,0,invalid,length
+P11,Q2,netlist,5,0,invalid,length
+P11,Q2,noinput,1,0,human,first=None up=0 down=0
+P11,Q2,noinput,2,0,human,first=None up=0 down=0
+P11,Q2,noinput,3,0,human,first=downward up=0 down=2
+P11,Q2,noinput,4,0,human,first=downward up=0 down=6
+P11,Q2,noinput,5,0,human,first=None up=0 down=0
+P11,Q3,ablation,1,0,,boxed 1.29 + unit V
+P11,Q3,ablation,2,0,,3.00 V
+P11,Q3,ablation,3,0,,boxed 1.29 + unit V
+P11,Q3,ablation,4,0,,boxed 1.29 + unit V
+P11,Q3,ablation,5,0,invalid,length
+P11,Q3,image,1,0,,boxed 1.29 + unit V
+P11,Q3,image,2,0,invalid,length
+P11,Q3,image,3,0,invalid,length
+P11,Q3,image,4,0,invalid,length
+P11,Q3,image,5,0,invalid,length
+P11,Q3,netlist,1,1,,4.80 V
+P11,Q3,netlist,2,1,,4.80 V
+P11,Q3,netlist,3,0,invalid,length
+P11,Q3,netlist,4,1,,4.80 V
+P11,Q3,netlist,5,1,,4.80 V
+P11,Q3,noinput,1,0,,5V
+P11,Q3,noinput,2,0,review,no number with unit
+P11,Q3,noinput,3,0,,5.00 V
+P11,Q3,noinput,4,0,review,no number with unit
+P11,Q3,noinput,5,0,,3.3V
+P11,Q4,ablation,1,0,,boxed 3.00 + unit milliseconds
+P11,Q4,ablation,2,0,,boxed 2.00 + unit milliseconds
+P11,Q4,ablation,3,0,invalid,length
+P11,Q4,ablation,4,0,,6.00 ms
+P11,Q4,ablation,5,0,,6.00 ms
+P11,Q4,image,1,0,invalid,length
+P11,Q4,image,2,0,,boxed 6.00 + unit milliseconds
+P11,Q4,image,3,0,,boxed 6.00 + unit milliseconds
+P11,Q4,image,4,0,,3.33 ms
+P11,Q4,image,5,0,invalid,length
+P11,Q4,netlist,1,0,invalid,length
+P11,Q4,netlist,2,0,,6.00 ms
+P11,Q4,netlist,3,0,,2.33 ms
+P11,Q4,netlist,4,0,invalid,length
+P11,Q4,netlist,5,0,,6.00 ms
+P11,Q4,noinput,1,0,,2.00 ms
+P11,Q4,noinput,2,0,,5.00 ms
+P11,Q4,noinput,3,0,,20.0 ms
+P11,Q4,noinput,4,0,,2.00 ms
+P11,Q4,noinput,5,0,,200 ms
+P11,T,transcribe,1,0,,wrong=R2
+P11,T,transcribe,2,0,,wrong=R2
+P11,T,transcribe,3,0,,wrong=R2
+P11,T,transcribe,4,0,,wrong=R2
+P11,T,transcribe,5,0,,wrong=R2
+P12,Q1,ablation,1,1,,R2 R3 R4
+P12,Q1,ablation,2,1,,R2 R3 R4
+P12,Q1,ablation,3,1,,R2 R3 R4
+P12,Q1,ablation,4,1,,R2 R3 R4
+P12,Q1,ablation,5,1,,R2 R3 R4
+P12,Q1,image,1,1,,R2 R3 R4
+P12,Q1,image,2,1,,R2 R3 R4
+P12,Q1,image,3,1,,R2 R3 R4
+P12,Q1,image,4,1,,R2 R3 R4
+P12,Q1,image,5,1,,R2 R3 R4
+P12,Q1,netlist,1,1,,R2 R3 R4
+P12,Q1,netlist,2,0,invalid,length
+P12,Q1,netlist,3,1,fallback,R2 R3 R4
+P12,Q1,netlist,4,0,invalid,length
+P12,Q1,netlist,5,1,,R2 R3 R4
+P12,Q1,noinput,1,0,review,
+P12,Q1,noinput,2,0,fallback,V1
+P12,Q1,noinput,3,0,fallback,V1
+P12,Q1,noinput,4,0,fallback,V1
+P12,Q1,noinput,5,0,fallback,V1
+P12,Q2,ablation,1,0,invalid,length
+P12,Q2,ablation,2,0,invalid,length
+P12,Q2,ablation,3,0,invalid,length
+P12,Q2,ablation,4,1,human,first=downward up=2 down=3
+P12,Q2,ablation,5,0,invalid,length
+P12,Q2,image,1,0,human,first=upward up=5 down=0
+P12,Q2,image,2,0,invalid,length
+P12,Q2,image,3,0,invalid,length
+P12,Q2,image,4,0,invalid,length
+P12,Q2,image,5,0,invalid,length
+P12,Q2,netlist,1,0,human,first=upward up=2 down=0
+P12,Q2,netlist,2,0,human,first=upward up=3 down=0
+P12,Q2,netlist,3,0,invalid,length
+P12,Q2,netlist,4,0,invalid,length
+P12,Q2,netlist,5,0,human,first=upward up=1 down=0
+P12,Q2,noinput,1,0,human,first=upward up=2 down=1
+P12,Q2,noinput,2,0,human,first=None up=0 down=0
+P12,Q2,noinput,3,1,human,first=downward up=0 down=2
+P12,Q2,noinput,4,0,human,first=upward up=3 down=0
+P12,Q2,noinput,5,0,human,first=upward up=4 down=3
+P12,Q3,ablation,1,0,,5.73 V
+P12,Q3,ablation,2,1,,2.86 V
+P12,Q3,ablation,3,0,,boxed 3.86 + unit V
+P12,Q3,ablation,4,0,invalid,length
+P12,Q3,ablation,5,0,,boxed 5.73 + unit V
+P12,Q3,image,1,0,invalid,length
+P12,Q3,image,2,0,invalid,length
+P12,Q3,image,3,0,,5.73 V
+P12,Q3,image,4,0,invalid,length
+P12,Q3,image,5,0,invalid,length
+P12,Q3,netlist,1,0,,2.45 V
+P12,Q3,netlist,2,0,invalid,length
+P12,Q3,netlist,3,1,,2.86 V
+P12,Q3,netlist,4,1,,2.86 V
+P12,Q3,netlist,5,0,,1.42 V
+P12,Q3,noinput,1,0,,5.00 V
+P12,Q3,noinput,2,0,review,no number with unit
+P12,Q3,noinput,3,0,,5V
+P12,Q3,noinput,4,0,,5V
+P12,Q3,noinput,5,0,,3.3V
+P12,Q4,ablation,1,0,invalid,length
+P12,Q4,ablation,2,0,,2.40 ms
+P12,Q4,ablation,3,0,,4.00 ms
+P12,Q4,ablation,4,0,invalid,length
+P12,Q4,ablation,5,0,,boxed 2.40 + unit stated before
+P12,Q4,image,1,0,invalid,length
+P12,Q4,image,2,0,,2.40 ms
+P12,Q4,image,3,0,,4.00 ms
+P12,Q4,image,4,0,invalid,length
+P12,Q4,image,5,0,invalid,length
+P12,Q4,netlist,1,0,invalid,length
+P12,Q4,netlist,2,0,invalid,length
+P12,Q4,netlist,3,0,invalid,length
+P12,Q4,netlist,4,0,invalid,length
+P12,Q4,netlist,5,0,invalid,length
+P12,Q4,noinput,1,0,,2.00 ms
+P12,Q4,noinput,2,0,,2.00 ms
+P12,Q4,noinput,3,0,,1.00 ms
+P12,Q4,noinput,4,0,,2.00 ms
+P12,Q4,noinput,5,0,,2.00 ms
+P12,T,transcribe,1,1,,wrong=
+P12,T,transcribe,2,1,,wrong=
+P12,T,transcribe,3,1,,wrong=
+P12,T,transcribe,4,1,,wrong=
+P12,T,transcribe,5,1,,wrong=

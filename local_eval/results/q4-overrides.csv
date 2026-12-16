@@ -1,0 +1,2 @@
+case,question,condition,seed,score,note
+P01,Q1,netlist,1,1,"lists R3 R4 C1 correctly; boxed line restates a voltage instead (manual read)"

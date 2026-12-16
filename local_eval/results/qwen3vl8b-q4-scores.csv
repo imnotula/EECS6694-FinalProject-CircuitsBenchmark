@@ -1,0 +1,49 @@
+case,question,condition,seed,score,flag,note
+P01,Q1,netlist,1,1,manual,lists R3 R4 C1 correctly; boxed line restates a voltage instead (manual read)
+P01,Q2,netlist,1,0,invalid,length
+P01,Q3,netlist,1,1,,2.00 V
+P01,Q4,netlist,1,0,,1.33 ms
+P02,Q1,netlist,1,1,,R1 R2 R3
+P02,Q2,netlist,1,1,human,first=upward up=1 down=0
+P02,Q3,netlist,1,1,,3.45 V
+P02,Q4,netlist,1,0,invalid,length
+P03,Q1,netlist,1,1,,R1 R3
+P03,Q2,netlist,1,0,invalid,length
+P03,Q3,netlist,1,1,,6.37 V
+P03,Q4,netlist,1,0,invalid,length
+P04,Q1,netlist,1,1,,C1 R1 R2 R4
+P04,Q2,netlist,1,1,human,first=upward up=1 down=0
+P04,Q3,netlist,1,0,,8.89 V
+P04,Q4,netlist,1,0,,7.20 ms
+P05,Q1,netlist,1,1,,R3 R4
+P05,Q2,netlist,1,0,human,first=upward up=3 down=0
+P05,Q3,netlist,1,0,,3.60 V
+P05,Q4,netlist,1,0,,6.00 ms
+P06,Q1,netlist,1,1,,C1 R2 R3 R4
+P06,Q2,netlist,1,0,invalid,length
+P06,Q3,netlist,1,1,,4.00 V
+P06,Q4,netlist,1,0,,2.40 ms
+P07,Q1,netlist,1,1,,R1 R3
+P07,Q2,netlist,1,0,invalid,length
+P07,Q3,netlist,1,0,invalid,length
+P07,Q4,netlist,1,0,invalid,length
+P08,Q1,netlist,1,1,,R1 R2 R3
+P08,Q2,netlist,1,0,invalid,length
+P08,Q3,netlist,1,0,,6.00 V
+P08,Q4,netlist,1,0,invalid,length
+P09,Q1,netlist,1,1,,R1 R3
+P09,Q2,netlist,1,1,human,first=upward up=1 down=0
+P09,Q3,netlist,1,1,,1.33 V
+P09,Q4,netlist,1,1,,1.33 ms
+P10,Q1,netlist,1,1,,R1 R2 R4
+P10,Q2,netlist,1,0,human,first=upward up=1 down=0
+P10,Q3,netlist,1,0,,8.00 V
+P10,Q4,netlist,1,0,,7.20 ms
+P11,Q1,netlist,1,1,,C1 R2 R4
+P11,Q2,netlist,1,0,invalid,length
+P11,Q3,netlist,1,0,,4.29 V
+P11,Q4,netlist,1,0,,6.00 ms
+P12,Q1,netlist,1,1,,R2 R3 R4
+P12,Q2,netlist,1,0,invalid,length
+P12,Q3,netlist,1,0,,5.73 V
+P12,Q4,netlist,1,0,invalid,length

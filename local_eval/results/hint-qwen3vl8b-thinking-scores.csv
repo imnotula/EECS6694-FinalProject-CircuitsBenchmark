@@ -1,0 +1,51 @@
+case,question,condition,seed,score,flag,note
+P03,Q3,image,1,0,,boxed 5.91 V
+P03,Q3,image,2,0,invalid,length
+P03,Q3,image,3,0,invalid,length
+P03,Q3,image,4,0,,boxed 4.20 + unit V
+P03,Q3,image,5,1,,boxed 6.37 + unit V
+P03,Q4,image,1,0,,boxed 2.86 + unit ms
+P03,Q4,image,2,0,,boxed 1.71 + unit milliseconds
+P03,Q4,image,3,1,,boxed 1.38 + unit ms
+P03,Q4,image,4,0,,boxed 4.28 + unit milliseconds
+P03,Q4,image,5,1,,boxed 1.38 + unit milliseconds
+P07,Q3,image,1,0,,boxed 4.80   V
+P07,Q3,image,2,1,,boxed 6.22 + unit V
+P07,Q3,image,3,0,,boxed 8.00 V
+P07,Q3,image,4,1,,boxed 6.22 V
+P07,Q3,image,5,1,,boxed 6.22 + unit V
+P07,Q4,image,1,1,,boxed 1.44 + unit ms
+P07,Q4,image,2,0,,boxed 1.80 + unit milliseconds
+P07,Q4,image,3,0,,boxed 1.80 + unit milliseconds
+P07,Q4,image,4,0,,boxed 0.847 + unit ms
+P07,Q4,image,5,0,,boxed 1.80 + unit milliseconds
+P08,Q3,image,1,1,,boxed 3.60 + unit V
+P08,Q3,image,2,0,,boxed 6.43   V
+P08,Q3,image,3,1,,boxed 3.60   V
+P08,Q3,image,4,1,,boxed 3.60 + unit V
+P08,Q3,image,5,1,,boxed 3.60 + unit V
+P08,Q4,image,1,1,,boxed 3.47 + unit ms
+P08,Q4,image,2,1,,boxed 3.47 + unit milliseconds
+P08,Q4,image,3,0,,boxed 3.00 + unit milliseconds
+P08,Q4,image,4,0,,boxed 3.82 + unit ms
+P08,Q4,image,5,1,,boxed 3.47 + unit ms
+P09,Q3,image,1,1,,boxed 1.33 + unit V
+P09,Q3,image,2,0,,boxed 3.00   V
+P09,Q3,image,3,1,,boxed 1.33 + unit V
+P09,Q3,image,4,1,,boxed 1.33   V
+P09,Q3,image,5,1,,boxed 1.33 + unit V
+P09,Q4,image,1,1,,boxed 1.33 + unit milliseconds
+P09,Q4,image,2,0,,boxed 1.71 + unit milliseconds
+P09,Q4,image,3,1,,boxed 1.33 + unit milliseconds
+P09,Q4,image,4,1,,boxed 1.33 + unit stated before
+P09,Q4,image,5,1,,boxed 1.33 + unit ms
+P11,Q3,image,1,1,,boxed 4.80 V
+P11,Q3,image,2,0,,boxed 6.00 + unit V
+P11,Q3,image,3,0,,boxed 6.00   V
+P11,Q3,image,4,0,invalid,length
+P11,Q3,image,5,1,,boxed 4.80   V
+P11,Q4,image,1,0,invalid,length
+P11,Q4,image,2,0,,boxed 6.00 + unit milliseconds
+P11,Q4,image,3,1,,boxed 2.89 + unit milliseconds
+P11,Q4,image,4,0,invalid,length
+P11,Q4,image,5,1,,boxed 2.89 + unit ms
